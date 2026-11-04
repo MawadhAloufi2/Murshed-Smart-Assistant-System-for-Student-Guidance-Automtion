@@ -1,8 +1,70 @@
-__pycache__/
-*.pyc
-.env
+# Python environments and bytecode
 venv/
 .venv/
+env/
+.env-venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# Python tooling and disposable build output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Frontend dependencies, caches and generated output
 node_modules/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Local configuration and credentials (at any depth)
+.env
+.env.*
+!.env.example
+!.env.sample
+serviceAccountKey*.json
+*-firebase-adminsdk-*.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor, operating-system and temporary files
 .vs/
-serviceAccountKey.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+~$*
+*.bak
+*.orig
+
+# Local experimental backups; retain the canonical final artifacts
+/knowledge_base/data/knowledge_base_dataset_ready_OLD.xlsx
+/knowledge_base/data/knowledge_base_dataset_ready_CORRECTED.xlsx
+/tests/evaluation_results/evaluation_results_BEFORE_FINAL.json
+/tests/evaluation_results/evaluation_results_RUN1.json
+
+# Preserve final evaluation JSON/PNGs, gold files, and the OLD comparison baseline.
+# Chroma distribution requires review; do not blanket-ignore vector_store/.
+
+# Official report and poster are private reference materials, not deliverables.
+/references/
