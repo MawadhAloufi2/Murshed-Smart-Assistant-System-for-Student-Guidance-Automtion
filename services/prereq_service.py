@@ -69,6 +69,5 @@ def check_course_eligibility(student_id: int | str, course_id: str) -> dict:
         "prerequisites": prereqs,
         "missing_prereqs": missing,
         "already_passed": False,
-        # مفيد للتوضيح: إيش اللي مع الطالب الآن
         "passed_courses_count": len(passed),
     }

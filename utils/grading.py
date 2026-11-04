@@ -8,7 +8,7 @@ def normalize_grade(g: str) -> str:
 
 GRADE_TO_POINTS = {
     "A+": 4.0,
-    "A": 4.0,
+    "A": 3.75,
     "B+": 3.5,
     "B": 3.0,
     "C+": 2.5,

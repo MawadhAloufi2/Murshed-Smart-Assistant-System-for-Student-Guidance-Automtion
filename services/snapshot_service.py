@@ -9,7 +9,7 @@ from utils.normalize import norm_int, norm_passed, norm_id
 
 def build_student_snapshot(student_id: int | str) -> dict:
     """
-    Build a full snapshot for Study Plan Agent 
+    Build a full snapshot for Study Plan Agent
     Returns a dict ready for JSON response.
     """
 
@@ -48,13 +48,13 @@ def build_student_snapshot(student_id: int | str) -> dict:
     for c in raw_courses:
         normalized = CoursesRepo.normalize_course_for_program(c, pid)
 
-  
+
         if normalized.get("program_name") is None and (c.get("offerings") or {}).get(str(pid)) is None:
             missing_offering.append(c.get("course_id"))
 
         courses.append(normalized)
 
-    # 6) Term GPA + Cumulative GPA 
+    # 6) Term GPA + Cumulative GPA
     term_gpa = None
     if current_sem:
         term_gpa = StudentsRepo.get_term_gpa(student_id, current_sem)
@@ -80,7 +80,7 @@ def build_student_snapshot(student_id: int | str) -> dict:
         "term_gpa": term_gpa,
         "cumulative_gpa": cumulative_gpa,
         "data_warnings": {
-            "missing_offering_for_program": missing_offering  # لمتابعة صحة الداتا
+            "missing_offering_for_program": missing_offering
         }
     }
 

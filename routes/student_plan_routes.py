@@ -42,16 +42,7 @@ def gpa(student_id):
         return jsonify({"status": "error", "data": data}), 404
     return jsonify({"status": "success", "data": data})
 
-# @student_plan_bp.route("/api/student-plan/<student_id>/gpa/simulate", methods=["POST"])
-# def gpa_simulate(student_id):
-#     body = request.get_json(silent=True) or {}
-#     plans = body.get("plans") or body.get("expected") or []
-#     data = simulate_expected_gpa(student_id, plans)
-#     if not data.get("ok"):
-#         return jsonify({"status": "error", "data": data}), 404
-#     return jsonify({"status": "success", "data": data})
 
-from flask import request, jsonify
 
 @student_plan_bp.route("/api/student-plan/<student_id>/gpa/simulate", methods=["POST"])
 def gpa_simulate(student_id):

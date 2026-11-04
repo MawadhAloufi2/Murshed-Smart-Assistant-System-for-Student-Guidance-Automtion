@@ -10,9 +10,9 @@
     {
       "agent": "Knowledge Base Agent",
       "metric": "Top-3 Retrieval Accuracy",
-      "score": 96.55,
-      "correct": 364,
-      "total": 377
+      "score": 97.87,
+      "correct": 368,
+      "total": 376
     },
     {
       "agent": "Chatbot Layer",
@@ -29,63 +29,63 @@
         "passed": true,
         "expected": 2.11,
         "actual": 2.114285714285714,
-        "time_seconds": 2.8
+        "time_seconds": 7.4
       },
       {
         "name": "GPA Summary - term GPA",
         "passed": true,
         "expected": 2.0,
         "actual": 2.0,
-        "time_seconds": 2.0
+        "time_seconds": 4.19
       },
       {
         "name": "Credits Summary - completed total",
         "passed": true,
         "expected": 35,
         "actual": 35,
-        "time_seconds": 1.89
+        "time_seconds": 4.33
       },
       {
         "name": "Credits Summary - program total credits",
         "passed": true,
         "expected": 137,
         "actual": 137,
-        "time_seconds": 2.1
+        "time_seconds": 4.43
       },
       {
         "name": "Eligibility - CS2105",
         "passed": true,
         "expected": true,
         "actual": true,
-        "time_seconds": 1.9
+        "time_seconds": 6.27
       },
       {
         "name": "Eligibility - CS2107",
         "passed": true,
         "expected": false,
         "actual": false,
-        "time_seconds": 2.14
+        "time_seconds": 4.39
       },
       {
         "name": "Snapshot - student id",
         "passed": true,
         "expected": 1001,
         "actual": 1001,
-        "time_seconds": 1.84
+        "time_seconds": 4.32
       },
       {
         "name": "Snapshot - level",
         "passed": true,
         "expected": 2,
         "actual": 2,
-        "time_seconds": 2.02
+        "time_seconds": 4.13
       },
       {
         "name": "Snapshot - completed credits",
         "passed": true,
         "expected": 35,
         "actual": 35,
-        "time_seconds": 1.86
+        "time_seconds": 4.61
       },
       {
         "name": "Recommendations - list exists",
@@ -150,42 +150,42 @@
             "unlock_score": 1
           }
         ],
-        "time_seconds": 1.97
+        "time_seconds": 4.49
       },
       {
         "name": "Recommendations - first course exists",
         "passed": true,
         "expected": "exists",
         "actual": "CUR1101",
-        "time_seconds": 1.88
+        "time_seconds": 3.79
       },
       {
         "name": "GPA Simulation - term GPA",
         "passed": true,
-        "expected": 3.6,
-        "actual": 3.6,
-        "time_seconds": 1.87
+        "expected": 3.45,
+        "actual": 3.45,
+        "time_seconds": 2.9
       },
       {
         "name": "GPA Simulation - planned count",
         "passed": true,
         "expected": 2,
         "actual": 2,
-        "time_seconds": 1.88
+        "time_seconds": 2.45
       },
       {
         "name": "Eligibility - course not passed before",
         "passed": true,
         "expected": false,
         "actual": false,
-        "time_seconds": 2.02
+        "time_seconds": 6.95
       },
       {
         "name": "Snapshot - passed courses count",
         "passed": true,
         "expected": 12,
         "actual": 12,
-        "time_seconds": 1.91
+        "time_seconds": 2.88
       }
     ],
     "knowledge_base_agent": [
@@ -198,7 +198,7 @@
           "17",
           "2"
         ],
-        "time_seconds": 9.95
+        "time_seconds": 7.47
       },
       {
         "question_id": "2",
@@ -209,7 +209,7 @@
           "38",
           "31"
         ],
-        "time_seconds": 2.49
+        "time_seconds": 3.69
       },
       {
         "question_id": "3",
@@ -220,7 +220,7 @@
           "6",
           "4"
         ],
-        "time_seconds": 1.73
+        "time_seconds": 2.82
       },
       {
         "question_id": "4",
@@ -229,9 +229,9 @@
         "retrieved_ids": [
           "4",
           "38",
-          "7"
+          "60"
         ],
-        "time_seconds": 1.69
+        "time_seconds": 1.98
       },
       {
         "question_id": "5",
@@ -242,7 +242,7 @@
           "41",
           "105"
         ],
-        "time_seconds": 1.71
+        "time_seconds": 1.99
       },
       {
         "question_id": "6",
@@ -253,7 +253,7 @@
           "7",
           "3"
         ],
-        "time_seconds": 1.83
+        "time_seconds": 2.74
       },
       {
         "question_id": "7",
@@ -264,7 +264,7 @@
           "6",
           "3"
         ],
-        "time_seconds": 2.02
+        "time_seconds": 2.15
       },
       {
         "question_id": "8",
@@ -275,7 +275,7 @@
           "62",
           "9"
         ],
-        "time_seconds": 1.8
+        "time_seconds": 1.76
       },
       {
         "question_id": "9",
@@ -283,10 +283,10 @@
         "passed": true,
         "retrieved_ids": [
           "9",
-          "211",
-          "154"
+          "154",
+          "211"
         ],
-        "time_seconds": 1.88
+        "time_seconds": 4.73
       },
       {
         "question_id": "10",
@@ -297,7 +297,7 @@
           "4",
           "3"
         ],
-        "time_seconds": 2.35
+        "time_seconds": 1.75
       },
       {
         "question_id": "11",
@@ -306,9 +306,9 @@
         "retrieved_ids": [
           "11",
           "42",
-          "48"
+          "43"
         ],
-        "time_seconds": 2.06
+        "time_seconds": 1.94
       },
       {
         "question_id": "12",
@@ -319,7 +319,7 @@
           "162",
           "166"
         ],
-        "time_seconds": 2.37
+        "time_seconds": 2.98
       },
       {
         "question_id": "13",
@@ -330,18 +330,18 @@
           "16",
           "197"
         ],
-        "time_seconds": 2.08
+        "time_seconds": 2.25
       },
       {
         "question_id": "14",
         "question": "ما هو الاختبار النهائي؟",
-        "passed": false,
+        "passed": true,
         "retrieved_ids": [
-          "205",
-          "206",
-          "207"
+          "14",
+          "15",
+          "195"
         ],
-        "time_seconds": 1.77
+        "time_seconds": 2.84
       },
       {
         "question_id": "15",
@@ -350,9 +350,9 @@
         "retrieved_ids": [
           "15",
           "14",
-          "16"
+          "254"
         ],
-        "time_seconds": 1.7
+        "time_seconds": 2.57
       },
       {
         "question_id": "16",
@@ -363,7 +363,7 @@
           "16",
           "14"
         ],
-        "time_seconds": 1.84
+        "time_seconds": 1.94
       },
       {
         "question_id": "17",
@@ -385,7 +385,7 @@
           "181",
           "191"
         ],
-        "time_seconds": 1.77
+        "time_seconds": 2.6
       },
       {
         "question_id": "19",
@@ -393,32 +393,32 @@
         "passed": true,
         "retrieved_ids": [
           "19",
-          "239",
-          "87"
+          "379",
+          "239"
         ],
-        "time_seconds": 1.68
+        "time_seconds": 1.82
       },
       {
         "question_id": "20",
         "question": "ما هو تقدير غير مكتمل وما هو رمزه؟",
         "passed": true,
         "retrieved_ids": [
+          "379",
           "20",
-          "21",
-          "19"
+          "21"
         ],
-        "time_seconds": 1.53
+        "time_seconds": 1.81
       },
       {
         "question_id": "21",
         "question": "ما هو تقدير مستمر وما هو رمزه؟",
         "passed": true,
         "retrieved_ids": [
+          "379",
           "21",
-          "20",
-          "19"
+          "20"
         ],
-        "time_seconds": 0.96
+        "time_seconds": 1.44
       },
       {
         "question_id": "22",
@@ -429,7 +429,7 @@
           "23",
           "237"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.41
       },
       {
         "question_id": "23",
@@ -440,7 +440,7 @@
           "252",
           "247"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.41
       },
       {
         "question_id": "24",
@@ -451,7 +451,7 @@
           "239",
           "24"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 5.42
       },
       {
         "question_id": "25",
@@ -462,7 +462,7 @@
           "100",
           "69"
         ],
-        "time_seconds": 1.14
+        "time_seconds": 1.74
       },
       {
         "question_id": "26",
@@ -470,10 +470,10 @@
         "passed": true,
         "retrieved_ids": [
           "26",
-          "333",
-          "27"
+          "27",
+          "333"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 2.17
       },
       {
         "question_id": "27",
@@ -484,7 +484,7 @@
           "265",
           "266"
         ],
-        "time_seconds": 1.12
+        "time_seconds": 1.99
       },
       {
         "question_id": "28",
@@ -495,18 +495,18 @@
           "49",
           "28"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 2.04
       },
       {
         "question_id": "29",
         "question": "كيف يتدرج الطالب في الدراسة؟",
         "passed": true,
         "retrieved_ids": [
-          "29",
           "31",
+          "29",
           "181"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.7
       },
       {
         "question_id": "30",
@@ -517,7 +517,7 @@
           "52",
           "51"
         ],
-        "time_seconds": 1.24
+        "time_seconds": 1.27
       },
       {
         "question_id": "31",
@@ -528,7 +528,7 @@
           "29",
           "48"
         ],
-        "time_seconds": 1.1
+        "time_seconds": 1.95
       },
       {
         "question_id": "32",
@@ -539,18 +539,18 @@
           "174",
           "173"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.66
       },
       {
         "question_id": "33",
         "question": "ما هي أسس مفاضلة التسكين في التخصصات بين الطلبة المجتازين؟",
-        "passed": false,
+        "passed": true,
         "retrieved_ids": [
-          "35",
+          "33",
           "34",
           "165"
         ],
-        "time_seconds": 0.92
+        "time_seconds": 1.87
       },
       {
         "question_id": "34",
@@ -558,32 +558,21 @@
         "passed": true,
         "retrieved_ids": [
           "34",
-          "35",
-          "165"
+          "33",
+          "380"
         ],
-        "time_seconds": 0.9
-      },
-      {
-        "question_id": "35",
-        "question": "ما هي أسس مفاضلة التسكين في التخصصات الدقيقة؟",
-        "passed": true,
-        "retrieved_ids": [
-          "35",
-          "34",
-          "165"
-        ],
-        "time_seconds": 1.04
+        "time_seconds": 1.93
       },
       {
         "question_id": "36",
         "question": "كيف يقسم العام الدراسي وتوزع متطلبات التخرج؟",
-        "passed": false,
+        "passed": true,
         "retrieved_ids": [
-          "246",
-          "249",
-          "192"
+          "36",
+          "37",
+          "211"
         ],
-        "time_seconds": 0.91
+        "time_seconds": 1.52
       },
       {
         "question_id": "37",
@@ -594,7 +583,7 @@
           "36",
           "192"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.33
       },
       {
         "question_id": "38",
@@ -605,7 +594,7 @@
           "36",
           "43"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.43
       },
       {
         "question_id": "39",
@@ -616,7 +605,7 @@
           "68",
           "73"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 1.33
       },
       {
         "question_id": "40",
@@ -627,7 +616,7 @@
           "73",
           "36"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.29
       },
       {
         "question_id": "41",
@@ -638,7 +627,7 @@
           "5",
           "124"
         ],
-        "time_seconds": 1.06
+        "time_seconds": 1.42
       },
       {
         "question_id": "42",
@@ -649,7 +638,7 @@
           "261",
           "245"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.53
       },
       {
         "question_id": "43",
@@ -660,7 +649,7 @@
           "9",
           "159"
         ],
-        "time_seconds": 1.12
+        "time_seconds": 1.72
       },
       {
         "question_id": "44",
@@ -671,7 +660,7 @@
           "45",
           "155"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.67
       },
       {
         "question_id": "45",
@@ -682,7 +671,7 @@
           "44",
           "180"
         ],
-        "time_seconds": 1.12
+        "time_seconds": 5.53
       },
       {
         "question_id": "46",
@@ -693,7 +682,7 @@
           "46",
           "203"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.86
       },
       {
         "question_id": "47",
@@ -704,7 +693,7 @@
           "43",
           "192"
         ],
-        "time_seconds": 1.04
+        "time_seconds": 2.11
       },
       {
         "question_id": "48",
@@ -713,9 +702,9 @@
         "retrieved_ids": [
           "48",
           "181",
-          "119"
+          "31"
         ],
-        "time_seconds": 0.96
+        "time_seconds": 2.31
       },
       {
         "question_id": "49",
@@ -724,9 +713,9 @@
         "retrieved_ids": [
           "49",
           "261",
-          "375"
+          "30"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 2.09
       },
       {
         "question_id": "50",
@@ -737,7 +726,7 @@
           "65",
           "55"
         ],
-        "time_seconds": 1.12
+        "time_seconds": 2.61
       },
       {
         "question_id": "51",
@@ -748,7 +737,7 @@
           "52",
           "30"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 2.22
       },
       {
         "question_id": "52",
@@ -759,7 +748,7 @@
           "72",
           "30"
         ],
-        "time_seconds": 0.89
+        "time_seconds": 1.63
       },
       {
         "question_id": "53",
@@ -770,7 +759,7 @@
           "149",
           "54"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 1.61
       },
       {
         "question_id": "54",
@@ -781,7 +770,7 @@
           "50",
           "154"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.57
       },
       {
         "question_id": "55",
@@ -792,7 +781,7 @@
           "50",
           "65"
         ],
-        "time_seconds": 0.89
+        "time_seconds": 1.9
       },
       {
         "question_id": "56",
@@ -803,7 +792,7 @@
           "60",
           "64"
         ],
-        "time_seconds": 1.04
+        "time_seconds": 1.79
       },
       {
         "question_id": "57",
@@ -814,7 +803,7 @@
           "58",
           "64"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.68
       },
       {
         "question_id": "58",
@@ -825,7 +814,7 @@
           "61",
           "110"
         ],
-        "time_seconds": 0.91
+        "time_seconds": 1.62
       },
       {
         "question_id": "59",
@@ -833,10 +822,10 @@
         "passed": true,
         "retrieved_ids": [
           "59",
-          "239",
-          "205"
+          "60",
+          "378"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.81
       },
       {
         "question_id": "60",
@@ -847,7 +836,7 @@
           "56",
           "64"
         ],
-        "time_seconds": 0.93
+        "time_seconds": 1.54
       },
       {
         "question_id": "61",
@@ -858,7 +847,7 @@
           "58",
           "110"
         ],
-        "time_seconds": 0.92
+        "time_seconds": 1.77
       },
       {
         "question_id": "62",
@@ -869,7 +858,7 @@
           "60",
           "56"
         ],
-        "time_seconds": 0.96
+        "time_seconds": 5.42
       },
       {
         "question_id": "63",
@@ -877,10 +866,10 @@
         "passed": true,
         "retrieved_ids": [
           "63",
-          "66",
-          "150"
+          "137",
+          "66"
         ],
-        "time_seconds": 0.91
+        "time_seconds": 1.76
       },
       {
         "question_id": "64",
@@ -891,7 +880,7 @@
           "65",
           "50"
         ],
-        "time_seconds": 0.89
+        "time_seconds": 2.84
       },
       {
         "question_id": "65",
@@ -902,7 +891,7 @@
           "50",
           "64"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.66
       },
       {
         "question_id": "66",
@@ -913,7 +902,7 @@
           "211",
           "154"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.99
       },
       {
         "question_id": "67",
@@ -921,10 +910,10 @@
         "passed": true,
         "retrieved_ids": [
           "67",
-          "265",
-          "73"
+          "73",
+          "68"
         ],
-        "time_seconds": 0.89
+        "time_seconds": 2.01
       },
       {
         "question_id": "68",
@@ -935,7 +924,7 @@
           "39",
           "199"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 1.85
       },
       {
         "question_id": "69",
@@ -946,7 +935,7 @@
           "70",
           "142"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 2.03
       },
       {
         "question_id": "70",
@@ -957,7 +946,7 @@
           "69",
           "92"
         ],
-        "time_seconds": 0.92
+        "time_seconds": 2.12
       },
       {
         "question_id": "71",
@@ -968,7 +957,7 @@
           "215",
           "214"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 1.53
       },
       {
         "question_id": "72",
@@ -979,7 +968,7 @@
           "261",
           "195"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.85
       },
       {
         "question_id": "73",
@@ -990,7 +979,7 @@
           "40",
           "39"
         ],
-        "time_seconds": 0.85
+        "time_seconds": 2.04
       },
       {
         "question_id": "74",
@@ -1001,7 +990,7 @@
           "99",
           "75"
         ],
-        "time_seconds": 0.87
+        "time_seconds": 2.32
       },
       {
         "question_id": "75",
@@ -1012,7 +1001,7 @@
           "32",
           "173"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 2.47
       },
       {
         "question_id": "76",
@@ -1023,7 +1012,7 @@
           "173",
           "174"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.63
       },
       {
         "question_id": "77",
@@ -1034,7 +1023,7 @@
           "101",
           "111"
         ],
-        "time_seconds": 0.89
+        "time_seconds": 1.9
       },
       {
         "question_id": "78",
@@ -1045,7 +1034,7 @@
           "79",
           "207"
         ],
-        "time_seconds": 0.86
+        "time_seconds": 7.28
       },
       {
         "question_id": "79",
@@ -1056,7 +1045,7 @@
           "78",
           "80"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 1.68
       },
       {
         "question_id": "80",
@@ -1067,7 +1056,7 @@
           "79",
           "337"
         ],
-        "time_seconds": 0.86
+        "time_seconds": 1.54
       },
       {
         "question_id": "81",
@@ -1075,10 +1064,10 @@
         "passed": true,
         "retrieved_ids": [
           "81",
-          "80",
-          "79"
+          "82",
+          "80"
         ],
-        "time_seconds": 0.89
+        "time_seconds": 1.57
       },
       {
         "question_id": "82",
@@ -1089,7 +1078,7 @@
           "81",
           "80"
         ],
-        "time_seconds": 0.91
+        "time_seconds": 1.84
       },
       {
         "question_id": "83",
@@ -1100,7 +1089,7 @@
           "210",
           "207"
         ],
-        "time_seconds": 0.85
+        "time_seconds": 1.66
       },
       {
         "question_id": "84",
@@ -1111,7 +1100,7 @@
           "79",
           "81"
         ],
-        "time_seconds": 0.88
+        "time_seconds": 1.62
       },
       {
         "question_id": "85",
@@ -1122,7 +1111,7 @@
           "93",
           "88"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 1.82
       },
       {
         "question_id": "86",
@@ -1133,7 +1122,7 @@
           "85",
           "90"
         ],
-        "time_seconds": 0.85
+        "time_seconds": 2.85
       },
       {
         "question_id": "87",
@@ -1144,7 +1133,7 @@
           "205",
           "128"
         ],
-        "time_seconds": 1.11
+        "time_seconds": 1.65
       },
       {
         "question_id": "88",
@@ -1155,7 +1144,7 @@
           "93",
           "92"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.64
       },
       {
         "question_id": "89",
@@ -1166,7 +1155,7 @@
           "92",
           "93"
         ],
-        "time_seconds": 0.87
+        "time_seconds": 1.89
       },
       {
         "question_id": "90",
@@ -1177,7 +1166,7 @@
           "93",
           "85"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 2.26
       },
       {
         "question_id": "91",
@@ -1185,10 +1174,10 @@
         "passed": true,
         "retrieved_ids": [
           "91",
-          "90",
-          "85"
+          "83",
+          "90"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 2.08
       },
       {
         "question_id": "92",
@@ -1199,7 +1188,7 @@
           "93",
           "88"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.56
       },
       {
         "question_id": "93",
@@ -1210,7 +1199,7 @@
           "90",
           "85"
         ],
-        "time_seconds": 0.86
+        "time_seconds": 3.12
       },
       {
         "question_id": "94",
@@ -1221,7 +1210,7 @@
           "101",
           "97"
         ],
-        "time_seconds": 0.97
+        "time_seconds": 6.46
       },
       {
         "question_id": "95",
@@ -1232,7 +1221,7 @@
           "101",
           "99"
         ],
-        "time_seconds": 0.87
+        "time_seconds": 2.14
       },
       {
         "question_id": "96",
@@ -1243,7 +1232,7 @@
           "101",
           "96"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.79
       },
       {
         "question_id": "97",
@@ -1254,7 +1243,7 @@
           "101",
           "79"
         ],
-        "time_seconds": 1.06
+        "time_seconds": 1.52
       },
       {
         "question_id": "98",
@@ -1265,7 +1254,7 @@
           "128",
           "211"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 1.57
       },
       {
         "question_id": "99",
@@ -1273,10 +1262,10 @@
         "passed": true,
         "retrieved_ids": [
           "99",
-          "101",
-          "96"
+          "96",
+          "101"
         ],
-        "time_seconds": 1.09
+        "time_seconds": 1.74
       },
       {
         "question_id": "100",
@@ -1287,7 +1276,7 @@
           "101",
           "94"
         ],
-        "time_seconds": 1.04
+        "time_seconds": 2.62
       },
       {
         "question_id": "101",
@@ -1296,9 +1285,9 @@
         "retrieved_ids": [
           "101",
           "94",
-          "97"
+          "96"
         ],
-        "time_seconds": 0.97
+        "time_seconds": 1.88
       },
       {
         "question_id": "102",
@@ -1309,7 +1298,7 @@
           "105",
           "104"
         ],
-        "time_seconds": 1.25
+        "time_seconds": 1.74
       },
       {
         "question_id": "103",
@@ -1320,7 +1309,7 @@
           "102",
           "107"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 1.53
       },
       {
         "question_id": "104",
@@ -1331,7 +1320,7 @@
           "105",
           "92"
         ],
-        "time_seconds": 1.08
+        "time_seconds": 1.6
       },
       {
         "question_id": "105",
@@ -1342,7 +1331,7 @@
           "93",
           "107"
         ],
-        "time_seconds": 1.09
+        "time_seconds": 1.63
       },
       {
         "question_id": "106",
@@ -1353,7 +1342,7 @@
           "102",
           "99"
         ],
-        "time_seconds": 1.23
+        "time_seconds": 1.68
       },
       {
         "question_id": "107",
@@ -1364,7 +1353,7 @@
           "256",
           "115"
         ],
-        "time_seconds": 1.14
+        "time_seconds": 1.71
       },
       {
         "question_id": "108",
@@ -1375,7 +1364,7 @@
           "105",
           "104"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 1.59
       },
       {
         "question_id": "109",
@@ -1386,7 +1375,7 @@
           "125",
           "114"
         ],
-        "time_seconds": 0.96
+        "time_seconds": 1.55
       },
       {
         "question_id": "110",
@@ -1397,7 +1386,7 @@
           "113",
           "58"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 1.63
       },
       {
         "question_id": "111",
@@ -1408,7 +1397,7 @@
           "110",
           "113"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.81
       },
       {
         "question_id": "112",
@@ -1419,7 +1408,7 @@
           "110",
           "121"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 5.67
       },
       {
         "question_id": "113",
@@ -1430,7 +1419,7 @@
           "110",
           "119"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.69
       },
       {
         "question_id": "114",
@@ -1441,7 +1430,7 @@
           "114",
           "109"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 1.63
       },
       {
         "question_id": "115",
@@ -1452,7 +1441,7 @@
           "113",
           "122"
         ],
-        "time_seconds": 0.93
+        "time_seconds": 1.58
       },
       {
         "question_id": "116",
@@ -1463,7 +1452,7 @@
           "127",
           "130"
         ],
-        "time_seconds": 1.15
+        "time_seconds": 1.87
       },
       {
         "question_id": "117",
@@ -1474,7 +1463,7 @@
           "112",
           "108"
         ],
-        "time_seconds": 1.21
+        "time_seconds": 1.87
       },
       {
         "question_id": "118",
@@ -1485,7 +1474,7 @@
           "118",
           "110"
         ],
-        "time_seconds": 1.12
+        "time_seconds": 2.21
       },
       {
         "question_id": "119",
@@ -1496,7 +1485,7 @@
           "118",
           "110"
         ],
-        "time_seconds": 1.12
+        "time_seconds": 1.48
       },
       {
         "question_id": "120",
@@ -1507,7 +1496,7 @@
           "121",
           "110"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.83
       },
       {
         "question_id": "121",
@@ -1518,7 +1507,7 @@
           "110",
           "112"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 2.25
       },
       {
         "question_id": "122",
@@ -1529,7 +1518,7 @@
           "115",
           "121"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 1.79
       },
       {
         "question_id": "123",
@@ -1538,9 +1527,9 @@
         "retrieved_ids": [
           "123",
           "101",
-          "136"
+          "121"
         ],
-        "time_seconds": 1.18
+        "time_seconds": 1.39
       },
       {
         "question_id": "124",
@@ -1551,7 +1540,7 @@
           "101",
           "221"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 1.63
       },
       {
         "question_id": "125",
@@ -1562,7 +1551,7 @@
           "114",
           "109"
         ],
-        "time_seconds": 0.96
+        "time_seconds": 1.68
       },
       {
         "question_id": "126",
@@ -1573,7 +1562,7 @@
           "126",
           "120"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 2.07
       },
       {
         "question_id": "127",
@@ -1584,7 +1573,7 @@
           "116",
           "130"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 1.86
       },
       {
         "question_id": "128",
@@ -1595,7 +1584,7 @@
           "205",
           "211"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.53
       },
       {
         "question_id": "129",
@@ -1606,7 +1595,7 @@
           "129",
           "108"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.78
       },
       {
         "question_id": "130",
@@ -1617,7 +1606,7 @@
           "135",
           "132"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 2.31
       },
       {
         "question_id": "131",
@@ -1628,7 +1617,7 @@
           "136",
           "110"
         ],
-        "time_seconds": 1.1
+        "time_seconds": 3.81
       },
       {
         "question_id": "132",
@@ -1639,7 +1628,7 @@
           "130",
           "135"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.94
       },
       {
         "question_id": "133",
@@ -1650,7 +1639,7 @@
           "111",
           "17"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 1.55
       },
       {
         "question_id": "134",
@@ -1661,7 +1650,7 @@
           "256",
           "92"
         ],
-        "time_seconds": 0.97
+        "time_seconds": 1.57
       },
       {
         "question_id": "135",
@@ -1672,7 +1661,7 @@
           "130",
           "132"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.64
       },
       {
         "question_id": "136",
@@ -1683,7 +1672,7 @@
           "131",
           "119"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.64
       },
       {
         "question_id": "137",
@@ -1694,7 +1683,7 @@
           "140",
           "162"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 2.1
       },
       {
         "question_id": "138",
@@ -1705,7 +1694,7 @@
           "137",
           "140"
         ],
-        "time_seconds": 1.04
+        "time_seconds": 1.79
       },
       {
         "question_id": "139",
@@ -1716,7 +1705,7 @@
           "137",
           "160"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.6
       },
       {
         "question_id": "140",
@@ -1727,7 +1716,7 @@
           "162",
           "137"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 1.61
       },
       {
         "question_id": "141",
@@ -1735,10 +1724,10 @@
         "passed": true,
         "retrieved_ids": [
           "141",
-          "137",
-          "179"
+          "179",
+          "175"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.7
       },
       {
         "question_id": "142",
@@ -1749,7 +1738,7 @@
           "168",
           "163"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.65
       },
       {
         "question_id": "143",
@@ -1757,10 +1746,10 @@
         "passed": true,
         "retrieved_ids": [
           "143",
-          "137",
-          "111"
+          "111",
+          "147"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.79
       },
       {
         "question_id": "144",
@@ -1771,7 +1760,7 @@
           "104",
           "170"
         ],
-        "time_seconds": 0.97
+        "time_seconds": 1.66
       },
       {
         "question_id": "145",
@@ -1779,10 +1768,10 @@
         "passed": true,
         "retrieved_ids": [
           "145",
-          "137",
-          "163"
+          "163",
+          "180"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 1.47
       },
       {
         "question_id": "146",
@@ -1793,7 +1782,7 @@
           "137",
           "138"
         ],
-        "time_seconds": 0.88
+        "time_seconds": 1.61
       },
       {
         "question_id": "147",
@@ -1804,7 +1793,7 @@
           "211",
           "153"
         ],
-        "time_seconds": 0.93
+        "time_seconds": 1.21
       },
       {
         "question_id": "148",
@@ -1813,9 +1802,9 @@
         "retrieved_ids": [
           "148",
           "175",
-          "152"
+          "153"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.56
       },
       {
         "question_id": "149",
@@ -1826,7 +1815,7 @@
           "163",
           "53"
         ],
-        "time_seconds": 1.17
+        "time_seconds": 1.68
       },
       {
         "question_id": "150",
@@ -1834,10 +1823,10 @@
         "passed": true,
         "retrieved_ids": [
           "150",
-          "63",
-          "137"
+          "137",
+          "63"
         ],
-        "time_seconds": 1.04
+        "time_seconds": 1.87
       },
       {
         "question_id": "151",
@@ -1848,7 +1837,7 @@
           "55",
           "58"
         ],
-        "time_seconds": 1.6
+        "time_seconds": 4.98
       },
       {
         "question_id": "152",
@@ -1857,9 +1846,9 @@
         "retrieved_ids": [
           "152",
           "174",
-          "137"
+          "173"
         ],
-        "time_seconds": 1.16
+        "time_seconds": 1.67
       },
       {
         "question_id": "153",
@@ -1870,18 +1859,18 @@
           "250",
           "147"
         ],
-        "time_seconds": 1.24
+        "time_seconds": 1.85
       },
       {
         "question_id": "154",
-        "question": "ما هي الدرجة التي ترصد للمقرر المعادل، وما هو الحد الأدنى لها؟ما هي الدرجة التي ترصد للمقرر المعادل، وما هو الحد الأدنى لها؟",
+        "question": "ما هي الدرجة التي ترصد للمقرر المعادل، وما هو الحد الأدنى لها؟",
         "passed": true,
         "retrieved_ids": [
           "154",
           "54",
           "44"
         ],
-        "time_seconds": 1.06
+        "time_seconds": 1.68
       },
       {
         "question_id": "155",
@@ -1892,18 +1881,18 @@
           "155",
           "180"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.94
       },
       {
         "question_id": "156",
-        "question": "ما هو الحد الأدنى للتكافؤ المطلوب بين المقررات المعادلة ومفردات المقرر؟",
+        "question": "ما هو الحد الأدنى للتكافؤ المطلوب بين المقررات المعادلة ومفردات المقرر للطالب المحول من خارج الجامعة؟",
         "passed": true,
         "retrieved_ids": [
           "178",
           "156",
           "186"
         ],
-        "time_seconds": 0.97
+        "time_seconds": 1.53
       },
       {
         "question_id": "157",
@@ -1914,7 +1903,7 @@
           "181",
           "187"
         ],
-        "time_seconds": 1.48
+        "time_seconds": 1.61
       },
       {
         "question_id": "158",
@@ -1923,9 +1912,9 @@
         "retrieved_ids": [
           "158",
           "120",
-          "121"
+          "137"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.75
       },
       {
         "question_id": "159",
@@ -1933,10 +1922,10 @@
         "passed": true,
         "retrieved_ids": [
           "159",
-          "154",
-          "54"
+          "54",
+          "153"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.71
       },
       {
         "question_id": "160",
@@ -1947,7 +1936,7 @@
           "162",
           "139"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.78
       },
       {
         "question_id": "161",
@@ -1958,7 +1947,7 @@
           "174",
           "146"
         ],
-        "time_seconds": 1.25
+        "time_seconds": 1.54
       },
       {
         "question_id": "162",
@@ -1969,7 +1958,7 @@
           "140",
           "174"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 1.79
       },
       {
         "question_id": "163",
@@ -1980,7 +1969,7 @@
           "149",
           "145"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 2.03
       },
       {
         "question_id": "164",
@@ -1991,7 +1980,7 @@
           "163",
           "160"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 1.7
       },
       {
         "question_id": "165",
@@ -2002,7 +1991,7 @@
           "149",
           "163"
         ],
-        "time_seconds": 0.92
+        "time_seconds": 1.65
       },
       {
         "question_id": "166",
@@ -2013,7 +2002,7 @@
           "174",
           "173"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 1.78
       },
       {
         "question_id": "167",
@@ -2024,7 +2013,7 @@
           "168",
           "149"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.37
       },
       {
         "question_id": "168",
@@ -2035,7 +2024,7 @@
           "142",
           "167"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.85
       },
       {
         "question_id": "169",
@@ -2046,7 +2035,7 @@
           "170",
           "144"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.54
       },
       {
         "question_id": "170",
@@ -2057,7 +2046,7 @@
           "169",
           "162"
         ],
-        "time_seconds": 1.18
+        "time_seconds": 4.73
       },
       {
         "question_id": "171",
@@ -2068,7 +2057,7 @@
           "171",
           "166"
         ],
-        "time_seconds": 1.18
+        "time_seconds": 2.05
       },
       {
         "question_id": "172",
@@ -2079,7 +2068,7 @@
           "193",
           "167"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.69
       },
       {
         "question_id": "173",
@@ -2090,7 +2079,7 @@
           "174",
           "32"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 1.76
       },
       {
         "question_id": "174",
@@ -2101,7 +2090,7 @@
           "173",
           "32"
         ],
-        "time_seconds": 1.21
+        "time_seconds": 1.7
       },
       {
         "question_id": "175",
@@ -2112,7 +2101,7 @@
           "179",
           "176"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 2.44
       },
       {
         "question_id": "176",
@@ -2123,7 +2112,7 @@
           "177",
           "23"
         ],
-        "time_seconds": 1.14
+        "time_seconds": 1.71
       },
       {
         "question_id": "177",
@@ -2134,18 +2123,18 @@
           "177",
           "23"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 1.61
       },
       {
         "question_id": "178",
-        "question": "ما هو الحد الأدنى للتكافؤ المطلوب بين المقررات المعادلة ومفردات المقرر؟",
+        "question": "ما هو الحد الأدنى للتكافؤ المطلوب بين المقررات المعادلة ومفردات المقرر للطالب المحول داخل الجامعة؟",
         "passed": true,
         "retrieved_ids": [
           "178",
           "156",
           "186"
         ],
-        "time_seconds": 1.36
+        "time_seconds": 1.69
       },
       {
         "question_id": "179",
@@ -2156,7 +2145,7 @@
           "141",
           "175"
         ],
-        "time_seconds": 1.25
+        "time_seconds": 2.11
       },
       {
         "question_id": "180",
@@ -2167,7 +2156,7 @@
           "205",
           "211"
         ],
-        "time_seconds": 1.04
+        "time_seconds": 1.59
       },
       {
         "question_id": "181",
@@ -2178,7 +2167,7 @@
           "187",
           "18"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.82
       },
       {
         "question_id": "182",
@@ -2189,7 +2178,7 @@
           "187",
           "181"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 9.08
       },
       {
         "question_id": "183",
@@ -2200,7 +2189,7 @@
           "23",
           "177"
         ],
-        "time_seconds": 1.42
+        "time_seconds": 2.05
       },
       {
         "question_id": "184",
@@ -2211,7 +2200,7 @@
           "188",
           "215"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 5.93
       },
       {
         "question_id": "185",
@@ -2220,20 +2209,20 @@
         "retrieved_ids": [
           "185",
           "246",
-          "363"
+          "364"
         ],
-        "time_seconds": 1.37
+        "time_seconds": 1.48
       },
       {
         "question_id": "186",
         "question": "ما هو الحد الأدنى للتكافؤ المطلوب بين المقررات المعادلة ومفردات المقرر للطالب الزائر؟",
         "passed": true,
         "retrieved_ids": [
-          "186",
           "178",
+          "186",
           "156"
         ],
-        "time_seconds": 0.96
+        "time_seconds": 1.5
       },
       {
         "question_id": "187",
@@ -2244,7 +2233,7 @@
           "182",
           "181"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.48
       },
       {
         "question_id": "188",
@@ -2255,7 +2244,7 @@
           "184",
           "101"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.51
       },
       {
         "question_id": "189",
@@ -2266,7 +2255,7 @@
           "179",
           "181"
         ],
-        "time_seconds": 0.91
+        "time_seconds": 1.78
       },
       {
         "question_id": "190",
@@ -2275,9 +2264,9 @@
         "retrieved_ids": [
           "190",
           "181",
-          "176"
+          "250"
         ],
-        "time_seconds": 0.9
+        "time_seconds": 1.62
       },
       {
         "question_id": "191",
@@ -2288,7 +2277,7 @@
           "181",
           "184"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 1.68
       },
       {
         "question_id": "192",
@@ -2299,7 +2288,7 @@
           "205",
           "111"
         ],
-        "time_seconds": 1.08
+        "time_seconds": 1.96
       },
       {
         "question_id": "193",
@@ -2310,7 +2299,7 @@
           "181",
           "187"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.52
       },
       {
         "question_id": "194",
@@ -2321,18 +2310,18 @@
           "196",
           "13"
         ],
-        "time_seconds": 1.13
+        "time_seconds": 1.94
       },
       {
         "question_id": "195",
         "question": "متى يعقد الاختبار النهائي للمقرر الدراسي، وهل يجوز الاستثناء من ذلك؟",
-        "passed": true,
+        "passed": false,
         "retrieved_ids": [
-          "195",
-          "14",
-          "211"
+          "211",
+          "215",
+          "214"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 2.16
       },
       {
         "question_id": "196",
@@ -2343,18 +2332,18 @@
           "192",
           "13"
         ],
-        "time_seconds": 0.91
+        "time_seconds": 1.7
       },
       {
         "question_id": "197",
         "question": "متى يجب إبلاغ الطالب بدرجة الأعمال الفصلية؟",
-        "passed": true,
+        "passed": false,
         "retrieved_ids": [
-          "197",
           "212",
-          "58"
+          "58",
+          "111"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.25
       },
       {
         "question_id": "198",
@@ -2365,7 +2354,7 @@
           "68",
           "31"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.55
       },
       {
         "question_id": "199",
@@ -2376,7 +2365,7 @@
           "199",
           "229"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.63
       },
       {
         "question_id": "200",
@@ -2387,7 +2376,7 @@
           "199",
           "194"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 1.51
       },
       {
         "question_id": "201",
@@ -2398,7 +2387,7 @@
           "202",
           "203"
         ],
-        "time_seconds": 1.04
+        "time_seconds": 1.71
       },
       {
         "question_id": "202",
@@ -2409,7 +2398,7 @@
           "201",
           "3"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.6
       },
       {
         "question_id": "203",
@@ -2417,10 +2406,10 @@
         "passed": true,
         "retrieved_ids": [
           "203",
-          "54",
-          "154"
+          "154",
+          "54"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 6.9
       },
       {
         "question_id": "204",
@@ -2431,7 +2420,7 @@
           "91",
           "233"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 1.67
       },
       {
         "question_id": "205",
@@ -2440,9 +2429,9 @@
         "retrieved_ids": [
           "205",
           "206",
-          "210"
+          "79"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 1.81
       },
       {
         "question_id": "206",
@@ -2453,7 +2442,7 @@
           "205",
           "239"
         ],
-        "time_seconds": 1.37
+        "time_seconds": 2.01
       },
       {
         "question_id": "207",
@@ -2464,7 +2453,7 @@
           "79",
           "210"
         ],
-        "time_seconds": 1.28
+        "time_seconds": 1.75
       },
       {
         "question_id": "208",
@@ -2475,7 +2464,7 @@
           "206",
           "210"
         ],
-        "time_seconds": 1.12
+        "time_seconds": 1.82
       },
       {
         "question_id": "209",
@@ -2486,7 +2475,7 @@
           "206",
           "208"
         ],
-        "time_seconds": 1.06
+        "time_seconds": 1.56
       },
       {
         "question_id": "210",
@@ -2494,10 +2483,10 @@
         "passed": true,
         "retrieved_ids": [
           "210",
-          "206",
-          "208"
+          "83",
+          "206"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.68
       },
       {
         "question_id": "211",
@@ -2508,7 +2497,7 @@
           "216",
           "180"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.8
       },
       {
         "question_id": "212",
@@ -2519,7 +2508,7 @@
           "211",
           "216"
         ],
-        "time_seconds": 1.15
+        "time_seconds": 1.88
       },
       {
         "question_id": "213",
@@ -2528,9 +2517,9 @@
         "retrieved_ids": [
           "213",
           "211",
-          "136"
+          "313"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.43
       },
       {
         "question_id": "214",
@@ -2541,7 +2530,7 @@
           "215",
           "211"
         ],
-        "time_seconds": 1.4
+        "time_seconds": 1.7
       },
       {
         "question_id": "215",
@@ -2552,7 +2541,7 @@
           "214",
           "211"
         ],
-        "time_seconds": 1.06
+        "time_seconds": 1.71
       },
       {
         "question_id": "216",
@@ -2563,7 +2552,7 @@
           "211",
           "54"
         ],
-        "time_seconds": 1.11
+        "time_seconds": 1.75
       },
       {
         "question_id": "217",
@@ -2574,7 +2563,7 @@
           "265",
           "211"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.92
       },
       {
         "question_id": "218",
@@ -2585,7 +2574,7 @@
           "219",
           "224"
         ],
-        "time_seconds": 1.25
+        "time_seconds": 1.51
       },
       {
         "question_id": "219",
@@ -2596,7 +2585,7 @@
           "220",
           "218"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 1.98
       },
       {
         "question_id": "220",
@@ -2607,7 +2596,7 @@
           "124",
           "221"
         ],
-        "time_seconds": 1.13
+        "time_seconds": 1.76
       },
       {
         "question_id": "221",
@@ -2618,7 +2607,7 @@
           "220",
           "124"
         ],
-        "time_seconds": 1.04
+        "time_seconds": 5.44
       },
       {
         "question_id": "222",
@@ -2627,9 +2616,9 @@
         "retrieved_ids": [
           "222",
           "226",
-          "221"
+          "220"
         ],
-        "time_seconds": 1.22
+        "time_seconds": 1.61
       },
       {
         "question_id": "223",
@@ -2640,7 +2629,7 @@
           "221",
           "227"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.43
       },
       {
         "question_id": "224",
@@ -2651,7 +2640,7 @@
           "228",
           "221"
         ],
-        "time_seconds": 1.06
+        "time_seconds": 1.45
       },
       {
         "question_id": "225",
@@ -2662,7 +2651,7 @@
           "228",
           "219"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.62
       },
       {
         "question_id": "226",
@@ -2671,9 +2660,9 @@
         "retrieved_ids": [
           "226",
           "222",
-          "32"
+          "255"
         ],
-        "time_seconds": 0.91
+        "time_seconds": 1.64
       },
       {
         "question_id": "227",
@@ -2684,7 +2673,7 @@
           "32",
           "223"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.86
       },
       {
         "question_id": "228",
@@ -2695,7 +2684,7 @@
           "173",
           "174"
         ],
-        "time_seconds": 1.1
+        "time_seconds": 1.53
       },
       {
         "question_id": "229",
@@ -2704,9 +2693,9 @@
         "retrieved_ids": [
           "229",
           "352",
-          "358"
+          "110"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.59
       },
       {
         "question_id": "230",
@@ -2715,9 +2704,9 @@
         "retrieved_ids": [
           "230",
           "229",
-          "358"
+          "110"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.49
       },
       {
         "question_id": "231",
@@ -2728,7 +2717,7 @@
           "318",
           "111"
         ],
-        "time_seconds": 1.1
+        "time_seconds": 1.42
       },
       {
         "question_id": "232",
@@ -2736,10 +2725,10 @@
         "passed": true,
         "retrieved_ids": [
           "232",
-          "253",
-          "229"
+          "229",
+          "211"
         ],
-        "time_seconds": 1.16
+        "time_seconds": 1.66
       },
       {
         "question_id": "233",
@@ -2750,7 +2739,7 @@
           "71",
           "213"
         ],
-        "time_seconds": 1.27
+        "time_seconds": 1.75
       },
       {
         "question_id": "234",
@@ -2761,7 +2750,7 @@
           "236",
           "241"
         ],
-        "time_seconds": 1.99
+        "time_seconds": 1.94
       },
       {
         "question_id": "235",
@@ -2772,7 +2761,7 @@
           "235",
           "241"
         ],
-        "time_seconds": 2.03
+        "time_seconds": 1.95
       },
       {
         "question_id": "236",
@@ -2783,7 +2772,7 @@
           "235",
           "241"
         ],
-        "time_seconds": 2.07
+        "time_seconds": 1.59
       },
       {
         "question_id": "237",
@@ -2794,7 +2783,7 @@
           "241",
           "236"
         ],
-        "time_seconds": 1.84
+        "time_seconds": 2.18
       },
       {
         "question_id": "238",
@@ -2803,9 +2792,9 @@
         "retrieved_ids": [
           "239",
           "238",
-          "19"
+          "378"
         ],
-        "time_seconds": 1.78
+        "time_seconds": 1.9
       },
       {
         "question_id": "239",
@@ -2813,21 +2802,21 @@
         "passed": true,
         "retrieved_ids": [
           "239",
-          "241",
-          "238"
+          "378",
+          "241"
         ],
-        "time_seconds": 1.86
+        "time_seconds": 1.43
       },
       {
         "question_id": "240",
         "question": "كيف يتم احتساب التقديرات التي يحصل عليها الطالب في كل مقرر دراسي؟",
         "passed": true,
         "retrieved_ids": [
-          "211",
           "240",
+          "211",
           "216"
         ],
-        "time_seconds": 1.85
+        "time_seconds": 6.29
       },
       {
         "question_id": "241",
@@ -2838,7 +2827,7 @@
           "242",
           "237"
         ],
-        "time_seconds": 1.8
+        "time_seconds": 2.05
       },
       {
         "question_id": "242",
@@ -2849,7 +2838,7 @@
           "241",
           "244"
         ],
-        "time_seconds": 1.9
+        "time_seconds": 1.56
       },
       {
         "question_id": "243",
@@ -2860,7 +2849,7 @@
           "79",
           "80"
         ],
-        "time_seconds": 1.81
+        "time_seconds": 1.6
       },
       {
         "question_id": "244",
@@ -2871,7 +2860,7 @@
           "241",
           "242"
         ],
-        "time_seconds": 1.75
+        "time_seconds": 1.68
       },
       {
         "question_id": "245",
@@ -2882,7 +2871,7 @@
           "180",
           "194"
         ],
-        "time_seconds": 1.8
+        "time_seconds": 2.11
       },
       {
         "question_id": "246",
@@ -2893,7 +2882,7 @@
           "252",
           "247"
         ],
-        "time_seconds": 1.84
+        "time_seconds": 1.65
       },
       {
         "question_id": "247",
@@ -2904,7 +2893,7 @@
           "247",
           "246"
         ],
-        "time_seconds": 1.75
+        "time_seconds": 1.96
       },
       {
         "question_id": "248",
@@ -2915,7 +2904,7 @@
           "39",
           "68"
         ],
-        "time_seconds": 1.78
+        "time_seconds": 1.9
       },
       {
         "question_id": "249",
@@ -2926,7 +2915,7 @@
           "255",
           "221"
         ],
-        "time_seconds": 1.78
+        "time_seconds": 1.45
       },
       {
         "question_id": "250",
@@ -2937,7 +2926,7 @@
           "119",
           "54"
         ],
-        "time_seconds": 1.84
+        "time_seconds": 1.94
       },
       {
         "question_id": "251",
@@ -2946,9 +2935,9 @@
         "retrieved_ids": [
           "251",
           "203",
-          "54"
+          "250"
         ],
-        "time_seconds": 1.81
+        "time_seconds": 2.17
       },
       {
         "question_id": "252",
@@ -2959,18 +2948,18 @@
           "246",
           "247"
         ],
-        "time_seconds": 1.97
+        "time_seconds": 1.96
       },
       {
         "question_id": "253",
         "question": "من يختص بتحديد المقررات التي يعيدها الطالب لرفع معدله، وما هي المدة المتاحة؟",
         "passed": true,
         "retrieved_ids": [
-          "253",
+          "211",
           "250",
-          "211"
+          "253"
         ],
-        "time_seconds": 1.93
+        "time_seconds": 2.14
       },
       {
         "question_id": "254",
@@ -2981,7 +2970,7 @@
           "255",
           "216"
         ],
-        "time_seconds": 1.96
+        "time_seconds": 2.07
       },
       {
         "question_id": "255",
@@ -2990,9 +2979,9 @@
         "retrieved_ids": [
           "255",
           "216",
-          "110"
+          "250"
         ],
-        "time_seconds": 1.9
+        "time_seconds": 2.65
       },
       {
         "question_id": "256",
@@ -3000,10 +2989,10 @@
         "passed": true,
         "retrieved_ids": [
           "256",
-          "250",
-          "110"
+          "110",
+          "250"
         ],
-        "time_seconds": 2.17
+        "time_seconds": 5.22
       },
       {
         "question_id": "257",
@@ -3022,21 +3011,21 @@
         "passed": false,
         "retrieved_ids": [
           "343",
-          "333",
-          "181"
+          "250",
+          "333"
         ],
-        "time_seconds": 1.47
+        "time_seconds": 1.86
       },
       {
         "question_id": "259",
         "question": "هل يجوز لمجلس الجامعة تغيير المدد الزمنية المحددة في المادة الأولى؟",
-        "passed": true,
+        "passed": false,
         "retrieved_ids": [
-          "259",
           "68",
-          "250"
+          "232",
+          "3"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.99
       },
       {
         "question_id": "260",
@@ -3044,10 +3033,10 @@
         "passed": true,
         "retrieved_ids": [
           "260",
-          "63",
-          "137"
+          "137",
+          "63"
         ],
-        "time_seconds": 0.96
+        "time_seconds": 1.49
       },
       {
         "question_id": "261",
@@ -3058,29 +3047,29 @@
           "49",
           "72"
         ],
-        "time_seconds": 1.28
+        "time_seconds": 1.62
       },
       {
         "question_id": "262",
         "question": "ما هي صلاحيات مجلس الجامعة بخصوص الطلبة الموهوبين والمتميزين؟",
-        "passed": true,
+        "passed": false,
         "retrieved_ids": [
-          "262",
-          "367",
+          "368",
+          "273",
           "153"
         ],
-        "time_seconds": 1.06
+        "time_seconds": 1.52
       },
       {
         "question_id": "263",
         "question": "هل تتاح الفرصة لطلاب الثانوية العامة بدراسة مقررات في الجامعة؟",
-        "passed": true,
+        "passed": false,
         "retrieved_ids": [
-          "263",
-          "153",
-          "253"
+          "250",
+          "249",
+          "72"
         ],
-        "time_seconds": 1.26
+        "time_seconds": 1.92
       },
       {
         "question_id": "264",
@@ -3091,7 +3080,7 @@
           "322",
           "280"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.7
       },
       {
         "question_id": "265",
@@ -3102,7 +3091,7 @@
           "217",
           "266"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.51
       },
       {
         "question_id": "266",
@@ -3113,7 +3102,7 @@
           "265",
           "27"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 1.46
       },
       {
         "question_id": "267",
@@ -3124,7 +3113,7 @@
           "27",
           "268"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 2.04
       },
       {
         "question_id": "268",
@@ -3133,9 +3122,9 @@
         "retrieved_ids": [
           "268",
           "27",
-          "267"
+          "5"
         ],
-        "time_seconds": 1.26
+        "time_seconds": 1.44
       },
       {
         "question_id": "269",
@@ -3146,7 +3135,7 @@
           "324",
           "343"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.88
       },
       {
         "question_id": "270",
@@ -3155,20 +3144,20 @@
         "retrieved_ids": [
           "270",
           "324",
-          "325"
+          "307"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 1.53
       },
       {
         "question_id": "271",
         "question": "ما هو تعريف المخالفة؟",
         "passed": true,
         "retrieved_ids": [
-          "307",
-          "309",
+          "310",
+          "308",
           "271"
         ],
-        "time_seconds": 1.09
+        "time_seconds": 2.43
       },
       {
         "question_id": "272",
@@ -3177,20 +3166,20 @@
         "retrieved_ids": [
           "272",
           "312",
-          "319"
+          "313"
         ],
-        "time_seconds": 1.29
+        "time_seconds": 1.67
       },
       {
         "question_id": "273",
         "question": "من هو صاحب الصلاحية؟",
-        "passed": false,
+        "passed": true,
         "retrieved_ids": [
-          "367",
-          "366",
-          "282"
+          "273",
+          "368",
+          "366"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.38
       },
       {
         "question_id": "274",
@@ -3201,7 +3190,7 @@
           "285",
           "300"
         ],
-        "time_seconds": 0.92
+        "time_seconds": 1.57
       },
       {
         "question_id": "275",
@@ -3210,9 +3199,9 @@
         "retrieved_ids": [
           "275",
           "26",
-          "308"
+          "279"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 5.72
       },
       {
         "question_id": "276",
@@ -3223,7 +3212,7 @@
           "299",
           "295"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.75
       },
       {
         "question_id": "277",
@@ -3231,10 +3220,10 @@
         "passed": true,
         "retrieved_ids": [
           "277",
-          "309",
-          "306"
+          "308",
+          "309"
         ],
-        "time_seconds": 1.09
+        "time_seconds": 1.39
       },
       {
         "question_id": "278",
@@ -3245,7 +3234,7 @@
           "279",
           "288"
         ],
-        "time_seconds": 1.06
+        "time_seconds": 1.55
       },
       {
         "question_id": "279",
@@ -3256,7 +3245,7 @@
           "278",
           "275"
         ],
-        "time_seconds": 1.3
+        "time_seconds": 1.44
       },
       {
         "question_id": "280",
@@ -3267,7 +3256,7 @@
           "281",
           "282"
         ],
-        "time_seconds": 1.15
+        "time_seconds": 1.53
       },
       {
         "question_id": "281",
@@ -3275,10 +3264,10 @@
         "passed": true,
         "retrieved_ids": [
           "281",
-          "309",
-          "282"
+          "282",
+          "309"
         ],
-        "time_seconds": 1.22
+        "time_seconds": 1.63
       },
       {
         "question_id": "282",
@@ -3286,10 +3275,10 @@
         "passed": true,
         "retrieved_ids": [
           "282",
-          "310",
-          "309"
+          "313",
+          "318"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.32
       },
       {
         "question_id": "283",
@@ -3300,7 +3289,7 @@
           "319",
           "312"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 1.57
       },
       {
         "question_id": "284",
@@ -3311,7 +3300,7 @@
           "285",
           "300"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.57
       },
       {
         "question_id": "285",
@@ -3322,7 +3311,7 @@
           "284",
           "300"
         ],
-        "time_seconds": 0.94
+        "time_seconds": 1.62
       },
       {
         "question_id": "286",
@@ -3333,7 +3322,7 @@
           "375",
           "293"
         ],
-        "time_seconds": 1.98
+        "time_seconds": 1.52
       },
       {
         "question_id": "287",
@@ -3341,10 +3330,10 @@
         "passed": true,
         "retrieved_ids": [
           "287",
-          "375",
-          "365"
+          "369",
+          "373"
         ],
-        "time_seconds": 1.79
+        "time_seconds": 1.47
       },
       {
         "question_id": "288",
@@ -3355,7 +3344,7 @@
           "284",
           "285"
         ],
-        "time_seconds": 2.0
+        "time_seconds": 2.18
       },
       {
         "question_id": "289",
@@ -3364,9 +3353,9 @@
         "retrieved_ids": [
           "289",
           "375",
-          "368"
+          "369"
         ],
-        "time_seconds": 2.0
+        "time_seconds": 1.96
       },
       {
         "question_id": "290",
@@ -3375,9 +3364,9 @@
         "retrieved_ids": [
           "290",
           "373",
-          "375"
+          "366"
         ],
-        "time_seconds": 2.05
+        "time_seconds": 1.93
       },
       {
         "question_id": "291",
@@ -3385,21 +3374,21 @@
         "passed": true,
         "retrieved_ids": [
           "291",
-          "374",
+          "375",
           "290"
         ],
-        "time_seconds": 1.99
+        "time_seconds": 1.76
       },
       {
         "question_id": "292",
         "question": "كيف تصدر قرارات اللجنة؟",
-        "passed": false,
+        "passed": true,
         "retrieved_ids": [
           "375",
-          "369",
+          "292",
           "376"
         ],
-        "time_seconds": 1.91
+        "time_seconds": 1.44
       },
       {
         "question_id": "293",
@@ -3407,10 +3396,10 @@
         "passed": true,
         "retrieved_ids": [
           "293",
-          "370",
-          "369"
+          "371",
+          "370"
         ],
-        "time_seconds": 1.82
+        "time_seconds": 1.51
       },
       {
         "question_id": "294",
@@ -3419,9 +3408,9 @@
         "retrieved_ids": [
           "294",
           "302",
-          "71"
+          "233"
         ],
-        "time_seconds": 0.93
+        "time_seconds": 5.77
       },
       {
         "question_id": "295",
@@ -3430,9 +3419,9 @@
         "retrieved_ids": [
           "295",
           "347",
-          "346"
+          "368"
         ],
-        "time_seconds": 1.24
+        "time_seconds": 1.75
       },
       {
         "question_id": "296",
@@ -3443,18 +3432,18 @@
           "47",
           "291"
         ],
-        "time_seconds": 1.19
+        "time_seconds": 1.71
       },
       {
         "question_id": "297",
         "question": "ما هي المدة المحددة للبت في المخالفات؟",
-        "passed": false,
+        "passed": true,
         "retrieved_ids": [
-          "229",
-          "368",
-          "352"
+          "297",
+          "369",
+          "83"
         ],
-        "time_seconds": 1.16
+        "time_seconds": 1.44
       },
       {
         "question_id": "298",
@@ -3465,7 +3454,7 @@
           "291",
           "293"
         ],
-        "time_seconds": 0.96
+        "time_seconds": 1.59
       },
       {
         "question_id": "299",
@@ -3474,9 +3463,9 @@
         "retrieved_ids": [
           "299",
           "288",
-          "339"
+          "372"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 1.43
       },
       {
         "question_id": "300",
@@ -3487,7 +3476,7 @@
           "285",
           "300"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.91
       },
       {
         "question_id": "301",
@@ -3498,7 +3487,7 @@
           "301",
           "285"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.86
       },
       {
         "question_id": "302",
@@ -3509,40 +3498,7 @@
           "302",
           "375"
         ],
-        "time_seconds": 0.94
-      },
-      {
-        "question_id": "303",
-        "question": "ممن تُشكل اللجنة العليا الدائمة للانضباط الطلابي؟",
-        "passed": false,
-        "retrieved_ids": [
-          "284",
-          "285",
-          "375"
-        ],
-        "time_seconds": 1.06
-      },
-      {
-        "question_id": "304",
-        "question": "ما هو اختصاص اللجنة العليا الدائمة للانضباط الطلابي؟",
-        "passed": false,
-        "retrieved_ids": [
-          "284",
-          "301",
-          "285"
-        ],
-        "time_seconds": 0.97
-      },
-      {
-        "question_id": "305",
-        "question": "من يتولى مراجعة القرارات النظامية الصادرة عن اللجنة العليا؟",
-        "passed": false,
-        "retrieved_ids": [
-          "376",
-          "375",
-          "369"
-        ],
-        "time_seconds": 1.24
+        "time_seconds": 1.82
       },
       {
         "question_id": "306",
@@ -3550,10 +3506,10 @@
         "passed": true,
         "retrieved_ids": [
           "306",
-          "307",
+          "310",
           "309"
         ],
-        "time_seconds": 1.16
+        "time_seconds": 1.42
       },
       {
         "question_id": "307",
@@ -3561,21 +3517,21 @@
         "passed": true,
         "retrieved_ids": [
           "307",
-          "309",
+          "308",
           "306"
         ],
-        "time_seconds": 1.13
+        "time_seconds": 1.5
       },
       {
         "question_id": "308",
         "question": "ما هي أمثلة المخالفات تجاه الغير؟",
-        "passed": false,
+        "passed": true,
         "retrieved_ids": [
+          "308",
           "309",
-          "307",
-          "306"
+          "310"
         ],
-        "time_seconds": 1.31
+        "time_seconds": 1.32
       },
       {
         "question_id": "309",
@@ -3583,21 +3539,21 @@
         "passed": true,
         "retrieved_ids": [
           "309",
-          "306",
+          "308",
           "307"
         ],
-        "time_seconds": 1.37
+        "time_seconds": 1.65
       },
       {
         "question_id": "310",
         "question": "ما هي أمثلة المخالفات التقنية؟",
         "passed": true,
         "retrieved_ids": [
-          "307",
           "310",
+          "308",
           "309"
         ],
-        "time_seconds": 1.07
+        "time_seconds": 1.62
       },
       {
         "question_id": "311",
@@ -3605,10 +3561,10 @@
         "passed": true,
         "retrieved_ids": [
           "311",
-          "307",
+          "310",
           "306"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.36
       },
       {
         "question_id": "312",
@@ -3616,10 +3572,10 @@
         "passed": true,
         "retrieved_ids": [
           "312",
-          "309",
+          "313",
           "310"
         ],
-        "time_seconds": 1.28
+        "time_seconds": 1.49
       },
       {
         "question_id": "313",
@@ -3630,7 +3586,7 @@
           "318",
           "358"
         ],
-        "time_seconds": 1.25
+        "time_seconds": 1.42
       },
       {
         "question_id": "314",
@@ -3641,7 +3597,7 @@
           "312",
           "313"
         ],
-        "time_seconds": 1.01
+        "time_seconds": 2.5
       },
       {
         "question_id": "315",
@@ -3652,7 +3608,7 @@
           "292",
           "318"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.43
       },
       {
         "question_id": "316",
@@ -3660,10 +3616,10 @@
         "passed": true,
         "retrieved_ids": [
           "316",
-          "313",
-          "370"
+          "371",
+          "369"
         ],
-        "time_seconds": 0.98
+        "time_seconds": 1.68
       },
       {
         "question_id": "317",
@@ -3671,10 +3627,10 @@
         "passed": true,
         "retrieved_ids": [
           "317",
-          "314",
-          "280"
+          "322",
+          "318"
         ],
-        "time_seconds": 1.28
+        "time_seconds": 1.81
       },
       {
         "question_id": "318",
@@ -3685,7 +3641,7 @@
           "101",
           "94"
         ],
-        "time_seconds": 2.08
+        "time_seconds": 1.9
       },
       {
         "question_id": "319",
@@ -3696,7 +3652,7 @@
           "320",
           "313"
         ],
-        "time_seconds": 1.74
+        "time_seconds": 1.89
       },
       {
         "question_id": "320",
@@ -3707,18 +3663,18 @@
           "319",
           "299"
         ],
-        "time_seconds": 1.76
+        "time_seconds": 1.39
       },
       {
         "question_id": "321",
         "question": "ماذا يحدث للقرارات واللوائح السابقة التي تتعارض مع هذه القواعد؟",
         "passed": true,
         "retrieved_ids": [
-          "267",
           "321",
-          "323"
+          "323",
+          "377"
         ],
-        "time_seconds": 1.75
+        "time_seconds": 1.39
       },
       {
         "question_id": "322",
@@ -3729,7 +3685,7 @@
           "280",
           "322"
         ],
-        "time_seconds": 1.8
+        "time_seconds": 1.41
       },
       {
         "question_id": "323",
@@ -3740,7 +3696,7 @@
           "377",
           "27"
         ],
-        "time_seconds": 1.8
+        "time_seconds": 1.33
       },
       {
         "question_id": "324",
@@ -3749,20 +3705,20 @@
         "retrieved_ids": [
           "324",
           "325",
-          "67"
+          "269"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.47
       },
       {
         "question_id": "325",
         "question": "ماذا يُقصد بجهات الجامعة؟",
         "passed": true,
         "retrieved_ids": [
-          "325",
           "307",
-          "304"
+          "325",
+          "306"
         ],
-        "time_seconds": 0.97
+        "time_seconds": 1.46
       },
       {
         "question_id": "326",
@@ -3770,10 +3726,10 @@
         "passed": true,
         "retrieved_ids": [
           "326",
-          "280",
-          "332"
+          "332",
+          "327"
         ],
-        "time_seconds": 1.02
+        "time_seconds": 1.38
       },
       {
         "question_id": "327",
@@ -3784,7 +3740,7 @@
           "261",
           "269"
         ],
-        "time_seconds": 1.0
+        "time_seconds": 1.37
       },
       {
         "question_id": "328",
@@ -3792,10 +3748,10 @@
         "passed": true,
         "retrieved_ids": [
           "328",
-          "271",
-          "307"
+          "308",
+          "271"
         ],
-        "time_seconds": 1.11
+        "time_seconds": 1.33
       },
       {
         "question_id": "329",
@@ -3803,10 +3759,10 @@
         "passed": true,
         "retrieved_ids": [
           "329",
-          "365",
-          "374"
+          "366",
+          "375"
         ],
-        "time_seconds": 1.24
+        "time_seconds": 1.41
       },
       {
         "question_id": "330",
@@ -3815,9 +3771,9 @@
         "retrieved_ids": [
           "331",
           "330",
-          "371"
+          "372"
         ],
-        "time_seconds": 0.99
+        "time_seconds": 1.53
       },
       {
         "question_id": "331",
@@ -3826,9 +3782,9 @@
         "retrieved_ids": [
           "331",
           "330",
-          "371"
+          "372"
         ],
-        "time_seconds": 1.18
+        "time_seconds": 1.42
       },
       {
         "question_id": "332",
@@ -3837,9 +3793,9 @@
         "retrieved_ids": [
           "332",
           "316",
-          "293"
+          "363"
         ],
-        "time_seconds": 1.03
+        "time_seconds": 1.54
       },
       {
         "question_id": "333",
@@ -3850,7 +3806,7 @@
           "334",
           "335"
         ],
-        "time_seconds": 0.95
+        "time_seconds": 1.4
       },
       {
         "question_id": "334",
@@ -3861,18 +3817,18 @@
           "335",
           "346"
         ],
-        "time_seconds": 1.05
+        "time_seconds": 1.35
       },
       {
         "question_id": "335",
         "question": "ما هو حق الطالب في تنفيذ الإجراءات الأكاديمية؟",
         "passed": true,
         "retrieved_ids": [
-          "335",
-          "109",
-          "125"
+          "119",
+          "110",
+          "335"
         ],
-        "time_seconds": 1.08
+        "time_seconds": 1.52
       },
       {
         "question_id": "336",
@@ -3883,7 +3839,7 @@
           "72",
           "103"
         ],
-        "time_seconds": 1.87
+        "time_seconds": 1.52
       },
       {
         "question_id": "337",
@@ -3892,9 +3848,9 @@
         "retrieved_ids": [
           "337",
           "79",
-          "80"
+          "78"
         ],
-        "time_seconds": 1.79
+        "time_seconds": 1.46
       },
       {
         "question_id": "338",
@@ -3902,10 +3858,10 @@
         "passed": true,
         "retrieved_ids": [
           "338",
-          "131",
-          "229"
+          "208",
+          "206"
         ],
-        "time_seconds": 1.85
+        "time_seconds": 1.35
       },
       {
         "question_id": "339",
@@ -3914,9 +3870,9 @@
         "retrieved_ids": [
           "339",
           "199",
-          "224"
+          "200"
         ],
-        "time_seconds": 1.97
+        "time_seconds": 1.49
       },
       {
         "question_id": "340",
@@ -3924,10 +3880,10 @@
         "passed": true,
         "retrieved_ids": [
           "340",
-          "211",
+          "255",
           "18"
         ],
-        "time_seconds": 1.93
+        "time_seconds": 1.48
       },
       {
         "question_id": "341",
@@ -3938,7 +3894,7 @@
           "341",
           "206"
         ],
-        "time_seconds": 1.85
+        "time_seconds": 1.73
       },
       {
         "question_id": "342",
@@ -3949,7 +3905,7 @@
           "346",
           "349"
         ],
-        "time_seconds": 1.8
+        "time_seconds": 1.77
       },
       {
         "question_id": "343",
@@ -3960,7 +3916,7 @@
           "269",
           "181"
         ],
-        "time_seconds": 1.84
+        "time_seconds": 2.02
       },
       {
         "question_id": "344",
@@ -3968,10 +3924,10 @@
         "passed": true,
         "retrieved_ids": [
           "344",
-          "340",
-          "349"
+          "181",
+          "340"
         ],
-        "time_seconds": 1.96
+        "time_seconds": 1.37
       },
       {
         "question_id": "345",
@@ -3979,10 +3935,10 @@
         "passed": true,
         "retrieved_ids": [
           "345",
-          "193",
-          "337"
+          "181",
+          "48"
         ],
-        "time_seconds": 1.94
+        "time_seconds": 1.38
       },
       {
         "question_id": "346",
@@ -3990,10 +3946,10 @@
         "passed": true,
         "retrieved_ids": [
           "346",
-          "348",
-          "328"
+          "353",
+          "348"
         ],
-        "time_seconds": 1.8
+        "time_seconds": 1.49
       },
       {
         "question_id": "347",
@@ -4001,10 +3957,10 @@
         "passed": true,
         "retrieved_ids": [
           "347",
-          "295",
-          "346"
+          "346",
+          "337"
         ],
-        "time_seconds": 1.81
+        "time_seconds": 1.46
       },
       {
         "question_id": "348",
@@ -4012,10 +3968,10 @@
         "passed": true,
         "retrieved_ids": [
           "348",
-          "362",
-          "346"
+          "363",
+          "313"
         ],
-        "time_seconds": 1.87
+        "time_seconds": 1.57
       },
       {
         "question_id": "349",
@@ -4023,21 +3979,21 @@
         "passed": true,
         "retrieved_ids": [
           "349",
-          "340",
-          "337"
+          "181",
+          "340"
         ],
-        "time_seconds": 1.92
+        "time_seconds": 1.35
       },
       {
         "question_id": "350",
         "question": "متى يجوز إيقاع أي عقوبة على الطالب؟",
         "passed": true,
         "retrieved_ids": [
-          "350",
           "313",
+          "350",
           "318"
         ],
-        "time_seconds": 1.74
+        "time_seconds": 1.41
       },
       {
         "question_id": "351",
@@ -4045,10 +4001,10 @@
         "passed": true,
         "retrieved_ids": [
           "351",
-          "374",
-          "367"
+          "368",
+          "374"
         ],
-        "time_seconds": 1.79
+        "time_seconds": 1.44
       },
       {
         "question_id": "352",
@@ -4057,262 +4013,262 @@
         "retrieved_ids": [
           "352",
           "229",
-          "358"
+          "369"
         ],
-        "time_seconds": 1.76
+        "time_seconds": 1.55
       },
       {
         "question_id": "353",
-        "question": "ما هي الخطوة الأولى للطالب الذي يرغب في التظلم بخصوص الحرمان من دخول الاختبار أو التظلم على درجة مقرر؟",
+        "question": "هل يحق للطالب التظلم بخصوص الحرمان من دخول الاختبار النهائي أو على درجة مقرر؟",
         "passed": true,
         "retrieved_ids": [
-          "353",
           "79",
-          "78"
+          "78",
+          "353"
         ],
-        "time_seconds": 1.8
+        "time_seconds": 1.4
       },
       {
         "question_id": "354",
-        "question": "ما هي الخطوة التالية في حال عدم تجاوب أستاذ المقرر أو عدم قناعة الطالب برده؟",
+        "question": "ما هي الخطوة الأولى للطالب الذي يرغب في التظلم بخصوص الحرمان من دخول الاختبار أو التظلم على درجة مقرر؟",
         "passed": true,
         "retrieved_ids": [
           "354",
-          "357",
-          "313"
+          "353",
+          "78"
         ],
-        "time_seconds": 1.82
+        "time_seconds": 1.42
       },
       {
         "question_id": "355",
-        "question": "ما هو إجراء رئيس القسم بعد استلام التظلم؟",
+        "question": "ما هي الخطوة التالية في حال عدم تجاوب أستاذ المقرر أو عدم قناعة الطالب برده؟",
         "passed": true,
         "retrieved_ids": [
           "355",
-          "356",
-          "358"
+          "358",
+          "313"
         ],
-        "time_seconds": 1.82
+        "time_seconds": 1.37
       },
       {
         "question_id": "356",
-        "question": "ما هو الإجراء في حال اتضاح صحة التظلم أو عدم صحته؟",
+        "question": "ما هو إجراء رئيس القسم بعد استلام التظلم؟",
         "passed": true,
         "retrieved_ids": [
           "356",
-          "359",
-          "231"
+          "365",
+          "360"
         ],
-        "time_seconds": 2.04
+        "time_seconds": 1.31
       },
       {
         "question_id": "357",
-        "question": "ما هي الخطوة المتاحة للطالب إذا لم يرضَ برد رئيس القسم؟",
+        "question": "ما هو الإجراء في حال اتضاح صحة التظلم أو عدم صحته؟",
         "passed": true,
         "retrieved_ids": [
           "357",
-          "354",
-          "355"
+          "360",
+          "231"
         ],
-        "time_seconds": 2.23
+        "time_seconds": 1.36
       },
       {
         "question_id": "358",
-        "question": "بتوجيه من عميد الكلية، يقوم رئيس القسم بتكوين لجنة محايدة ثلاثية لمعالجة تظلم الطالب، وترفع اللجنة تقريراً بذلك لرئيس القسم خلال 5 أيام عمل.",
+        "question": "ما هي الخطوة المتاحة للطالب إذا لم يرضَ برد رئيس القسم؟",
         "passed": true,
         "retrieved_ids": [
           "358",
-          "359",
-          "356"
+          "356",
+          "58"
         ],
-        "time_seconds": 2.19
+        "time_seconds": 1.35
       },
       {
         "question_id": "359",
-        "question": "ما هو الإجراء الذي يتبعه عميد الكلية في حال ثبوت صحة التظلم؟",
+        "question": "ما الإجراء المتبع بعد تصعيد الطالب تظلمه إلى عميد الكلية؟",
         "passed": true,
         "retrieved_ids": [
           "359",
-          "356",
-          "358"
+          "360",
+          "356"
         ],
-        "time_seconds": 1.7
+        "time_seconds": 1.38
       },
       {
         "question_id": "360",
-        "question": "متى يتم تصعيد التظلم إلى قسم الحماية والتأديب؟",
+        "question": "ما هو الإجراء الذي يتبعه عميد الكلية في حال ثبوت صحة التظلم؟",
         "passed": true,
         "retrieved_ids": [
           "360",
-          "361",
-          "368"
+          "357",
+          "356"
         ],
-        "time_seconds": 1.23
+        "time_seconds": 1.41
       },
       {
         "question_id": "361",
-        "question": "متى يتم تحويل طلب التظلم إلى قسم الحماية والتأديب بشكل تلقائي؟",
+        "question": "متى يتم تصعيد التظلم إلى قسم الحماية والتأديب؟",
         "passed": true,
         "retrieved_ids": [
           "361",
-          "355",
-          "360"
+          "362",
+          "356"
         ],
-        "time_seconds": 1.26
+        "time_seconds": 1.31
       },
       {
         "question_id": "362",
-        "question": "ما هو مرجع البت في اعتراض أستاذ المقرر على قرار اللجنة المحايدة؟",
+        "question": "متى يتم تحويل طلب التظلم إلى قسم الحماية والتأديب بشكل تلقائي؟",
         "passed": true,
         "retrieved_ids": [
           "362",
-          "329",
-          "368"
+          "356",
+          "361"
         ],
-        "time_seconds": 1.19
+        "time_seconds": 1.38
       },
       {
         "question_id": "363",
-        "question": "ما هو الحد الأقصى لطلبات التظلم على درجة مقرر؟",
+        "question": "ما هو مرجع البت في اعتراض أستاذ المقرر على قرار اللجنة المحايدة؟",
         "passed": true,
         "retrieved_ids": [
           "363",
-          "364",
-          "352"
+          "329",
+          "369"
         ],
-        "time_seconds": 1.23
+        "time_seconds": 1.31
       },
       {
         "question_id": "364",
-        "question": "ما هو الإجراء المتبع إذا كان رئيس القسم أو عميد الكلية طرفاً في التظلم؟",
+        "question": "ما هو الحد الأقصى لطلبات التظلم على درجة مقرر؟",
         "passed": true,
         "retrieved_ids": [
           "364",
-          "355",
-          "359"
+          "352",
+          "360"
         ],
-        "time_seconds": 1.1
+        "time_seconds": 1.38
       },
       {
         "question_id": "365",
-        "question": "كيف تُشكل اللجنة الدائمة لحقوق الطلبة؟",
+        "question": "ما هو الإجراء المتبع إذا كان رئيس القسم أو عميد الكلية طرفاً في التظلم؟",
         "passed": true,
         "retrieved_ids": [
           "365",
-          "372",
-          "331"
+          "356",
+          "360"
         ],
-        "time_seconds": 1.34
+        "time_seconds": 1.2
       },
       {
         "question_id": "366",
-        "question": "ما هي اختصاصات اللجنة الدائمة لحقوق الطلبة؟",
+        "question": "كيف تُشكل اللجنة الدائمة لحقوق الطلبة؟",
         "passed": true,
         "retrieved_ids": [
           "366",
-          "371",
-          "369"
+          "372",
+          "373"
         ],
-        "time_seconds": 1.25
+        "time_seconds": 1.37
       },
       {
         "question_id": "367",
-        "question": "ما هي صلاحيات اللجنة في طلب حضور الأطراف وجمع المستندات؟",
+        "question": "ما هي اختصاصات اللجنة الدائمة لحقوق الطلبة؟",
         "passed": true,
         "retrieved_ids": [
-          "367",
           "374",
-          "351"
+          "367",
+          "372"
         ],
-        "time_seconds": 1.14
+        "time_seconds": 1.74
       },
       {
         "question_id": "368",
-        "question": "ما هي المدة المحددة لبت اللجنة في التظلمات ومتى تصبح قراراتها نافذة؟",
+        "question": "ما هي صلاحيات اللجنة في طلب حضور الأطراف وجمع المستندات؟",
         "passed": true,
         "retrieved_ids": [
           "368",
-          "297",
-          "369"
+          "375",
+          "351"
         ],
-        "time_seconds": 1.21
+        "time_seconds": 2.03
       },
       {
         "question_id": "369",
-        "question": "ما هي أنواع القرارات التي تصدرها اللجنة الدائمة؟",
+        "question": "ما هي المدة المحددة لبت اللجنة في التظلمات ومتى تصبح قراراتها نافذة؟",
         "passed": true,
         "retrieved_ids": [
           "369",
-          "371",
-          "375"
+          "297",
+          "287"
         ],
-        "time_seconds": 1.58
+        "time_seconds": 1.46
       },
       {
         "question_id": "370",
-        "question": "هل قرارات لجنة حماية حقوق الطلبة ملزمة، وكم مدة الاعتراض عليها؟",
+        "question": "ما هي أنواع القرارات التي تصدرها اللجنة الدائمة؟",
         "passed": true,
         "retrieved_ids": [
           "370",
-          "316",
-          "362"
-        ],
-        "time_seconds": 1.84
-      },
-      {
-        "question_id": "371",
-        "question": "من يتولى متابعة تنفيذ القرارات الصادرة عن اللجنة الدائمة؟",
-        "passed": true,
-        "retrieved_ids": [
-          "376",
           "371",
           "366"
         ],
-        "time_seconds": 2.05
+        "time_seconds": 1.4
+      },
+      {
+        "question_id": "371",
+        "question": "هل قرارات لجنة حماية حقوق الطلبة ملزمة، وكم مدة الاعتراض عليها؟",
+        "passed": true,
+        "retrieved_ids": [
+          "371",
+          "316",
+          "363"
+        ],
+        "time_seconds": 1.31
       },
       {
         "question_id": "372",
-        "question": "ممن تُشكل اللجنة الدائمة العليا لحقوق الطلبة؟",
-        "passed": true,
-        "retrieved_ids": [
-          "376",
-          "372",
-          "371"
-        ],
-        "time_seconds": 1.97
-      },
-      {
-        "question_id": "373",
-        "question": "ما هي اختصاصات اللجنة الدائمة العليا لحقوق الطلبة؟",
+        "question": "من يتولى متابعة تنفيذ القرارات الصادرة عن اللجنة الدائمة؟",
         "passed": true,
         "retrieved_ids": [
           "366",
           "376",
+          "372"
+        ],
+        "time_seconds": 1.38
+      },
+      {
+        "question_id": "373",
+        "question": "ممن تُشكل اللجنة الدائمة العليا لحقوق الطلبة؟",
+        "passed": true,
+        "retrieved_ids": [
+          "366",
+          "372",
           "373"
         ],
-        "time_seconds": 1.88
+        "time_seconds": 1.36
       },
       {
         "question_id": "374",
+        "question": "ما هي اختصاصات اللجنة الدائمة العليا لحقوق الطلبة؟",
+        "passed": true,
+        "retrieved_ids": [
+          "374",
+          "367",
+          "372"
+        ],
+        "time_seconds": 1.5
+      },
+      {
+        "question_id": "375",
         "question": "ما هي ضوابط انعقاد اللجنة العليا وكيف تصدر قراراتها؟",
         "passed": true,
         "retrieved_ids": [
           "375",
-          "374",
+          "373",
           "376"
         ],
-        "time_seconds": 2.0
-      },
-      {
-        "question_id": "375",
-        "question": "كيف يتم انعقاد اللجنة العليا الدائمة للانضباط الطلابي وكيف تصدر قراراتها؟",
-        "passed": true,
-        "retrieved_ids": [
-          "375",
-          "284",
-          "285"
-        ],
-        "time_seconds": 2.11
+        "time_seconds": 2.29
       },
       {
         "question_id": "376",
@@ -4320,10 +4276,10 @@
         "passed": true,
         "retrieved_ids": [
           "376",
-          "375",
-          "373"
+          "372",
+          "375"
         ],
-        "time_seconds": 2.2
+        "time_seconds": 1.33
       },
       {
         "question_id": "377",
@@ -4332,9 +4288,42 @@
         "retrieved_ids": [
           "377",
           "323",
-          "265"
+          "259"
         ],
-        "time_seconds": 2.23
+        "time_seconds": 1.49
+      },
+      {
+        "question_id": "378",
+        "question": "ما هي التقديرات ورموزها وأوزانها والدرجات المئوية المقابلة لها؟",
+        "passed": true,
+        "retrieved_ids": [
+          "379",
+          "378",
+          "19"
+        ],
+        "time_seconds": 1.34
+      },
+      {
+        "question_id": "379",
+        "question": "ما هي رموز التقديرات الخاصة مثل مستمر وغير مكتمل ومحروم وناجح دون درجة ومنسحب بعذر ومعفى؟",
+        "passed": true,
+        "retrieved_ids": [
+          "379",
+          "378",
+          "21"
+        ],
+        "time_seconds": 1.52
+      },
+      {
+        "question_id": "380",
+        "question": "متى يتم تسكين الطالب في التخصص الدقيق؟",
+        "passed": true,
+        "retrieved_ids": [
+          "380",
+          "119",
+          "110"
+        ],
+        "time_seconds": 1.38
       }
     ],
     "chatbot_layer": [
@@ -4345,7 +4334,7 @@
         "expected_intent": "eligibility_check",
         "actual_agent": "study_plan",
         "actual_intent": "eligibility_check",
-        "time_seconds": 2.57
+        "time_seconds": 4.52
       },
       {
         "message": "هل استطيع تسجيل CS2105؟",
@@ -4354,7 +4343,7 @@
         "expected_intent": "eligibility_check",
         "actual_agent": "study_plan",
         "actual_intent": "eligibility_check",
-        "time_seconds": 3.03
+        "time_seconds": 4.11
       },
       {
         "message": "هل مسموح لي أسجل CS2105؟",
@@ -4363,7 +4352,7 @@
         "expected_intent": "eligibility_check",
         "actual_agent": "study_plan",
         "actual_intent": "eligibility_check",
-        "time_seconds": 2.71
+        "time_seconds": 3.49
       },
       {
         "message": "كم معدلي التراكمي؟",
@@ -4372,7 +4361,7 @@
         "expected_intent": "gpa_summary",
         "actual_agent": "study_plan",
         "actual_intent": "gpa_summary",
-        "time_seconds": 3.01
+        "time_seconds": 2.29
       },
       {
         "message": "اعطني ملخص المعدل",
@@ -4381,7 +4370,7 @@
         "expected_intent": "gpa_summary",
         "actual_agent": "study_plan",
         "actual_intent": "gpa_summary",
-        "time_seconds": 2.58
+        "time_seconds": 2.78
       },
       {
         "message": "كم ساعة باقي لي؟",
@@ -4390,7 +4379,7 @@
         "expected_intent": "credits_summary",
         "actual_agent": "study_plan",
         "actual_intent": "credits_summary",
-        "time_seconds": 3.12
+        "time_seconds": 3.77
       },
       {
         "message": "كم الساعات المتبقية؟",
@@ -4399,7 +4388,7 @@
         "expected_intent": "credits_summary",
         "actual_agent": "study_plan",
         "actual_intent": "credits_summary",
-        "time_seconds": 3.54
+        "time_seconds": 2.57
       },
       {
         "message": "اقترح لي 5 مواد للفصل القادم",
@@ -4408,7 +4397,7 @@
         "expected_intent": "recommendations",
         "actual_agent": "study_plan",
         "actual_intent": "recommendations",
-        "time_seconds": 2.77
+        "time_seconds": 2.55
       },
       {
         "message": "رشح لي مواد مناسبة",
@@ -4417,7 +4406,7 @@
         "expected_intent": "recommendations",
         "actual_agent": "study_plan",
         "actual_intent": "recommendations",
-        "time_seconds": 2.56
+        "time_seconds": 2.5
       },
       {
         "message": "اعطني ملخص عن وضعي الأكاديمي",
@@ -4426,7 +4415,7 @@
         "expected_intent": "snapshot",
         "actual_agent": "study_plan",
         "actual_intent": "snapshot",
-        "time_seconds": 1.87
+        "time_seconds": 2.42
       },
       {
         "message": "كيف وضعي الأكاديمي؟",
@@ -4435,7 +4424,7 @@
         "expected_intent": "snapshot",
         "actual_agent": "study_plan",
         "actual_intent": "snapshot",
-        "time_seconds": 1.93
+        "time_seconds": 2.36
       },
       {
         "message": "لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟",
@@ -4444,7 +4433,7 @@
         "expected_intent": "gpa_simulate",
         "actual_agent": "study_plan",
         "actual_intent": "gpa_simulate",
-        "time_seconds": 2.03
+        "time_seconds": 2.41
       },
       {
         "message": "CS2105=A و AI2001=B",
@@ -4453,7 +4442,7 @@
         "expected_intent": "gpa_simulate",
         "actual_agent": "study_plan",
         "actual_intent": "gpa_simulate",
-        "time_seconds": 2.06
+        "time_seconds": 2.34
       },
       {
         "message": "ما هو تعريف العام الدراسي؟",
@@ -4462,7 +4451,7 @@
         "expected_intent": "knowledge_base_query",
         "actual_agent": "knowledge_base",
         "actual_intent": "knowledge_base_query",
-        "time_seconds": 7.62
+        "time_seconds": 4.17
       },
       {
         "message": "ما المقصود بالمستوى الدراسي؟",
@@ -4471,7 +4460,7 @@
         "expected_intent": "knowledge_base_query",
         "actual_agent": "knowledge_base",
         "actual_intent": "knowledge_base_query",
-        "time_seconds": 4.36
+        "time_seconds": 3.46
       },
       {
         "message": "ما معنى النظام الدراسي؟",
@@ -4480,7 +4469,7 @@
         "expected_intent": "knowledge_base_query",
         "actual_agent": "knowledge_base",
         "actual_intent": "knowledge_base_query",
-        "time_seconds": 4.23
+        "time_seconds": 2.98
       },
       {
         "message": "ما هي حقوق الطلبة؟",
@@ -4489,7 +4478,7 @@
         "expected_intent": "knowledge_base_query",
         "actual_agent": "knowledge_base",
         "actual_intent": "knowledge_base_query",
-        "time_seconds": 3.94
+        "time_seconds": 3.91
       },
       {
         "message": "ما هو التظلم؟",
@@ -4498,7 +4487,7 @@
         "expected_intent": "knowledge_base_query",
         "actual_agent": "knowledge_base",
         "actual_intent": "knowledge_base_query",
-        "time_seconds": 3.43
+        "time_seconds": 4.32
       },
       {
         "message": "ما هي اللجنة الدائمة لحقوق الطلبة؟",
@@ -4507,7 +4496,7 @@
         "expected_intent": "knowledge_base_query",
         "actual_agent": "knowledge_base",
         "actual_intent": "knowledge_base_query",
-        "time_seconds": 3.36
+        "time_seconds": 2.97
       },
       {
         "message": "ما هو الفصل الصيفي؟",
@@ -4516,7 +4505,7 @@
         "expected_intent": "knowledge_base_query",
         "actual_agent": "knowledge_base",
         "actual_intent": "knowledge_base_query",
-        "time_seconds": 4.05
+        "time_seconds": 3.85
       },
       {
         "message": "ما هو تعريف العام الدراسي؟ وهل أقدر أسجل CS2105؟",
@@ -4525,7 +4514,7 @@
         "expected_intent": "input_error",
         "actual_agent": "input_guard",
         "actual_intent": "input_error",
-        "time_seconds": 0.08
+        "time_seconds": 0.01
       },
       {
         "message": "CS2105",
@@ -4534,7 +4523,7 @@
         "expected_intent": "input_error",
         "actual_agent": "input_guard",
         "actual_intent": "input_error",
-        "time_seconds": 0.04
+        "time_seconds": 0.01
       },
       {
         "message": "CS2105 AI2001",
@@ -4552,7 +4541,7 @@
         "expected_intent": "input_error",
         "actual_agent": "input_guard",
         "actual_intent": "input_error",
-        "time_seconds": 0.02
+        "time_seconds": 0.01
       },
       {
         "message": "السلام عليكم",
@@ -4570,7 +4559,7 @@
         "expected_intent": "input_error",
         "actual_agent": "input_guard",
         "actual_intent": "input_error",
-        "time_seconds": 0.02
+        "time_seconds": 0.01
       },
       {
         "message": "من هو أفضل لاعب؟",
@@ -4588,7 +4577,7 @@
         "expected_intent": "input_error",
         "actual_agent": "study_plan",
         "actual_intent": "gpa_simulate",
-        "time_seconds": 1.94
+        "time_seconds": 2.33
       }
     ]
   }

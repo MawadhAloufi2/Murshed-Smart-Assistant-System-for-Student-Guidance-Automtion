@@ -53,7 +53,6 @@ def format_study_plan_reply(
     if not ok or status != "success":
         return _format_api_error(intent=intent, first=first, extracted=extracted)
 
-    # توزيع حسب intent
     if intent == "eligibility_check":
         return _format_eligibility(data, extracted)
     if intent == "recommendations":
@@ -221,7 +220,6 @@ def _format_gpa_simulate(data: Dict[str, Any], extracted: Dict[str, Any]) -> str
             gp = d.get("expected_grade_points")
             msg.append(f"- {cid} ({credits} ساعات): {grade} → نقاط {gp}")
 
-    # لو فيه تحذيرات
     warnings = data.get("warnings") or {}
     warn_lines = []
     for key in ["course_not_in_program", "invalid_grade", "missing_course_credits"]:

@@ -23,20 +23,18 @@ def compute_credits_summary(student_id: int | str) -> dict:
     completed_required = 0
     completed_elective = 0
 
-    unknown_type_courses = []   # لو course_type = null
-    missing_course_docs = []    # لو attempt موجود لكن course غير موجود في خطة البرنامج
+    unknown_type_courses = []
+    missing_course_docs = []
 
-    # نحسب من latest فقط (آخر محاولة)
+
     for cid, att in latest.items():
         cid = norm_id(cid)
         if not cid:
             continue
 
-        # لازم يكون ناجح
         if not norm_passed(att.get("passed")):
             continue
 
-        # credits:
         cdoc = course_index.get(cid)
         credits = None
 
@@ -67,7 +65,7 @@ def compute_credits_summary(student_id: int | str) -> dict:
     remaining_total = max(0, int(total_required_to_grad) - int(completed_total))
     remaining_elective = max(0, int(elective_required_to_grad) - int(completed_elective))
 
-    # تحقق مقارنة مع student.completed_credits
+
     student = snap.get("student") or {}
     student_completed = student.get("completed_credits")
     student_completed_computed = student.get("completed_credits_computed")

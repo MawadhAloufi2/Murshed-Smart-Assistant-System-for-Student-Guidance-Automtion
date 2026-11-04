@@ -95,7 +95,7 @@
       ]
     },
     "expected_path": ["data", "expected", "term_gpa_4"],
-    "expected_value": 3.6,
+    "expected_value": 3.45,
     "tolerance": 0.01
   },
   {
