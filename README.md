@@ -42,7 +42,7 @@ The system has four main layers: data collection, data processing, specialized a
 
 ## Technology stack
 
-Verified against [backend requirements](requirements.txt), [frontend dependencies](Murshed-frontend/package.json), the npm lockfile, and application source.
+Verified against [backend requirements](requirements.txt), [frontend dependencies](murshid-frontend/package.json), the npm lockfile, and application source.
 
 | Layer | Technologies |
 | --- | --- |
@@ -80,11 +80,11 @@ The repository includes the regulation knowledge base (`knowledge_base/data/know
 ### Frontend environment
 
 ```powershell
-cd Murshed-frontend
+cd murshid-frontend
 npm ci
 ```
 
-Create `Murshed-frontend/.env.local` with privately supplied Firebase web configuration:
+Create `murshid-frontend/.env.local` with privately supplied Firebase web configuration:
 
 ```dotenv
 VITE_API_BASE_URL=http://127.0.0.1:5000
@@ -96,7 +96,7 @@ VITE_FIREBASE_MESSAGING_SENDER_ID=<firebase-web-config>
 VITE_FIREBASE_APP_ID=<firebase-web-config>
 ```
 
-The variable names match [api.ts](Murshed-frontend/src/config/api.ts) and [firebase.ts](Murshed-frontend/src/config/firebase.ts). Vite exposes `VITE_*` values in the browser. Keep OpenAI secrets and Admin credentials exclusively on the backend. The existing `src/config/.env.production` location is not a standard Vite project-root environment-file path.
+The variable names match [api.ts](murshid-frontend/src/config/api.ts) and [firebase.ts](murshid-frontend/src/config/firebase.ts). Vite exposes `VITE_*` values in the browser. Keep OpenAI secrets and Admin credentials exclusively on the backend. The existing `src/config/.env.production` location is not a standard Vite project-root environment-file path.
 
 ## Run locally
 
@@ -113,7 +113,7 @@ The backend runs at `http://127.0.0.1:5000`. The existing entry point enables de
 In a second terminal at the repository root:
 
 ```powershell
-cd Murshed-frontend
+cd murshid-frontend
 npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
 ```
 
