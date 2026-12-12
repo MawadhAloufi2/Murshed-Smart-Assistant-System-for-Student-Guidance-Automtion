@@ -51,17 +51,9 @@ def simulate_expected_gpa(student_id: int | str, plans: list[dict]) -> dict:
 
     # Current cumulative 
     cumulative = snap.get("cumulative_gpa") or {}
-    current_cum_gpa4 = cumulative.get("cumulative_gpa_4")
-    if current_cum_gpa4 is None:
-        # fallback من student doc
-        current_cum_gpa4 = student.get("cumulative_gpa_4") or student.get("gpa") or 0.0
-    current_cum_gpa4 = float(current_cum_gpa4)
-
-    # Completed credits (نستخدم computed لو موجود)
-    completed_credits = student.get("completed_credits_computed")
-    if completed_credits is None:
-        completed_credits = student.get("completed_credits")
-    completed_credits = int(completed_credits or 0)
+    current_cum_gpa4 = float(cumulative.get("cumulative_gpa_4") or 0.0)
+    current_quality_points = float(cumulative.get("quality_points") or 0.0)
+    attempted_credits = int(cumulative.get("attempted_credits") or 0)
 
     # Course index: course_id -> course normalized (credits موجودة)
     courses = snap.get("courses") or []
@@ -125,9 +117,7 @@ def simulate_expected_gpa(student_id: int | str, plans: list[dict]) -> dict:
         expected_term_gpa4 = term_total_points / term_total_credits
 
     # New cumulative after term
-    # cum_quality_points_current = current_gpa * completed_credits
-    current_quality_points = current_cum_gpa4 * completed_credits
-    new_total_credits = completed_credits + term_total_credits
+    new_total_credits = attempted_credits + term_total_credits
 
     expected_cum_gpa4 = current_cum_gpa4
     if new_total_credits > 0:
@@ -140,7 +130,7 @@ def simulate_expected_gpa(student_id: int | str, plans: list[dict]) -> dict:
         "program_name": program.get("program_name"),
         "current": {
             "cumulative_gpa_4": round(current_cum_gpa4, 4),
-            "completed_credits": completed_credits,
+            "attempted_credits": attempted_credits,
         },
         "simulation_input": {
             "planned_courses_count": len(details),

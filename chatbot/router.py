@@ -11,6 +11,49 @@ from chatbot.formatter import format_reply
 from chatbot.input_guard import validate_user_input
 
 
+AGENT_CHOICES = {"knowledge_base", "study_plan"}
+
+
+def clarification_options(ar: bool) -> List[Dict[str, str]]:
+    if ar:
+        return [
+            {"agent_choice": "knowledge_base", "label": "سؤال عن لوائح الجامعة وأنظمتها"},
+            {"agent_choice": "study_plan", "label": "سؤال عن خطتي الدراسية"},
+        ]
+    return [
+        {"agent_choice": "knowledge_base", "label": "A question about university regulations"},
+        {"agent_choice": "study_plan", "label": "A question about my study plan"},
+    ]
+
+
+def clarification_text(ar: bool) -> str:
+    if ar:
+        return "لم أتعرّف على نوع سؤالك. هل سؤالك عن لوائح الجامعة وأنظمتها، أم عن خطتك الدراسية؟"
+    return "I could not tell what your question is about. Is it about the university regulations or about your study plan?"
+
+
+def study_plan_help_text(ar: bool) -> str:
+    if ar:
+        return (
+            "أقدر أساعدك في خطتك الدراسية. اكتب طلبك بإحدى هذه الصيغ:\n"
+            "- ملخص وضعي الأكاديمي\n"
+            "- كم ساعة باقي لي؟\n"
+            "- كم معدلي التراكمي؟\n"
+            "- لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟\n"
+            "- هل أقدر أسجل CS2105؟\n"
+            "- اقترح لي مواد للفصل القادم"
+        )
+    return (
+        "I can help with your study plan. Please ask in one of these forms:\n"
+        "- My academic summary\n"
+        "- How many credit hours do I have left?\n"
+        "- What is my cumulative GPA?\n"
+        "- If I get A in CS2105 and B in AI2001, what will my GPA be?\n"
+        "- Can I register for CS2105?\n"
+        "- Recommend courses for next semester"
+    )
+
+
 def resolve_agent(intent: str) -> str:
     if intent == "knowledge_base_query":
         return "knowledge_base"
@@ -92,6 +135,10 @@ def route_message(payload: Dict[str, Any]) -> Dict[str, Any]:
     student_id = int(payload.get("student_id") or 0)
     language = payload.get("language") or "ar"
     message = (payload.get("message") or "").strip()
+    agent_choice = payload.get("agent_choice")
+    if agent_choice not in AGENT_CHOICES:
+        agent_choice = None
+    ar = language.lower().startswith("ar")
 
     guard_result = validate_user_input(
         message=message,
@@ -128,6 +175,33 @@ def route_message(payload: Dict[str, Any]) -> Dict[str, Any]:
     intent = det["intent"]
     confidence = det["confidence"]
 
+    if agent_choice == "knowledge_base":
+        intent = "knowledge_base_query"
+        confidence = 1.0
+    elif agent_choice == "study_plan" and intent in ("help", "knowledge_base_query"):
+        intent = "study_plan_help"
+
+    if intent in ("help", "study_plan_help"):
+        clarify = intent == "help"
+        return {
+            "agent": "router" if clarify else "study_plan",
+            "student_id": student_id,
+            "language": language,
+            "intent": "clarify_agent" if clarify else "study_plan_help",
+            "confidence": confidence,
+            "agent_choice": agent_choice,
+            "extracted": extracted,
+            "api_calls": [],
+            "api_results": [],
+            "reply_text": clarification_text(ar) if clarify else study_plan_help_text(ar),
+            "options": clarification_options(ar) if clarify else [],
+            "debug": {
+                "scores": det.get("scores", {}),
+                "matches": det.get("matches", {}),
+                "signals": det.get("signals", {}),
+            }
+        }
+
     agent = resolve_agent(intent)
 
     api_calls = build_api_calls(
@@ -153,6 +227,7 @@ def route_message(payload: Dict[str, Any]) -> Dict[str, Any]:
         "language": language,
         "intent": intent,
         "confidence": confidence,
+        "agent_choice": agent_choice,
         "extracted": extracted,
         "api_calls": api_calls,
         "api_results": api_results,

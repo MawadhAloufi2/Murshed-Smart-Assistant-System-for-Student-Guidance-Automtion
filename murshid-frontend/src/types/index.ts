@@ -25,6 +25,13 @@ export type ChatMessage = {
   createdAt: Date;
   agent?: string;
   intent?: string;
+  options?: AgentOption[];
+  sourceText?: string;
+};
+
+export type AgentOption = {
+  agentChoice: string;
+  label: string;
 };
 
 export type Conversation = {
@@ -41,5 +48,6 @@ export type ChatApiResponse = {
     agent?: string;
     intent?: string;
     reply_text?: string;
+    options?: { agent_choice: string; label: string }[];
   };
 };

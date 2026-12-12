@@ -19,3 +19,12 @@ langchain-chroma==0.1.4
 # RAG helpers
 langchain==0.2.11
 langchain-openai==0.1.20
+
+# Evaluation plots
+matplotlib==3.9.2
+
+# Evaluation
+scipy==1.13.1
+psutil==6.0.0
+bert-score==0.3.13
+sentence-transformers==3.0.1

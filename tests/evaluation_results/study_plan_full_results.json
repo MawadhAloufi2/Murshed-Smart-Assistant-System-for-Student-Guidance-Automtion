@@ -1,0 +1,286 @@
+{
+  "dataset": {
+    "students": 280,
+    "programmes": 7,
+    "students_with_history": 262,
+    "students_on_probation": 45,
+    "students_with_failed_attempts": 216,
+    "failed_attempts_later_repeated": 422,
+    "completed_course_records": 7186
+  },
+  "overall": {
+    "passed": 25960,
+    "total": 25960,
+    "accuracy": 100.0
+  },
+  "by_service": [
+    {
+      "service": "Credits",
+      "passed": 560,
+      "total": 560,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Eligibility",
+      "passed": 20920,
+      "total": 20920,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA",
+      "passed": 560,
+      "total": 560,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA simulation",
+      "passed": 1680,
+      "total": 1680,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Recommendation",
+      "passed": 1680,
+      "total": 1680,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Snapshot",
+      "passed": 560,
+      "total": 560,
+      "accuracy": 100.0
+    }
+  ],
+  "by_check": [
+    {
+      "service": "Credits",
+      "check": "completed credit hours",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Credits",
+      "check": "programme total credit hours",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Eligibility",
+      "check": "already passed",
+      "passed": 6764,
+      "total": 6764,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Eligibility",
+      "check": "eligible",
+      "passed": 9638,
+      "total": 9638,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Eligibility",
+      "check": "missing prerequisite",
+      "passed": 4518,
+      "total": 4518,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA",
+      "check": "cumulative GPA",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA",
+      "check": "term GPA",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA simulation",
+      "check": "expected cumulative GPA (all A+)",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA simulation",
+      "check": "expected cumulative GPA (one failing grade)",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA simulation",
+      "check": "expected cumulative GPA (random grades)",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA simulation",
+      "check": "expected term GPA (all A+)",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA simulation",
+      "check": "expected term GPA (one failing grade)",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "GPA simulation",
+      "check": "expected term GPA (random grades)",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Recommendation",
+      "check": "all prerequisites passed",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Recommendation",
+      "check": "at most six courses",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Recommendation",
+      "check": "credit-hour limit for standing",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Recommendation",
+      "check": "identical to expected list",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Recommendation",
+      "check": "level at most current level + 1",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Recommendation",
+      "check": "no course already passed",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Snapshot",
+      "check": "academic standing",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    },
+    {
+      "service": "Snapshot",
+      "check": "number of passed courses",
+      "passed": 280,
+      "total": 280,
+      "accuracy": 100.0
+    }
+  ],
+  "by_programme": [
+    {
+      "program_id": 1,
+      "passed": 3840,
+      "total": 3840,
+      "accuracy": 100.0
+    },
+    {
+      "program_id": 2,
+      "passed": 3120,
+      "total": 3120,
+      "accuracy": 100.0
+    },
+    {
+      "program_id": 3,
+      "passed": 3480,
+      "total": 3480,
+      "accuracy": 100.0
+    },
+    {
+      "program_id": 4,
+      "passed": 3640,
+      "total": 3640,
+      "accuracy": 100.0
+    },
+    {
+      "program_id": 5,
+      "passed": 3520,
+      "total": 3520,
+      "accuracy": 100.0
+    },
+    {
+      "program_id": 6,
+      "passed": 3960,
+      "total": 3960,
+      "accuracy": 100.0
+    },
+    {
+      "program_id": 7,
+      "passed": 4400,
+      "total": 4400,
+      "accuracy": 100.0
+    }
+  ],
+  "by_standing": [
+    {
+      "standing": "probation",
+      "passed": 4252,
+      "total": 4252,
+      "accuracy": 100.0
+    },
+    {
+      "standing": "regular",
+      "passed": 21708,
+      "total": 21708,
+      "accuracy": 100.0
+    }
+  ],
+  "by_failed_attempts": [
+    {
+      "has_failed": false,
+      "passed": 5983,
+      "total": 5983,
+      "accuracy": 100.0
+    },
+    {
+      "has_failed": true,
+      "passed": 19977,
+      "total": 19977,
+      "accuracy": 100.0
+    }
+  ],
+  "failures": [],
+  "settings": {
+    "seed": 2026,
+    "gpa_tolerance": 0.01,
+    "probation_gpa": 2.0,
+    "credit_caps": {
+      "probation": 12,
+      "regular": 15
+    },
+    "max_courses": 6
+  }
+}

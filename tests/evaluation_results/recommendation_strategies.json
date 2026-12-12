@@ -1,0 +1,116 @@
+{
+  "students": 280,
+  "completing_under_all_strategies": 280,
+  "completion_rate_by_strategy": {
+    "all descendants": 1.0,
+    "random order": 1.0,
+    "study-plan order": 1.0,
+    "unlock score (Murshed)": 1.0
+  },
+  "first_term_list_identical_to_agent": "280/280",
+  "summary": [
+    {
+      "strategy": "all descendants",
+      "terms_mean": 5.443,
+      "unlocked_next_term": 3.939,
+      "credits_first_term": 13.279,
+      "mean_credits_per_term": 14.231,
+      "sd_credits_per_term": 0.863
+    },
+    {
+      "strategy": "random order",
+      "terms_mean": 5.614,
+      "unlocked_next_term": 3.361,
+      "credits_first_term": 13.546,
+      "mean_credits_per_term": 14.265,
+      "sd_credits_per_term": 0.825
+    },
+    {
+      "strategy": "study-plan order",
+      "terms_mean": 5.446,
+      "unlocked_next_term": 3.25,
+      "credits_first_term": 13.329,
+      "mean_credits_per_term": 14.204,
+      "sd_credits_per_term": 0.875
+    },
+    {
+      "strategy": "unlock score (Murshed)",
+      "terms_mean": 5.429,
+      "unlocked_next_term": 3.975,
+      "credits_first_term": 13.293,
+      "mean_credits_per_term": 14.226,
+      "sd_credits_per_term": 0.862
+    }
+  ],
+  "paired_tests": {
+    "terms: unlock score (Murshed) vs all descendants": {
+      "mean_difference": -0.014,
+      "lower": 4,
+      "equal": 276,
+      "higher": 0,
+      "wilcoxon_p": 0.0455002638963584
+    },
+    "terms: unlock score (Murshed) vs random order": {
+      "mean_difference": -0.186,
+      "lower": 56,
+      "equal": 210,
+      "higher": 14,
+      "wilcoxon_p": 2.0908897165648386e-07
+    },
+    "terms: unlock score (Murshed) vs study-plan order": {
+      "mean_difference": -0.018,
+      "lower": 6,
+      "equal": 273,
+      "higher": 1,
+      "wilcoxon_p": 0.05878172135535886
+    },
+    "unlocked_next_term: unlock score (Murshed) vs all descendants": {
+      "mean_difference": 0.036,
+      "lower": 0,
+      "equal": 273,
+      "higher": 7,
+      "wilcoxon_p": 0.014058605323737277
+    },
+    "unlocked_next_term: unlock score (Murshed) vs random order": {
+      "mean_difference": 0.614,
+      "lower": 39,
+      "equal": 117,
+      "higher": 124,
+      "wilcoxon_p": 5.092373126862738e-09
+    },
+    "unlocked_next_term: unlock score (Murshed) vs study-plan order": {
+      "mean_difference": 0.725,
+      "lower": 0,
+      "equal": 174,
+      "higher": 106,
+      "wilcoxon_p": 3.795151076274655e-20
+    },
+    "sd_credits_per_term: unlock score (Murshed) vs all descendants": {
+      "mean_difference": -0.001,
+      "lower": 15,
+      "equal": 256,
+      "higher": 9,
+      "wilcoxon_p": 0.7640018333149285
+    },
+    "sd_credits_per_term: unlock score (Murshed) vs random order": {
+      "mean_difference": 0.037,
+      "lower": 108,
+      "equal": 43,
+      "higher": 129,
+      "wilcoxon_p": 0.12439480886083226
+    },
+    "sd_credits_per_term: unlock score (Murshed) vs study-plan order": {
+      "mean_difference": -0.013,
+      "lower": 43,
+      "equal": 206,
+      "higher": 31,
+      "wilcoxon_p": 0.23166565462683542
+    }
+  },
+  "assumptions": [
+    "every recommended course is passed",
+    "level advances by one each term",
+    "every course offered every term",
+    "no timetable conflicts"
+  ]
+}

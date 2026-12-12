@@ -1,0 +1,272 @@
+﻿variation,original,variant,expected,predicted,error_code,correct
+hamza and alef variants (أ إ آ → ا),هل أقدر أسجل CS2105؟,هل اقدر اسجل CS2105؟,eligibility_check,eligibility_check,,True
+hamza and alef variants (أ إ آ → ا),هل مسموح لي أسجل CS2105؟,هل مسموح لي اسجل CS2105؟,eligibility_check,eligibility_check,,True
+hamza and alef variants (أ إ آ → ا),اعطني ملخص عن وضعي الأكاديمي,اعطني ملخص عن وضعي الاكاديمي,snapshot,snapshot,,True
+hamza and alef variants (أ إ آ → ا),كيف وضعي الأكاديمي؟,كيف وضعي الاكاديمي؟,snapshot,snapshot,,True
+taa marbuta written as haa (ة → ه),كم ساعة باقي لي؟,كم ساعه باقي لي؟,credits_summary,credits_summary,,True
+taa marbuta written as haa (ة → ه),كم الساعات المتبقية؟,كم الساعات المتبقيه؟,credits_summary,credits_summary,,True
+taa marbuta written as haa (ة → ه),رشح لي مواد مناسبة,رشح لي مواد مناسبه,recommendations,recommendations,,True
+taa marbuta written as haa (ة → ه),ما هي حقوق الطلبة؟,ما هي حقوق الطلبه؟,knowledge_base_query,knowledge_base_query,,True
+taa marbuta written as haa (ة → ه),ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنه الدائمه لحقوق الطلبه؟,knowledge_base_query,knowledge_base_query,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),هل مسموح لي أسجل CS2105؟,هل مسموح لى أسجل CS2105؟,eligibility_check,eligibility_check,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),كم معدلي التراكمي؟,كم معدلى التراكمى؟,gpa_summary,gpa_summary,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),اعطني ملخص المعدل,اعطنى ملخص المعدل,gpa_summary,gpa_summary,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),كم ساعة باقي لي؟,كم ساعة باقى لى؟,credits_summary,credits_summary,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),اقترح لي 5 مواد للفصل القادم,اقترح لى 5 مواد للفصل القادم,recommendations,recommendations,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),رشح لي مواد مناسبة,رشح لى مواد مناسبة,recommendations,recommendations,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),اعطني ملخص عن وضعي الأكاديمي,اعطنى ملخص عن وضعى الأكاديمى,snapshot,snapshot,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),كيف وضعي الأكاديمي؟,كيف وضعى الأكاديمى؟,snapshot,snapshot,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A فى CS2105 و B فى AI2001 كم يصير معدلى؟,gpa_simulate,gpa_simulate,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),ما هو تعريف العام الدراسي؟,ما هو تعريف العام الدراسى؟,knowledge_base_query,knowledge_base_query,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوي الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),ما معنى النظام الدراسي؟,ما معني النظام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),ما هي حقوق الطلبة؟,ما هى حقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هى اللجنة الدائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+alef maqsura and yaa swapped (ى ↔ ي at word end),ما هو الفصل الصيفي؟,ما هو الفصل الصيفى؟,knowledge_base_query,knowledge_base_query,,True
+question mark removed,هل أقدر أسجل CS2105؟,هل أقدر أسجل CS2105,eligibility_check,eligibility_check,,True
+question mark removed,هل استطيع تسجيل CS2105؟,هل استطيع تسجيل CS2105,eligibility_check,eligibility_check,,True
+question mark removed,هل مسموح لي أسجل CS2105؟,هل مسموح لي أسجل CS2105,eligibility_check,eligibility_check,,True
+question mark removed,كم معدلي التراكمي؟,كم معدلي التراكمي,gpa_summary,gpa_summary,,True
+question mark removed,كم ساعة باقي لي؟,كم ساعة باقي لي,credits_summary,credits_summary,,True
+question mark removed,كم الساعات المتبقية؟,كم الساعات المتبقية,credits_summary,credits_summary,,True
+question mark removed,كيف وضعي الأكاديمي؟,كيف وضعي الأكاديمي,snapshot,snapshot,,True
+question mark removed,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي,gpa_simulate,gpa_simulate,,True
+question mark removed,ما هو تعريف العام الدراسي؟,ما هو تعريف العام الدراسي,knowledge_base_query,knowledge_base_query,,True
+question mark removed,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوى الدراسي,knowledge_base_query,knowledge_base_query,,True
+question mark removed,ما معنى النظام الدراسي؟,ما معنى النظام الدراسي,knowledge_base_query,knowledge_base_query,,True
+question mark removed,ما هي حقوق الطلبة؟,ما هي حقوق الطلبة,knowledge_base_query,knowledge_base_query,,True
+question mark removed,ما هو التظلم؟,ما هو التظلم,knowledge_base_query,knowledge_base_query,,True
+question mark removed,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الدائمة لحقوق الطلبة,knowledge_base_query,knowledge_base_query,,True
+question mark removed,ما هو الفصل الصيفي؟,ما هو الفصل الصيفي,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,هل أقدر أسجل CS2105؟,هل أقدر أسل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل أقدر أسجل CS2105؟,هل أدر أسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل أقدر أسجل CS2105؟,هل أقدر أجل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل استطيع تسجيل CS2105؟,هل استطي تسجيل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل استطيع تسجيل CS2105؟,هل استطيع تسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل استطيع تسجيل CS2105؟,هل اسطيع تسجيل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل مسموح لي أسجل CS2105؟,هل مسموح لي أسل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل مسموح لي أسجل CS2105؟,هل مسمح لي أسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل مسموح لي أسجل CS2105؟,هل مسموح لي أجل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,هل مسموح لي أسجل CS2105؟,هل مسوح لي أسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter deleted in one word,كم معدلي التراكمي؟,كم معدلي الراكمي؟,gpa_summary,gpa_summary,,True
+letter deleted in one word,كم معدلي التراكمي؟,كم معدي التراكمي؟,gpa_summary,help,,False
+letter deleted in one word,كم معدلي التراكمي؟,كم معدلي الترامي؟,gpa_summary,gpa_summary,,True
+letter deleted in one word,اعطني ملخص المعدل,اعطني ملص المعدل,gpa_summary,gpa_summary,,True
+letter deleted in one word,اعطني ملخص المعدل,اعطني ملخص المدل,gpa_summary,snapshot,,False
+letter deleted in one word,اعطني ملخص المعدل,اعطني ملخص امعدل,gpa_summary,snapshot,,False
+letter deleted in one word,كم ساعة باقي لي؟,كم ساعة باق لي؟,credits_summary,credits_summary,,True
+letter deleted in one word,كم ساعة باقي لي؟,كم ساع باقي لي؟,credits_summary,credits_summary,,True
+letter deleted in one word,كم ساعة باقي لي؟,كم ساة باقي لي؟,credits_summary,help,,False
+letter deleted in one word,كم ساعة باقي لي؟,كم ساعة باي لي؟,credits_summary,credits_summary,,True
+letter deleted in one word,كم ساعة باقي لي؟,كم ساعة بقي لي؟,credits_summary,credits_summary,,True
+letter deleted in one word,كم الساعات المتبقية؟,كم الساعات التبقية؟,credits_summary,credits_summary,,True
+letter deleted in one word,كم الساعات المتبقية؟,كم الاعات المتبقية؟,credits_summary,credits_summary,,True
+letter deleted in one word,كم الساعات المتبقية؟,كم الساعات المبقية؟,credits_summary,credits_summary,,True
+letter deleted in one word,كم الساعات المتبقية؟,كم السعات المتبقية؟,credits_summary,credits_summary,,True
+letter deleted in one word,كم الساعات المتبقية؟,كم اساعات المتبقية؟,credits_summary,credits_summary,,True
+letter deleted in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 مواد للصل القادم,recommendations,recommendations,,True
+letter deleted in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 مود للفصل القادم,recommendations,recommendations,,True
+letter deleted in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 مواد لفصل القادم,recommendations,recommendations,,True
+letter deleted in one word,رشح لي مواد مناسبة,رشح لي ماد مناسبة,recommendations,recommendations,,True
+letter deleted in one word,رشح لي مواد مناسبة,رشح لي مواد مناسب,recommendations,recommendations,,True
+letter deleted in one word,رشح لي مواد مناسبة,رشح لي مود مناسبة,recommendations,recommendations,,True
+letter deleted in one word,رشح لي مواد مناسبة,رشح لي موا مناسبة,recommendations,recommendations,,True
+letter deleted in one word,اعطني ملخص عن وضعي الأكاديمي,اطني ملخص عن وضعي الأكاديمي,snapshot,snapshot,,True
+letter deleted in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني ملخص عن وعي الأكاديمي,snapshot,snapshot,,True
+letter deleted in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني ملخص عن وضع الأكاديمي,snapshot,snapshot,,True
+letter deleted in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني مخص عن وضعي الأكاديمي,snapshot,input_error,UNPARSABLE_INPUT,False
+letter deleted in one word,كيف وضعي الأكاديمي؟,كيف وضي الأكاديمي؟,snapshot,help,,False
+letter deleted in one word,كيف وضعي الأكاديمي؟,كيف وضعي اأكاديمي؟,snapshot,snapshot,,True
+letter deleted in one word,كيف وضعي الأكاديمي؟,كيف وضعي الأكديمي؟,snapshot,snapshot,,True
+letter deleted in one word,كيف وضعي الأكاديمي؟,كيف وضعي الأكادمي؟,snapshot,snapshot,,True
+letter deleted in one word,كيف وضعي الأكاديمي؟,كي وضعي الأكاديمي؟,snapshot,help,,False
+letter deleted in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصر معدلي؟,gpa_simulate,gpa_simulate,,True
+letter deleted in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصير معدل؟,gpa_simulate,gpa_simulate,,True
+letter deleted in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصير معلي؟,gpa_simulate,gpa_simulate,,True
+letter deleted in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جت A في CS2105 و B في AI2001 كم يصير معدلي؟,gpa_simulate,gpa_simulate,,True
+letter deleted in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يير معدلي؟,gpa_simulate,gpa_simulate,,True
+letter deleted in one word,ما هو تعريف العام الدراسي؟,ما هو تعريف العم الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هو تعريف العام الدراسي؟,ما هو تعري العام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هو تعريف العام الدراسي؟,ما هو تعريف الام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هو تعريف العام الدراسي؟,ما هو تعريف العام الدراس؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما المقصود بالمستوى الدراسي؟,ما المقصو بالمستوى الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمتوى الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما المقصود بالمستوى الدراسي؟,ما القصود بالمستوى الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوى الدرسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمسوى الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما معنى النظام الدراسي؟,ما معنى النظام الدرسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما معنى النظام الدراسي؟,ما معنى الظام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما معنى النظام الدراسي؟,ما معنى النظام الداسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما معنى النظام الدراسي؟,ما معنى النظام الراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هي حقوق الطلبة؟,ما هي حقوق الطلة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هي حقوق الطلبة؟,ما هي حقوق اطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هي حقوق الطلبة؟,ما هي حقوق الطبة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هي حقوق الطلبة؟,ما هي حقوق اللبة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هو التظلم؟,ما هو التظم؟,knowledge_base_query,help,,False
+letter deleted in one word,ما هو التظلم؟,ما هو التلم؟,knowledge_base_query,help,,False
+letter deleted in one word,ما هو التظلم؟,ما هو الظلم؟,knowledge_base_query,help,,False
+letter deleted in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجن الدائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الدائمة لقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي الجنة الدائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللنة الدائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الدائمة لحقوق الطبة؟,knowledge_base_query,knowledge_base_query,,True
+letter deleted in one word,ما هو الفصل الصيفي؟,ما هو افصل الصيفي؟,knowledge_base_query,help,,False
+letter deleted in one word,ما هو الفصل الصيفي؟,ما هو الفصل اليفي؟,knowledge_base_query,help,,False
+adjacent letters swapped in one word,هل أقدر أسجل CS2105؟,هل قأدر أسجل CS2105؟,eligibility_check,eligibility_check,,True
+adjacent letters swapped in one word,هل أقدر أسجل CS2105؟,هل أقدر أسلج CS2105؟,eligibility_check,gpa_simulate,,False
+adjacent letters swapped in one word,هل أقدر أسجل CS2105؟,هل أقدر أجسل CS2105؟,eligibility_check,eligibility_check,,True
+adjacent letters swapped in one word,هل استطيع تسجيل CS2105؟,هل استطعي تسجيل CS2105؟,eligibility_check,eligibility_check,,True
+adjacent letters swapped in one word,هل استطيع تسجيل CS2105؟,هل ساتطيع تسجيل CS2105؟,eligibility_check,eligibility_check,,True
+adjacent letters swapped in one word,هل استطيع تسجيل CS2105؟,هل اتسطيع تسجيل CS2105؟,eligibility_check,eligibility_check,,True
+adjacent letters swapped in one word,هل مسموح لي أسجل CS2105؟,هل مسموح لي أسلج CS2105؟,eligibility_check,gpa_simulate,,False
+adjacent letters swapped in one word,هل مسموح لي أسجل CS2105؟,هل مسمحو لي أسجل CS2105؟,eligibility_check,eligibility_check,,True
+adjacent letters swapped in one word,هل مسموح لي أسجل CS2105؟,هل مسومح لي أسجل CS2105؟,eligibility_check,eligibility_check,,True
+adjacent letters swapped in one word,هل مسموح لي أسجل CS2105؟,هل مسموح لي سأجل CS2105؟,eligibility_check,eligibility_check,,True
+adjacent letters swapped in one word,كم معدلي التراكمي؟,كم معدلي الترامكي؟,gpa_summary,gpa_summary,,True
+adjacent letters swapped in one word,كم معدلي التراكمي؟,كم معلدي التراكمي؟,gpa_summary,help,,False
+adjacent letters swapped in one word,كم معدلي التراكمي؟,كم معدلي اتلراكمي؟,gpa_summary,gpa_summary,,True
+adjacent letters swapped in one word,كم معدلي التراكمي؟,كم معديل التراكمي؟,gpa_summary,help,,False
+adjacent letters swapped in one word,اعطني ملخص المعدل,اعطني مخلص المعدل,gpa_summary,gpa_summary,,True
+adjacent letters swapped in one word,اعطني ملخص المعدل,اعطني ملخص املعدل,gpa_summary,snapshot,,False
+adjacent letters swapped in one word,اعطني ملخص المعدل,اطعني ملخص المعدل,gpa_summary,gpa_summary,,True
+adjacent letters swapped in one word,اعطني ملخص المعدل,اعطني ملخص العمدل,gpa_summary,snapshot,,False
+adjacent letters swapped in one word,اعطني ملخص المعدل,اعطني ملخص المعلد,gpa_summary,snapshot,,False
+adjacent letters swapped in one word,كم ساعة باقي لي؟,كم سعاة باقي لي؟,credits_summary,help,,False
+adjacent letters swapped in one word,كم ساعة باقي لي؟,كم ساعة بايق لي؟,credits_summary,credits_summary,,True
+adjacent letters swapped in one word,كم ساعة باقي لي؟,كم اسعة باقي لي؟,credits_summary,help,,False
+adjacent letters swapped in one word,كم ساعة باقي لي؟,كم ساعة بقاي لي؟,credits_summary,credits_summary,,True
+adjacent letters swapped in one word,كم ساعة باقي لي؟,كم ساةع باقي لي؟,credits_summary,help,,False
+adjacent letters swapped in one word,كم الساعات المتبقية؟,كم الساعات املتبقية؟,credits_summary,credits_summary,,True
+adjacent letters swapped in one word,كم الساعات المتبقية؟,كم الساعات المبتقية؟,credits_summary,credits_summary,,True
+adjacent letters swapped in one word,كم الساعات المتبقية؟,كم اسلاعات المتبقية؟,credits_summary,credits_summary,,True
+adjacent letters swapped in one word,كم الساعات المتبقية؟,كم الساعات المتبقةي؟,credits_summary,credits_summary,,True
+adjacent letters swapped in one word,كم الساعات المتبقية؟,كم الاسعات المتبقية؟,credits_summary,credits_summary,,True
+adjacent letters swapped in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 مواد للفصل القدام,recommendations,recommendations,,True
+adjacent letters swapped in one word,اقترح لي 5 مواد للفصل القادم,اقتحر لي 5 مواد للفصل القادم,recommendations,input_error,UNPARSABLE_INPUT,False
+adjacent letters swapped in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 مواد للفصل الاقدم,recommendations,recommendations,,True
+adjacent letters swapped in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 وماد للفصل القادم,recommendations,recommendations,,True
+adjacent letters swapped in one word,رشح لي مواد مناسبة,رشح لي ماود مناسبة,recommendations,recommendations,,True
+adjacent letters swapped in one word,رشح لي مواد مناسبة,رحش لي مواد مناسبة,recommendations,recommendations,,True
+adjacent letters swapped in one word,رشح لي مواد مناسبة,رشح لي مواد منابسة,recommendations,recommendations,,True
+adjacent letters swapped in one word,رشح لي مواد مناسبة,شرح لي مواد مناسبة,recommendations,recommendations,,True
+adjacent letters swapped in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني مخلص عن وضعي الأكاديمي,snapshot,input_error,UNPARSABLE_INPUT,False
+adjacent letters swapped in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني ملخص عن ضوعي الأكاديمي,snapshot,snapshot,,True
+adjacent letters swapped in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني ملخص عن وعضي الأكاديمي,snapshot,snapshot,,True
+adjacent letters swapped in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني ملخص عن وضيع الأكاديمي,snapshot,snapshot,,True
+adjacent letters swapped in one word,كيف وضعي الأكاديمي؟,كفي وضعي الأكاديمي؟,snapshot,help,,False
+adjacent letters swapped in one word,كيف وضعي الأكاديمي؟,يكف وضعي الأكاديمي؟,snapshot,help,,False
+adjacent letters swapped in one word,كيف وضعي الأكاديمي؟,كيف ضوعي الأكاديمي؟,snapshot,help,,False
+adjacent letters swapped in one word,كيف وضعي الأكاديمي؟,كيف وضعي األكاديمي؟,snapshot,snapshot,,True
+adjacent letters swapped in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصري معدلي؟,gpa_simulate,gpa_simulate,,True
+adjacent letters swapped in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو بجت A في CS2105 و B في AI2001 كم يصير معدلي؟,gpa_simulate,gpa_simulate,,True
+adjacent letters swapped in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم صيير معدلي؟,gpa_simulate,gpa_simulate,,True
+adjacent letters swapped in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصير معلدي؟,gpa_simulate,gpa_simulate,,True
+adjacent letters swapped in one word,ما هو تعريف العام الدراسي؟,ما هو تعيرف العام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هو تعريف العام الدراسي؟,ما هو تعريف لاعام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هو تعريف العام الدراسي؟,ما هو تعريف اعلام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستىو الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوى الدرايس؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما المقصود بالمستوى الدراسي؟,ما املقصود بالمستوى الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالسمتوى الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوى الدرساي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما معنى النظام الدراسي؟,ما معنى لانظام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما معنى النظام الدراسي؟,ما معنى النظام الدرايس؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما معنى النظام الدراسي؟,ما معنى الظنام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما معنى النظام الدراسي؟,ما منعى النظام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هي حقوق الطلبة؟,ما هي حقوق اللطبة؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هي حقوق الطلبة؟,ما هي قحوق الطلبة؟,knowledge_base_query,help,,False
+adjacent letters swapped in one word,ما هي حقوق الطلبة؟,ما هي حوقق الطلبة؟,knowledge_base_query,help,,False
+adjacent letters swapped in one word,ما هي حقوق الطلبة؟,ما هي حقوق لاطلبة؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هو التظلم؟,ما هو التظمل؟,knowledge_base_query,help,,False
+adjacent letters swapped in one word,ما هو التظلم؟,ما هو اتلظلم؟,knowledge_base_query,help,,False
+adjacent letters swapped in one word,ما هو التظلم؟,ما هو لاتظلم؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الدائمة لحققو الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الدئامة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجةن الدائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الدائمة لحقوق الطبلة؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الدائمة لحقوق اللطبة؟,knowledge_base_query,knowledge_base_query,,True
+adjacent letters swapped in one word,ما هو الفصل الصيفي؟,ما هو الفصل اليصفي؟,knowledge_base_query,help,,False
+adjacent letters swapped in one word,ما هو الفصل الصيفي؟,ما هو لافصل الصيفي؟,knowledge_base_query,help,,False
+adjacent letters swapped in one word,ما هو الفصل الصيفي؟,ما هو الفلص الصيفي؟,knowledge_base_query,help,,False
+letter repeated in one word,هل أقدر أسجل CS2105؟,هل أقدر أسججل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل أقدر أسجل CS2105؟,هل أقدر أسجلل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل أقدر أسجل CS2105؟,هل أقدر أسسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل أقدر أسجل CS2105؟,هل أقددر أسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل استطيع تسجيل CS2105؟,هل استطيع تتسجيل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل استطيع تسجيل CS2105؟,هل ااستطيع تسجيل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل استطيع تسجيل CS2105؟,هل استتطيع تسجيل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل مسموح لي أسجل CS2105؟,هل مسموح لي أسججل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل مسموح لي أسجل CS2105؟,هل مسموح لي أسجلل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل مسموح لي أسجل CS2105؟,هل مسسموح لي أسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل مسموح لي أسجل CS2105؟,هل مسمموح لي أسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,هل مسموح لي أسجل CS2105؟,هل مسموح لي أسسجل CS2105؟,eligibility_check,eligibility_check,,True
+letter repeated in one word,كم معدلي التراكمي؟,كم ممعدلي التراكمي؟,gpa_summary,gpa_summary,,True
+letter repeated in one word,كم معدلي التراكمي؟,كم معدللي التراكمي؟,gpa_summary,gpa_summary,,True
+letter repeated in one word,كم معدلي التراكمي؟,كم معدلي اللتراكمي؟,gpa_summary,gpa_summary,,True
+letter repeated in one word,كم معدلي التراكمي؟,كم مععدلي التراكمي؟,gpa_summary,help,,False
+letter repeated in one word,اعطني ملخص المعدل,اعطنيي ملخص المعدل,gpa_summary,gpa_summary,,True
+letter repeated in one word,اعطني ملخص المعدل,اعطني ملخص اللمعدل,gpa_summary,snapshot,,False
+letter repeated in one word,اعطني ملخص المعدل,اععطني ملخص المعدل,gpa_summary,gpa_summary,,True
+letter repeated in one word,اعطني ملخص المعدل,اعطني ملخص المعددل,gpa_summary,snapshot,,False
+letter repeated in one word,كم ساعة باقي لي؟,كم ساعةة باقي لي؟,credits_summary,credits_summary,,True
+letter repeated in one word,كم ساعة باقي لي؟,كم سااعة باقي لي؟,credits_summary,help,,False
+letter repeated in one word,كم ساعة باقي لي؟,كم ساعة بااقي لي؟,credits_summary,credits_summary,,True
+letter repeated in one word,كم ساعة باقي لي؟,كم ساععة باقي لي؟,credits_summary,credits_summary,,True
+letter repeated in one word,كم الساعات المتبقية؟,كم االساعات المتبقية؟,credits_summary,credits_summary,,True
+letter repeated in one word,كم الساعات المتبقية؟,كم الساعات المتبقيةة؟,credits_summary,credits_summary,,True
+letter repeated in one word,كم الساعات المتبقية؟,كم السساعات المتبقية؟,credits_summary,credits_summary,,True
+letter repeated in one word,كم الساعات المتبقية؟,كم الساعات المتببقية؟,credits_summary,credits_summary,,True
+letter repeated in one word,كم الساعات المتبقية؟,كم الساععات المتبقية؟,credits_summary,credits_summary,,True
+letter repeated in one word,اقترح لي 5 مواد للفصل القادم,اقتترح لي 5 مواد للفصل القادم,recommendations,input_error,UNPARSABLE_INPUT,False
+letter repeated in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 مواد لللفصل القادم,recommendations,recommendations,,True
+letter repeated in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 موواد للفصل القادم,recommendations,recommendations,,True
+letter repeated in one word,اقترح لي 5 مواد للفصل القادم,اقترح لي 5 موااد للفصل القادم,recommendations,recommendations,,True
+letter repeated in one word,رشح لي مواد مناسبة,رشح لي مواد منناسبة,recommendations,recommendations,,True
+letter repeated in one word,رشح لي مواد مناسبة,رشح لي موااد مناسبة,recommendations,recommendations,,True
+letter repeated in one word,رشح لي مواد مناسبة,رشحح لي مواد مناسبة,recommendations,recommendations,,True
+letter repeated in one word,رشح لي مواد مناسبة,ررشح لي مواد مناسبة,recommendations,recommendations,,True
+letter repeated in one word,رشح لي مواد مناسبة,رشح لي ممواد مناسبة,recommendations,recommendations,,True
+letter repeated in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني ملخص عن ووضعي الأكاديمي,snapshot,snapshot,,True
+letter repeated in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني ملخص عن وضععي الأكاديمي,snapshot,snapshot,,True
+letter repeated in one word,اعطني ملخص عن وضعي الأكاديمي,اعططني ملخص عن وضعي الأكاديمي,snapshot,snapshot,,True
+letter repeated in one word,اعطني ملخص عن وضعي الأكاديمي,اعطني مللخص عن وضعي الأكاديمي,snapshot,input_error,UNPARSABLE_INPUT,False
+letter repeated in one word,كيف وضعي الأكاديمي؟,كيف وضعيي الأكاديمي؟,snapshot,snapshot,,True
+letter repeated in one word,كيف وضعي الأكاديمي؟,كيف وضعي اللأكاديمي؟,snapshot,snapshot,,True
+letter repeated in one word,كيف وضعي الأكاديمي؟,كيف وضععي الأكاديمي؟,snapshot,help,,False
+letter repeated in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصيرر معدلي؟,gpa_simulate,gpa_simulate,,True
+letter repeated in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصير معدليي؟,gpa_simulate,gpa_simulate,,True
+letter repeated in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم يصير معددلي؟,gpa_simulate,gpa_simulate,,True
+letter repeated in one word,لو جبت A في CS2105 و B في AI2001 كم يصير معدلي؟,لو جبت A في CS2105 و B في AI2001 كم ييصير معدلي؟,gpa_simulate,gpa_simulate,,True
+letter repeated in one word,ما هو تعريف العام الدراسي؟,ما هو تعريف العام الدرراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هو تعريف العام الدراسي؟,ما هو تععريف العام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هو تعريف العام الدراسي؟,ما هو تعريف العام الدراسيي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هو تعريف العام الدراسي؟,ما هو تعريفف العام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هو تعريف العام الدراسي؟,ما هو تعرريف العام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود باالمستوى الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوى الدراسسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوى الددراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوى الدرراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما المقصود بالمستوى الدراسي؟,ما المقصود بالمستوى اللدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما معنى النظام الدراسي؟,ما معنى النظام الدرراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما معنى النظام الدراسي؟,ما معنى النظام الدراسسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما معنى النظام الدراسي؟,ما معنى النظاام الدراسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما معنى النظام الدراسي؟,ما معنى النظام الدرااسي؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هي حقوق الطلبة؟,ما هي حقووق الطلبة؟,knowledge_base_query,help,,False
+letter repeated in one word,ما هي حقوق الطلبة؟,ما هي حقوق الطلببة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هي حقوق الطلبة؟,ما هي ححقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هي حقوق الطلبة؟,ما هي حقوق الططلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هي حقوق الطلبة؟,ما هي حقوق اللطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هو التظلم؟,ما هو اللتظلم؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هو التظلم؟,ما هو االتظلم؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هو التظلم؟,ما هو التظظلم؟,knowledge_base_query,help,,False
+letter repeated in one word,ما هو التظلم؟,ما هو التظللم؟,knowledge_base_query,help,,False
+letter repeated in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة االدائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الدائمة لحقوقق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجننة الدائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي الللجنة الدائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هي اللجنة الدائمة لحقوق الطلبة؟,ما هي اللجنة الداائمة لحقوق الطلبة؟,knowledge_base_query,knowledge_base_query,,True
+letter repeated in one word,ما هو الفصل الصيفي؟,ما هو الفصل اللصيفي؟,knowledge_base_query,help,,False
+letter repeated in one word,ما هو الفصل الصيفي؟,ما هو الفصلل الصيفي؟,knowledge_base_query,help,,False
+letter repeated in one word,ما هو الفصل الصيفي؟,ما هو الفصصل الصيفي؟,knowledge_base_query,help,,False
+letter repeated in one word,ما هو الفصل الصيفي؟,ما هو الفصل االصيفي؟,knowledge_base_query,help,,False
+letter repeated in one word,ما هو الفصل الصيفي؟,ما هو الففصل الصيفي؟,knowledge_base_query,help,,False

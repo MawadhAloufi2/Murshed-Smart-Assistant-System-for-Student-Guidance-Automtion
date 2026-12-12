@@ -119,7 +119,7 @@ def recommend_courses(student_id: int | str, max_courses: int = 6) -> dict:
         })
         total_credits += cr
 
-    if remaining_elective > 0:
+    if remaining_elective > 0 and len(recommended) < int(max_courses):
         has_elective = any(r["course_type"] == "elective" for r in recommended)
         if not has_elective:
             elective_candidates = [c for c in eligible_pool if c.get("course_type") == "elective"]
