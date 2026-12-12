@@ -1,8 +1,8 @@
-# Murshid — Smart Academic Advisor
+# Murshed — Smart Academic Advisor
 
 Academic planning and university regulations, connected through one conversational interface.
 
-Murshid is designed primarily for **Arabic-speaking university students**, with an initial focus on the College of Computing. It combines personalized study-plan services with retrieval-augmented answers to academic policy questions. The web interface includes Arabic/English language controls.
+Murshed (Arabic: مرشد) is designed primarily for **Arabic-speaking university students**, with an initial focus on the College of Computing at Umm Al-Qura University. It combines personalized study-plan services with retrieval-augmented answers to academic policy questions.
 
 [Overview](#problem-and-objectives) · [Architecture](#architecture) · [Setup](#installation) · [Evaluation](#evaluation) · [Screenshots](#interface-screenshots) · [Team](#team)
 
@@ -10,14 +10,14 @@ Murshid is designed primarily for **Arabic-speaking university students**, with 
 
 Students often need timely help interpreting study plans, checking prerequisites, understanding regulations, and tracking progress. Routine questions can consume advising time, while scheduled office hours limit access to support.
 
-The graduation report and poster frame Murshid around these objectives:
+The graduation report and poster frame Murshed around these objectives:
 
 - Make routine academic guidance accessible beyond scheduled advising hours.
 - Connect student questions to their academic records for personalized planning support.
 - Provide clear access to registration policies and graduation requirements.
 - Automate repetitive advising tasks so advisors can focus on more complex cases.
 
-These are project objectives, not measured claims of reduced workload or continuous production availability. Murshid is an academic prototype that supports advising decisions.
+These are project objectives, not measured claims of reduced workload or continuous production availability. Murshed is an academic prototype that supports advising decisions.
 
 ## Features and contributions
 
@@ -33,16 +33,16 @@ The central contribution is the integration of rule-based academic calculations 
 ## Architecture
 
 <p align="center">
-  <img src="docs/images/murshid-architecture.png" alt="Murshid system architecture and workflow overview" width="1000">
+  <img src="docs/images/Murshed-architecture.png" alt="Murshed system architecture and workflow overview" width="1000">
 </p>
 
-*Approved system architecture in Murshid's teal-and-sage interface palette.*
+*Approved system architecture in Murshed's teal-and-sage interface palette.*
 
 The system has four main layers: data collection, data processing, specialized agents, and chatbot interaction. The data layers prepare student records, study plans, and academic regulations for the Study Plan Agent and Knowledge Base Agent. The chatbot receives student questions, routes each request to the appropriate agent, and returns the response through the interface.
 
 ## Technology stack
 
-Verified against [backend requirements](requirements.txt), [frontend dependencies](murshid-frontend/package.json), the npm lockfile, and application source.
+Verified against [backend requirements](requirements.txt), [frontend dependencies](Murshed-frontend/package.json), the npm lockfile, and application source.
 
 | Layer | Technologies |
 | --- | --- |
@@ -56,7 +56,7 @@ Frontend major versions reflect the declared dependencies; `npm ci` uses the exi
 
 ## Installation
 
-Use Python 3.11 and Node.js 22.12+ (or 20.19+) with npm on PATH. The Node requirement comes from the locked Vite version. The commands below use Windows PowerShell and start at the repository root. A clean installation has not been validated during documentation preparation.
+Use Python 3.11 and Node.js 22.12+ (or 20.19+) with npm on PATH. The Node requirement comes from the locked Vite version. The commands below use Windows PowerShell and start at the repository root.
 
 ### Backend environment
 
@@ -75,16 +75,16 @@ SERVICE_ACCOUNT_PATH=serviceAccountKey.json
 
 Place the authorized Firebase Admin key at that path, or point `SERVICE_ACCOUNT_PATH` to its private location. The backend initializes Firestore during import. It requires existing `students`, `courses`, and `programs` records and their academic-record subcollections. Database provisioning/export instructions are not included.
 
-Keep the canonical regulation workbook and a complete compatible Chroma snapshot available. The local vector store differs from the tracked snapshot; follow the [distribution notes](docs/HANDOFF.md#vector-store-distribution). The workbook alone does not provision Chroma. Rebuilding is a separate operation that can change retrieval results and incur API usage.
+The repository includes the regulation knowledge base (`knowledge_base/data/knowledge_base_dataset_ready.xlsx`, 376 question–answer records) and the Chroma vector store built from it (`knowledge_base/vector_store/`). To rebuild the vector store, delete `knowledge_base/vector_store/` and run `python knowledge_base/scripts/build_vector_store.py`; this requires an OpenAI API key and may slightly change retrieval results.
 
 ### Frontend environment
 
 ```powershell
-cd murshid-frontend
+cd Murshed-frontend
 npm ci
 ```
 
-Create `murshid-frontend/.env.local` with privately supplied Firebase web configuration:
+Create `Murshed-frontend/.env.local` with privately supplied Firebase web configuration:
 
 ```dotenv
 VITE_API_BASE_URL=http://127.0.0.1:5000
@@ -96,7 +96,7 @@ VITE_FIREBASE_MESSAGING_SENDER_ID=<firebase-web-config>
 VITE_FIREBASE_APP_ID=<firebase-web-config>
 ```
 
-The variable names match [api.ts](murshid-frontend/src/config/api.ts) and [firebase.ts](murshid-frontend/src/config/firebase.ts). Vite exposes `VITE_*` values in the browser. Keep OpenAI secrets and Admin credentials exclusively on the backend. The existing `src/config/.env.production` location is not a standard Vite project-root environment-file path.
+The variable names match [api.ts](Murshed-frontend/src/config/api.ts) and [firebase.ts](Murshed-frontend/src/config/firebase.ts). Vite exposes `VITE_*` values in the browser. Keep OpenAI secrets and Admin credentials exclusively on the backend. The existing `src/config/.env.production` location is not a standard Vite project-root environment-file path.
 
 ## Run locally
 
@@ -109,12 +109,11 @@ python app.py
 
 The backend runs at `http://127.0.0.1:5000`. The existing entry point enables debug mode and binds to all interfaces, so use it in a trusted development environment.
 
-If your network requires a private CA, follow the [backend certificate configuration](docs/HANDOFF.md#backend-certificate-configuration) for gRPC/HTTPS trust and a controlled launch without the reloader.
 
 In a second terminal at the repository root:
 
 ```powershell
-cd murshid-frontend
+cd Murshed-frontend
 npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
 ```
 
@@ -122,37 +121,62 @@ Open `http://127.0.0.1:5173`. Enter an approved demonstration student record and
 
 ## Evaluation
 
-The latest verified [saved results](tests/evaluation_results/evaluation_results.json) are authoritative, including where older report/poster figures differ.
+The [saved results](tests/evaluation_results/evaluation_results.json) are the results reported in the accompanying paper.
 
-| Component | Metric | Verified result |
+| Component | Metric | Result |
 | --- | --- | --- |
-| Study Plan Agent | Functional accuracy | **100% (15/15)** |
-| Knowledge Base Agent | Top-3 retrieval accuracy | **97.87% (368/376)** |
+| Study Plan Agent | Functional checks passed | **100% (15/15)** |
+| Knowledge Base Agent | Top-3 retrieval accuracy (self-retrieval) | **97.87% (368/376)** |
 | Chatbot Layer | Intent routing accuracy | **96.43% (27/28)** |
 
-[The evaluation script](tests/evaluate_agents.py) checks study-plan responses against [gold cases](tests/evaluation/study_plan_gold.json), tests whether each workbook question's expected ID appears among the top three retrieval results, and requires both the agent and intent to match [routing gold cases](tests/evaluation/chatbot_gold.json).
+[The evaluation script](tests/evaluate_agents.py) checks study-plan responses against [gold cases](tests/evaluation/study_plan_gold.json), tests whether each knowledge-base question retrieves its own record among the top three results, and requires both the agent and intent to match the [routing gold cases](tests/evaluation/chatbot_gold.json).
 
-These scores describe the saved test sets. Retrieval accuracy does not measure generated-answer quality, and the workbook queries are not an independent held-out benchmark. The [baseline comparison](docs/EVALUATION_COMPARISON.md) documents changes in test-set membership and wording.
+To reproduce the evaluation, start the backend (`python app.py`) and run `python tests/evaluate_agents.py` in a second terminal. 
 
-The saved JSON, plots, and gold files remain unchanged. Evaluation was not rerun because the script overwrites canonical outputs and can call external services. Matplotlib, imported by the evaluator, is absent from `requirements.txt`; evaluation dependency setup needs separate review.
+These scores describe the saved test sets. Retrieval accuracy does not measure the quality of the generated answers, and the knowledge-base questions are not an independent held-out benchmark.
+
+### Extended evaluation
+
+The following scripts extend the evaluation above. The first three read `Study Plan Data.xlsx` directly and run without Firebase credentials or an API key.
+
+| Script | What it evaluates | Output in `tests/evaluation_results/` |
+| --- | --- | --- |
+| `tests/evaluate_study_plan_full.py` | The five Study Plan Agent services on all 280 synthetic students (25,960 checks against independently computed expected values) | `study_plan_full_results.json` |
+| `tests/evaluate_recommendation_strategies.py` | The unlock-score ranking compared with study-plan order, random order and all dependent courses, by simulating successive terms | `recommendation_strategies.json` |
+| `tests/evaluate_routing.py` | Routing of the 28 gold messages (per-intent precision, recall, F1 and confusion matrix) and of 271 spelling variants | `routing_analysis.json`, `routing_robustness.csv` |
+| `tests/evaluate_independent_questions.py` | Retrieval and generated answers for questions written independently by students, retrieval and routing with spelling errors, and routing with the keyword rules compared with a zero-shot language-model classifier | `independent_evaluation.json`, `independent_items.csv`, `independent_routing.csv`, `independent_routing_typos.csv`, `independent_typos.csv`, `rating_sheet_R1.xlsx`, `rating_sheet_R2.xlsx` |
+
+```bash
+python tests/evaluate_study_plan_full.py
+python tests/evaluate_recommendation_strategies.py
+python tests/evaluate_routing.py
+```
+
+`evaluate_independent_questions.py` requires the backend (`python app.py`) and an OpenAI API key:
+
+```bash
+python tests/evaluate_independent_questions.py --sheet tests/evaluation/independent_questions.xlsx
+```
+
+`tests/evaluate_agents.py` overwrites `evaluation_results.json`; copy the file before running it again.
+
+The study plan data include CEN1012 (Computer Organization and Digital Logic, level 1) in the Software Engineering program, as the prerequisite of CS2016.
 
 ## Interface screenshots
 
-The following are original application interface images extracted from the graduation report, Figures 4-8 to 4-10. They retain the Arabic interface used by the project's primary audience. Captions and descriptions are in English; opaque privacy redactions remove identifier examples and profile information. No interface content was generated or translated.
+The following are original application interface. They retain the Arabic interface used by the project's primary audience. Captions and descriptions are in English; opaque privacy redactions remove identifier examples and profile information. 
 
 ### Landing page
 
-![Murshid landing page introducing academic planning and regulation support](docs/screenshots/landing.jpg)
+![Murshed landing page introducing academic planning and regulation support](docs/screenshots/landing.jpg)
 
 ### Student login
 
-![Murshid student login page with identifier examples redacted](docs/screenshots/login.png)
+![Murshed student login page with identifier examples redacted](docs/screenshots/login.png)
 
 ### Chat interface
 
-![Murshid chat interface showing regulation guidance with profile information redacted](docs/screenshots/chat.png)
-
-See [source figures and privacy treatment](docs/screenshots/README.md) for provenance. These figures document the report's interface; they are not screenshots from a newly launched session.
+![Murshed chat interface showing regulation guidance with profile information redacted](docs/screenshots/chat.png)
 
 ## Project structure
 
@@ -163,14 +187,15 @@ firebase/                    Firebase Admin initialization
 repositories/                Firestore record access
 routes/                      HTTP endpoints
 services/                    Academic calculations and RAG services
-utils/                       Grading, normalization, course graph helpers
+utils/                       Grading, GPA calculation, normalization, course graph helpers
 knowledge_base/data/         Canonical regulation workbook
 knowledge_base/prompts/      Grounded answer prompt
 knowledge_base/vector_store/ Preserved Chroma snapshot
 murshid-frontend/            React/TypeScript/Vite interface
-tests/evaluation/            Evaluation gold cases
+tests/                       Evaluation scripts
+tests/evaluation/            Evaluation gold cases and question sets
 tests/evaluation_results/    Saved JSON results and plots
-docs/                        Evaluation comparison and handoff notes
+docs/                        Architecture image and interface screenshots
 ```
 
 ## Team
@@ -184,10 +209,6 @@ docs/                        Evaluation comparison and handoff notes
 
 | Role | Name |
 | --- | --- |
-| Project Supervisor | Dr. Tahani Alqurashi |
+| Main Supervisor | Dr. Tahani Alqurashi |
+| External Supervisor | Dr. Zahyah H. Alharbi |
 
-## Academic sources and handoff
-
-The problem statement, objectives, and contributions draw on the official graduation report, Chapter 1, Sections 1.3–1.4, and the official poster's Introduction and Aims. Implementation details follow the repository source; evaluation figures follow the latest saved JSON. The report's interface figures are documented in the screenshot provenance notes.
-
-The original report and poster remain local under the ignored `references/` directory and are not repository deliverables. The report contains an intellectual-property declaration; the project owner authorized inclusion of the privacy-reviewed interface extracts only. Review [the handoff notes](docs/HANDOFF.md) for credential exposure in Git history, local backups, and vector-store distribution. Removing current credentials does not erase historical exposure. No commit or push is part of this documentation update.

@@ -55,7 +55,8 @@ INVALID_GRADE_WORDS = {
 }
 
 VALID_GRADE_PATTERN = re.compile(
-    r"\b(A\+?|A-|B\+?|B-|C\+?|C-|D\+?|D-|F|أ|ب\+|ب|ج\+|ج|د\+|د)\b",
+    r"(?<![A-Za-z0-9])(?:A\+|A-|A|B\+|B-|B|C\+|C-|C|D\+|D-|D|F)(?![A-Za-z0-9+\-])"
+    r"|\b(?:أ|ب\+|ب|ج\+|ج|د\+|د)\b",
     re.IGNORECASE
 )
 
@@ -780,6 +781,10 @@ def _detect_unreadable_mixed_language_input(message: str) -> Dict[str, Any]:
         complexity_flags += 1
 
     if len(tokens) >= 6 and english_count >= 3 and arabic_count >= 2:
+        complexity_flags += 1
+
+    english_content_words = [w for w in english_words if len(w) > 1 and not re.fullmatch(r"[A-Fa-f]", w)]
+    if len(english_content_words) >= 3 and len(english_signal_hits) >= 2 and arabic_count >= 1:
         complexity_flags += 1
 
     if complexity_flags >= 2:

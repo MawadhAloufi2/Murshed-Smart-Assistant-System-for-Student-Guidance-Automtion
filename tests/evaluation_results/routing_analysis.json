@@ -1,0 +1,185 @@
+{
+  "n": 28,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "per_intent": {
+    "credits_summary": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "eligibility_check": {
+      "support": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "gpa_simulate": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "gpa_summary": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "input_error": {
+      "support": 8,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "knowledge_base_query": {
+      "support": 7,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "recommendations": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "snapshot": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "confusion_matrix": {
+    "credits_summary": {
+      "credits_summary": 2,
+      "eligibility_check": 0,
+      "gpa_simulate": 0,
+      "gpa_summary": 0,
+      "input_error": 0,
+      "knowledge_base_query": 0,
+      "recommendations": 0,
+      "snapshot": 0
+    },
+    "eligibility_check": {
+      "credits_summary": 0,
+      "eligibility_check": 3,
+      "gpa_simulate": 0,
+      "gpa_summary": 0,
+      "input_error": 0,
+      "knowledge_base_query": 0,
+      "recommendations": 0,
+      "snapshot": 0
+    },
+    "gpa_simulate": {
+      "credits_summary": 0,
+      "eligibility_check": 0,
+      "gpa_simulate": 2,
+      "gpa_summary": 0,
+      "input_error": 0,
+      "knowledge_base_query": 0,
+      "recommendations": 0,
+      "snapshot": 0
+    },
+    "gpa_summary": {
+      "credits_summary": 0,
+      "eligibility_check": 0,
+      "gpa_simulate": 0,
+      "gpa_summary": 2,
+      "input_error": 0,
+      "knowledge_base_query": 0,
+      "recommendations": 0,
+      "snapshot": 0
+    },
+    "input_error": {
+      "credits_summary": 0,
+      "eligibility_check": 0,
+      "gpa_simulate": 0,
+      "gpa_summary": 0,
+      "input_error": 8,
+      "knowledge_base_query": 0,
+      "recommendations": 0,
+      "snapshot": 0
+    },
+    "knowledge_base_query": {
+      "credits_summary": 0,
+      "eligibility_check": 0,
+      "gpa_simulate": 0,
+      "gpa_summary": 0,
+      "input_error": 0,
+      "knowledge_base_query": 7,
+      "recommendations": 0,
+      "snapshot": 0
+    },
+    "recommendations": {
+      "credits_summary": 0,
+      "eligibility_check": 0,
+      "gpa_simulate": 0,
+      "gpa_summary": 0,
+      "input_error": 0,
+      "knowledge_base_query": 0,
+      "recommendations": 2,
+      "snapshot": 0
+    },
+    "snapshot": {
+      "credits_summary": 0,
+      "eligibility_check": 0,
+      "gpa_simulate": 0,
+      "gpa_summary": 0,
+      "input_error": 0,
+      "knowledge_base_query": 0,
+      "recommendations": 0,
+      "snapshot": 2
+    }
+  },
+  "errors": [],
+  "robustness": {
+    "by_variation": {
+      "hamza and alef variants (أ إ آ → ا)": {
+        "correct": 4,
+        "total": 4
+      },
+      "taa marbuta written as haa (ة → ه)": {
+        "correct": 5,
+        "total": 5
+      },
+      "alef maqsura and yaa swapped (ى ↔ ي at word end)": {
+        "correct": 15,
+        "total": 15
+      },
+      "question mark removed": {
+        "correct": 15,
+        "total": 15
+      },
+      "letter deleted in one word": {
+        "correct": 62,
+        "total": 74
+      },
+      "adjacent letters swapped in one word": {
+        "correct": 54,
+        "total": 76
+      },
+      "letter repeated in one word": {
+        "correct": 67,
+        "total": 82
+      }
+    },
+    "total": {
+      "correct": 222,
+      "total": 271
+    },
+    "errors_by_outcome": {
+      "credits_summary -> help": 5,
+      "eligibility_check -> gpa_simulate": 2,
+      "gpa_summary -> help": 4,
+      "gpa_summary -> snapshot": 7,
+      "knowledge_base_query -> help": 20,
+      "recommendations -> input_error": 2,
+      "snapshot -> help": 6,
+      "snapshot -> input_error": 3
+    }
+  }
+}

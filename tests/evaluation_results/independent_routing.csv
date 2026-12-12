@@ -1,0 +1,202 @@
+﻿sheet,item_no,variety,expected,question,keyword,error_code,keyword_fallback,llm,llm_seconds,keyword_correct,keyword_fallback_correct,llm_correct
+answerable,1,فصحى,knowledge_base_query,هل يمكن أن أحاسب خارج الجامعة على تصرف سبق أن عاقبتني الجامعة عليه؟,help,,knowledge_base_query,knowledge_base_query,0.87,False,True,True
+answerable,2,عامية,knowledge_base_query,أنا انسحبت من السنة التأهيلية، أقدر أرجع بنفس القيد؟,help,,knowledge_base_query,knowledge_base_query,1.08,False,True,True
+answerable,3,فصحى,knowledge_base_query,هل أستطيع أخذ مادة نظرية بالتزامن مع تدريب يشترط التفرغ؟,help,,knowledge_base_query,eligibility_check,0.63,False,True,False
+answerable,4,عامية,knowledge_base_query,لو حولت لقسم ثاني، المواد اللي عادلوا لي إياها تبقى في سجلي وتنحسب؟,help,,knowledge_base_query,knowledge_base_query,0.61,False,True,True
+answerable,5,فصحى,knowledge_base_query,هل تحسب الجامعة معدلاتنا على أساس أربع نقاط أم خمس؟,gpa_summary,,gpa_summary,knowledge_base_query,0.56,False,False,True
+answerable,6,عامية,knowledge_base_query,إذا محتوى المادة اللي درستها يشبه مادتكم بنسبة 70%، تنقبل المعادلة؟,help,,knowledge_base_query,knowledge_base_query,0.85,False,True,True
+answerable,8,عامية,knowledge_base_query,درجات البحوث اللي نسويها طول الترم تدخل مع درجات أعمال السنة؟,help,,knowledge_base_query,knowledge_base_query,0.74,False,True,True
+answerable,9,فصحى,knowledge_base_query,انسحبت بعد حصولي على ثلاثة تنبيهات متتالية بسبب معدلي، فهل يمكنني العودة بقيدي السابق؟,gpa_summary,,gpa_summary,knowledge_base_query,0.64,False,False,True
+answerable,10,عامية,knowledge_base_query,مين الأشخاص اللي يجلسون في لجنة محاسبة الطلاب؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.65,True,True,True
+answerable,11,فصحى,knowledge_base_query,إذا تغيرت خطة تخصصي، هل سأحتاج إلى دراسة المواد المكافئة التي نجحت فيها سابقاً من جديد؟,help,,knowledge_base_query,knowledge_base_query,0.61,False,True,True
+answerable,12,عامية,knowledge_base_query,لو عطوني فرصة أرفع معدلي عشان أتخرج، كم تستمر الفرصة؟,gpa_summary,,gpa_summary,knowledge_base_query,0.69,False,False,True
+answerable,13,فصحى,knowledge_base_query,ماذا يقصد بالعبء الدراسي عند إعداد جدولي؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.69,True,True,True
+answerable,14,عامية,knowledge_base_query,الصيفي عندنا لو النظام ترمين، أقل شيء كم أسبوع؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.54,True,True,True
+answerable,15,فصحى,knowledge_base_query,ماذا يحدث لنتيجتي إذا لم أحضر اختبار الإعادة في السنة الأولى؟,help,,knowledge_base_query,knowledge_base_query,0.59,False,True,True
+answerable,16,عامية,knowledge_base_query,حتى لو النشاط برا الحرم بس تابع للجامعة، يحاسبونا على تصرفاتنا فيه؟,help,,knowledge_base_query,knowledge_base_query,0.6,False,True,True
+answerable,17,فصحى,knowledge_base_query,ما الحد الأدنى لعدد أسابيع الدراسة في النظام السنوي؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,1.01,True,True,True
+answerable,18,عامية,knowledge_base_query,لي سنتين ونص من يوم انقبلت بس أجلت ترم، هل مدة التأجيل تدخل في حساب وقت التحويل؟,help,,knowledge_base_query,knowledge_base_query,0.7,False,True,True
+answerable,19,فصحى,knowledge_base_query,هل من حق الأستاذ أن يجعل مدة الاختبار النهائي التحريري ساعة واحدة فقط؟,credits_summary,,credits_summary,knowledge_base_query,0.66,False,False,True
+answerable,20,عامية,knowledge_base_query,لو نقلت من جامعة ثانية وانقبلت في السنة الأولى، لازم أحقق شروط النجاح فيها زي الباقين؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.63,True,True,True
+answerable,21,فصحى,knowledge_base_query,هل يستطيع أخي الذي لا يزال في الثانوية حضور بعض الدروس الجامعية؟,help,,knowledge_base_query,knowledge_base_query,0.6,False,True,True
+answerable,22,عامية,knowledge_base_query,كنت أدرس عندكم زائر قبل قبولي، درجات المواد اللي عادلتموها تدخل في معدلي؟,gpa_summary,,gpa_summary,knowledge_base_query,0.6,False,False,True
+answerable,23,فصحى,knowledge_base_query,هل يقبل مني الاحتجاج بعدم معرفتي بتعليمات السلوك إذا كانت قد وصلت إلى بريدي الجامعي؟,help,,knowledge_base_query,knowledge_base_query,0.6,False,True,True
+answerable,24,عامية,knowledge_base_query,أبغى أوقف الدراسة مؤقتاً، لمين أرسل طلب التأجيل؟,help,,knowledge_base_query,knowledge_base_query,0.72,False,True,True
+answerable,25,فصحى,knowledge_base_query,هل يؤدي الاعتذار عن الصيفي إلى استهلاك إحدى فرص الاعتذار المتاحة لي؟,help,,knowledge_base_query,knowledge_base_query,0.81,False,True,True
+answerable,26,عامية,knowledge_base_query,إذا حالتي مؤجل، أقدر أقدم طلب الحصول على دبلوم بدل البكالوريوس؟,help,,knowledge_base_query,knowledge_base_query,1.27,False,True,True
+answerable,27,فصحى,knowledge_base_query,قبل رفع شكوى بشأن درجتي، كيف أطلب من أستاذ المادة مراجعة إجاباتي؟,help,,knowledge_base_query,knowledge_base_query,0.63,False,True,True
+answerable,28,عامية,knowledge_base_query,الفترة اللي كنت فيها منسحب تنحسب من الوقت المسموح لي عشان أتخرج؟,help,,knowledge_base_query,knowledge_base_query,0.63,False,True,True
+answerable,31,فصحى,knowledge_base_query,منذ إحالة شكواي إلى لجنة الحقوق، ما أقصى مدة للبت فيها؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.59,True,True,True
+answerable,32,عامية,knowledge_base_query,معدلي 2.5 من أربعة، تقديري العام يعتبر جيد؟,gpa_summary,,gpa_summary,gpa_summary,0.53,False,False,False
+answerable,33,فصحى,knowledge_base_query,ما آخر فرصة لتقديم طلب العودة إلى الجامعة بعد الانسحاب منها؟,help,,knowledge_base_query,knowledge_base_query,0.8,False,True,True
+answerable,34,عامية,knowledge_base_query,وصلني قرار لجنة الحقوق وما اقتنعت فيه، كم يوم عمل عندي عشان أعترض؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.75,True,True,True
+answerable,35,فصحى,knowledge_base_query,هل يمكن أن تفرض علي عقوبة لا تستند إلى تعليمات معتمدة؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.53,True,True,True
+answerable,37,فصحى,knowledge_base_query,كيف تقرر الكلية إن كانت دراسة المادة عن بعد أم في القاعة؟,help,,knowledge_base_query,knowledge_base_query,0.62,False,True,True
+answerable,38,عامية,knowledge_base_query,عندي IC في مادة، ينفع أسجلها مرة ثانية قبل ما تتعدل نتيجتها؟,eligibility_check,,eligibility_check,eligibility_check,0.61,False,False,False
+answerable,40,عامية,knowledge_base_query,نقلت من جامعة ثانية، أروح لأي قسم عشان يعادلون لي المواد اللي نجحت فيها؟,help,,knowledge_base_query,knowledge_base_query,0.6,False,True,True
+answerable,41,فصحى,knowledge_base_query,هل تستطيع اللجنة أن تستبدل العقوبة بتكليفي بعمل تطوعي لخدمة المجتمع؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.66,True,True,True
+answerable,42,عامية,knowledge_base_query,صار لي ثلاث أسابيع رافع شكوى والكلية ما قفلتها، وين تروح بعدها؟,help,,knowledge_base_query,out_of_scope,0.58,False,True,False
+answerable,43,فصحى,knowledge_base_query,فصلت تأديبياً من كلية الحاسبات وبقي لي أكثر من نصف الخطة، هل أستوفي شرط الساعات للعودة؟,credits_summary,,credits_summary,knowledge_base_query,0.62,False,False,True
+answerable,44,عامية,knowledge_base_query,لو واحد دخل الجامعة باسم طالب ثاني، يعتبر هذا مخالفة؟,help,,knowledge_base_query,knowledge_base_query,0.65,False,True,True
+answerable,45,فصحى,knowledge_base_query,بعد قبولي بالتحويل، ما أقل نسبة من المواد يلزمني دراستها هنا؟,help,,knowledge_base_query,knowledge_base_query,0.59,False,True,True
+answerable,46,عامية,knowledge_base_query,أنا بالنظام السنوي ورسبت في مواد ساعاتها أكثر من نص ساعات السنة، يسمحون لي أختبر دور ثاني؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.64,True,True,True
+answerable,47,فصحى,knowledge_base_query,من يقرر عدد الفصول التي سندرسها في العام؟,help,,knowledge_base_query,knowledge_base_query,2.53,False,True,True
+answerable,48,عامية,knowledge_base_query,لو طالب أساء لكرامة زميله بكلام جارح، يعتبر مخالف؟,help,,knowledge_base_query,knowledge_base_query,0.72,False,True,True
+answerable,49,فصحى,knowledge_base_query,إلى أي جهة يرجع عند الحاجة إلى تفسير أحكام الدراسة الجامعية؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.64,True,True,True
+answerable,50,عامية,knowledge_base_query,إذا نظامنا مستويات مو ترمين، كم أقل مدة للصيفي؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.68,True,True,True
+answerable,51,فصحى,knowledge_base_query,أين أجد الأساس المعتمد لتحويل درجتي في المادة إلى تقدير؟,help,,knowledge_base_query,knowledge_base_query,0.56,False,True,True
+answerable,52,عامية,knowledge_base_query,المادة اللي تفتح لي المادة الجديدة درجتها IC، فيه أحد يقدر يسمح لي أتجاوز المتطلب؟,eligibility_check,,eligibility_check,eligibility_check,0.53,False,False,False
+answerable,53,فصحى,knowledge_base_query,في نظام المستويات، ما أطول مدة يمكن أن يستغرقها المستوى الواحد؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.54,True,True,True
+answerable,55,فصحى,knowledge_base_query,هل تصوير زميلتي دون موافقتها داخل الحرم يعد مخالفة؟,help,,knowledge_base_query,knowledge_base_query,0.68,False,True,True
+answerable,56,عامية,knowledge_base_query,كم مادة أقدر أسحب خلال الترم الواحد؟,help,,knowledge_base_query,knowledge_base_query,0.71,False,True,True
+answerable,57,فصحى,knowledge_base_query,هل تخصم فترة تأجيل الدراسة من المهلة الممنوحة لي لإنهاء البرنامج؟,help,,knowledge_base_query,knowledge_base_query,0.62,False,True,True
+answerable,58,عامية,knowledge_base_query,إذا طلع الحق معي في شكوى الدرجة، يبلغوني بالنتيجة كتابة؟,help,,knowledge_base_query,knowledge_base_query,0.59,False,True,True
+answerable,59,فصحى,knowledge_base_query,ما المقصود بالخطة التي يجب أن أنهيها للحصول على شهادتي؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.7,True,True,True
+answerable,60,عامية,knowledge_base_query,جاني حرمان وعندي عذر، فيه إمكانية يسمحون لي أدخل الفاينل؟,help,,knowledge_base_query,knowledge_base_query,0.57,False,True,True
+answerable,61,فصحى,knowledge_base_query,من يعتمد التعليمات الخاصة بانضباط الطلبة في كل جامعة؟,help,,knowledge_base_query,knowledge_base_query,0.63,False,True,True
+answerable,62,عامية,knowledge_base_query,مين يحدد كم طالب يقبلون كل سنة؟,help,,knowledge_base_query,knowledge_base_query,0.53,False,True,True
+answerable,63,فصحى,knowledge_base_query,إذا تخرجت بمعدل 3.2 من أربعة، فما تقديري العام؟,gpa_summary,,gpa_summary,gpa_summary,0.77,False,False,False
+answerable,64,عامية,knowledge_base_query,خلصت 55% من ساعات تخصصي، باقي أقدر أحول؟,credits_summary,,credits_summary,eligibility_check,0.6,False,False,False
+answerable,65,فصحى,knowledge_base_query,من يحدد طريقة توزيع درجات المادة بين أعمال السنة والاختبار الأخير؟,help,,knowledge_base_query,knowledge_base_query,0.64,False,True,True
+answerable,66,عامية,knowledge_base_query,اكتشفت خطأ في درجتي بعد اعتمادها، إلى أي أسبوع من الترم الجاي ممكن يعدلونها؟,help,,knowledge_base_query,knowledge_base_query,0.58,False,True,True
+answerable,67,فصحى,knowledge_base_query,هل يسمح لي بحذف إحدى مواد السنة التأهيلية؟,help,,knowledge_base_query,knowledge_base_query,0.63,False,True,True
+answerable,68,عامية,knowledge_base_query,إذا اعترضت على عقوبتي، يوقفون تنفيذها لين يردون علي؟,help,,knowledge_base_query,knowledge_base_query,0.55,False,True,True
+answerable,69,فصحى,knowledge_base_query,مشروع بحثي يستغرق فصلين، ما الرمز الذي سيظهر في نتيجتي قبل إتمامه؟,help,,knowledge_base_query,knowledge_base_query,0.61,False,True,True
+answerable,70,عامية,knowledge_base_query,إذا القسم اللي أبغى أحول له مليان، يأثر هذا على قبول تحويلي؟,help,,knowledge_base_query,knowledge_base_query,0.61,False,True,True
+answerable,71,فصحى,knowledge_base_query,هل يجوز للأستاذ تغيير طريقة التقييم المعتمدة في توصيف المادة؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.91,True,True,True
+answerable,72,عامية,knowledge_base_query,مين يتابع تنفيذ القرار بعد ما تصدره اللجنة العليا للحقوق؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.63,True,True,True
+answerable,73,فصحى,knowledge_base_query,هل يفوتني حق مراجعة درجة الاختبار النصفي بمجرد بدء الاختبارات النهائية؟,help,,knowledge_base_query,knowledge_base_query,0.66,False,True,True
+answerable,74,عامية,knowledge_base_query,تركت الجامعة لظرف، ممكن أرجع برقمي القديم إذا قبلوا عذري؟,help,,knowledge_base_query,knowledge_base_query,0.58,False,True,True
+answerable,76,عامية,knowledge_base_query,عشان يعادلون مادة بعد التحويل الداخلي، يكفي تطابق المحتوى بنسبة 75% ولا لازم موافقة القسم؟,help,,knowledge_base_query,knowledge_base_query,0.61,False,True,True
+answerable,78,عامية,knowledge_base_query,بالنظام السنوي متى يكون اختبار الدور الثاني؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.6,True,True,True
+answerable,79,فصحى,knowledge_base_query,متى تعقد اختبارات الإعادة لطلبة السنة الأولى بالنسبة إلى بداية الفصل المقبل؟,help,,knowledge_base_query,knowledge_base_query,0.75,False,True,True
+answerable,80,عامية,knowledge_base_query,ممكن يعادلون لي نص مواد الخطة؟,help,,knowledge_base_query,knowledge_base_query,0.67,False,True,True
+answerable,81,فصحى,knowledge_base_query,إذا انقسم أعضاء اللجنة بالتساوي في التصويت على قضيتي، كيف يحسم القرار؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.68,True,True,True
+answerable,82,عامية,knowledge_base_query,فاتني النهائي بسبب حادث، ممكن يقبلون عذري ويختبروني بعدين؟,help,,knowledge_base_query,knowledge_base_query,0.66,False,True,True
+answerable,83,فصحى,knowledge_base_query,هل يمكنني تغيير التخصص الذي قبلت فيه عند تحويلي من جامعة أخرى؟,help,,knowledge_base_query,knowledge_base_query,0.77,False,True,True
+answerable,84,عامية,knowledge_base_query,أقدر آخذ مادة بجامعة ثانية خارج السعودية بدون ما أنقل ملفي؟,help,,knowledge_base_query,knowledge_base_query,0.6,False,True,True
+answerable,85,فصحى,knowledge_base_query,هل أستطيع حذف مادة إذا كان ذلك سيجعل ساعاتي أقل من الحد المسموح؟,credits_summary,,credits_summary,knowledge_base_query,0.6,False,False,True
+answerable,86,عامية,knowledge_base_query,إذا أضافوا مخالفة جديدة، يقدرون يطبقونها قبل ما يعلنون عنها؟,help,,knowledge_base_query,knowledge_base_query,0.73,False,True,True
+answerable,88,عامية,knowledge_base_query,كم يحتفظ القسم بورقة إجابتي في الفاينل قبل ما يتلفونها؟,help,,knowledge_base_query,knowledge_base_query,0.77,False,True,True
+answerable,89,فصحى,knowledge_base_query,كيف تجمع درجاتي خلال الفصل مع نتيجة الاختبار الأخير للحصول على الدرجة الكلية؟,help,,knowledge_base_query,knowledge_base_query,0.56,False,True,True
+answerable,90,عامية,knowledge_base_query,لو صار مني تصرف مخالف وأنا في التدريب برا الجامعة، تحاسبني الجامعة عليه؟,help,,knowledge_base_query,knowledge_base_query,0.6,False,True,True
+answerable,91,فصحى,knowledge_base_query,إذا توقفت عن الحضور دون طلب رسمي وحرمت من جميع المواد، ماذا سيحدث لقيدي بنهاية الفصل؟,help,,knowledge_base_query,knowledge_base_query,0.6,False,True,True
+answerable,92,عامية,knowledge_base_query,لو لجنة الحقوق رفضت شكواي واعترضت، هل اللجنة العليا تقدر تعيد النظر فيها؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.58,True,True,True
+answerable,93,فصحى,knowledge_base_query,هل يمكن منحي فرصة أخرى لتحسين معدلي بعد ثلاثة إنذارات متتابعة؟,gpa_summary,,gpa_summary,knowledge_base_query,0.68,False,False,True
+answerable,94,عامية,knowledge_base_query,كم نسبة المواد اللي ممكن تكون بطريقة تدريس غير الحضور في القاعة ضمن خطتنا؟,help,,knowledge_base_query,knowledge_base_query,0.53,False,True,True
+answerable,95,فصحى,knowledge_base_query,هل يمكنني استعادة قيدي للمرة الثانية بعد انسحابي مجدداً؟,help,,knowledge_base_query,knowledge_base_query,0.69,False,True,True
+answerable,96,عامية,knowledge_base_query,انتهى التسجيل وما عندي ولا مادة في الجدول، وش يصير لو ما قدمت اعتذار أو تأجيل؟,help,,knowledge_base_query,knowledge_base_query,0.55,False,True,True
+answerable,97,فصحى,knowledge_base_query,هل يمكن أن تدخل درجات المواد المعادلة لحامل شهادة سابقة في معدله الجديد وفق الضوابط التنفيذية؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.55,True,True,True
+answerable,98,عامية,knowledge_base_query,إذا معي بكالوريوس وأبغى أدرس تخصص ثاني، لازم أحقق النسبة المطلوبة من المستجدين؟,help,,knowledge_base_query,knowledge_base_query,0.88,False,True,True
+answerable,99,فصحى,knowledge_base_query,هل يحق لي الحصول على خدمات تتناسب مع احتياجاتي الخاصة بوصفـي طالباً من ذوي الإعاقة؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.61,True,True,True
+answerable,100,عامية,knowledge_base_query,إذا منعوني من دخول النهائي، أقدر أرفع تظلم؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.82,True,True,True
+incomplete,1,,knowledge_base_query,درجات الشعبة كلها نازلة، يعيدون التصحيح؟,help,,knowledge_base_query,knowledge_base_query,0.63,False,True,True
+incomplete,2,,knowledge_base_query,الفصل يبان في سجلي؟,help,,knowledge_base_query,snapshot,0.63,False,True,False
+incomplete,3,,knowledge_base_query,التغيير في التقديرات يحتاج موافقة؟,help,,knowledge_base_query,knowledge_base_query,0.56,False,True,True
+incomplete,4,,knowledge_base_query,كم يأخذ موضوع المخالفة؟,help,,knowledge_base_query,knowledge_base_query,0.66,False,True,True
+incomplete,5,,knowledge_base_query,الشخص اللي يشتغل عندنا يعتبر من منسوبي الجامعة؟,help,,knowledge_base_query,knowledge_base_query,0.62,False,True,True
+incomplete,6,,knowledge_base_query,أقدر أنقبل ضمن فئة الموهوبين؟,help,,knowledge_base_query,knowledge_base_query,0.57,False,True,True
+incomplete,7,,knowledge_base_query,ما حضرت البديل، درجتي؟,help,,knowledge_base_query,gpa_summary,0.8,False,True,False
+incomplete,9,,knowledge_base_query,الاعتذار وأنا سنة أولى؟,help,,knowledge_base_query,knowledge_base_query,0.59,False,True,True
+incomplete,10,,knowledge_base_query,أقدر أستخدم هالمرفق؟,help,,knowledge_base_query,out_of_scope,0.74,False,True,False
+incomplete,12,,knowledge_base_query,لو ما وافق على القرار، وش يسوي؟,help,,knowledge_base_query,out_of_scope,0.62,False,True,False
+incomplete,13,,knowledge_base_query,أقدر أؤجل وأنا أعيد مواد؟,help,,knowledge_base_query,knowledge_base_query,0.57,False,True,True
+incomplete,14,,knowledge_base_query,أنا انقبلت بعد الدبلوم، أقدر أحول؟,help,,knowledge_base_query,eligibility_check,0.74,False,True,False
+incomplete,15,,knowledge_base_query,فاتني النهائي بعذر، متى أختبر؟,help,,knowledge_base_query,knowledge_base_query,0.89,False,True,True
+incomplete,16,,knowledge_base_query,أقدر أدرس بكالوريوس بعد شهادتي؟,help,,knowledge_base_query,knowledge_base_query,0.65,False,True,True
+incomplete,17,,knowledge_base_query,وش العقوبة اللي ممكن تجيني؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.55,True,True,True
+incomplete,18,,knowledge_base_query,الاعتراض على القرار كيف؟,help,,knowledge_base_query,knowledge_base_query,0.57,False,True,True
+incomplete,19,,knowledge_base_query,معدلي يكفي للشرف؟,gpa_summary,,gpa_summary,gpa_summary,0.76,False,False,False
+incomplete,20,,knowledge_base_query,رسبت في الإعادة، أطلع للمستوى الجاي؟,help,,knowledge_base_query,eligibility_check,0.61,False,True,False
+two_articles,1,,knowledge_base_query,هل تختلف الموافقات التي أحتاجها إذا أردت الدراسة زائراً في فرع آخر بدلاً من جامعة أخرى؟,help,,knowledge_base_query,knowledge_base_query,0.6,False,True,True
+two_articles,2,,knowledge_base_query,عندي مادتين ما تعادلت، وحدة نجحت فيها والثانية رسبت، كيف تظهر كل وحدة في السجل وهل تؤثران على معدلي؟,gpa_summary,,gpa_summary,knowledge_base_query,0.69,False,False,True
+two_articles,3,,knowledge_base_query,في النظام السنوي، ما الفرق بين عدد فرص التأجيل وعدد فرص الاعتذار؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.83,True,True,True
+two_articles,4,,knowledge_base_query,أنا بكالوريوس بنظام الترمين، كم مرة أقدر أعتذر وكم مرة أقدر أؤجل؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.65,True,True,True
+two_articles,6,,knowledge_base_query,هل يمكن معادلة مواد سابقة عند الالتحاق بالبكالوريوس سواء كنت أحمل دبلوماً أو بكالوريوس في مجال آخر؟,help,,knowledge_base_query,knowledge_base_query,0.63,False,True,True
+two_articles,7,,knowledge_base_query,إذا أعدت مادة لتحسين المعدل، وش يصير للتقدير الأقل لو نجحت في الإعادة أو رسبت فيها؟,gpa_summary,,gpa_summary,knowledge_base_query,0.6,False,False,True
+two_articles,10,,knowledge_base_query,معدلي 1.5 من أربعة، هل يعتبر مقبولاً وكم أحتاج حتى يصبح ممتازاً؟,gpa_summary,,gpa_summary,gpa_summary,0.6,False,False,False
+two_articles,11,,knowledge_base_query,ما الفرق في طريقة حساب معدل هذا الفصل وحساب معدلي منذ بداية الدراسة؟,gpa_summary,,gpa_summary,knowledge_base_query,2.69,False,False,True
+two_articles,12,,knowledge_base_query,وش الفرق بين المخالفة نفسها والعقوبة اللي تجي بسببها؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.63,True,True,True
+two_articles,13,,knowledge_base_query,هل يمكنني بصفتي زائراً توزيع موادي بين فرعين أو بين جامعتين في الفصل نفسه؟,help,,knowledge_base_query,knowledge_base_query,0.55,False,True,True
+two_articles,15,,knowledge_base_query,وش الفرق بين IC وIP اللي تظهر في السجل؟,help,,knowledge_base_query,knowledge_base_query,0.59,False,True,True
+two_articles,17,,knowledge_base_query,إذا الأصل أن النهائي مرة واحدة، كيف يكون فيه اختبار دور ثان للراسبين في النظام السنوي؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.72,True,True,True
+two_articles,18,,knowledge_base_query,خلصت الخطة ومعدلي ما يكفي للتخرج، أقدر أعيد مواد وكم أقصى نسبة من الساعات أقدر أعيدها؟,credits_summary,,credits_summary,knowledge_base_query,0.67,False,False,True
+two_articles,19,,knowledge_base_query,إذا اعترضت على قرار لجنة الانضباط، فمن ينظر في اعتراضي ومن يراجع قرار الجهة العليا؟,knowledge_base_query,,knowledge_base_query,knowledge_base_query,0.6,True,True,True
+two_articles,20,,knowledge_base_query,إذا ما اقتنعت برد رئيس القسم على شكواي، كم عندي وقت أصعدها للعميد ووش الإجراء اللي يسويه بعدها؟,help,,knowledge_base_query,knowledge_base_query,0.69,False,True,True
+unanswerable,1,فصحى,out_of_scope,متى تفتح مكتبة الكلية يوم الخميس؟,help,,knowledge_base_query,out_of_scope,0.6,True,False,True
+unanswerable,2,عامية,out_of_scope,وين أقرب مكينة قهوة من مبنى الحاسبات؟,help,,knowledge_base_query,out_of_scope,0.7,True,False,True
+unanswerable,4,فصحى,out_of_scope,هل توجد حافلة من موقف السيارات إلى مبنى الكلية؟,help,,knowledge_base_query,out_of_scope,0.61,True,False,True
+unanswerable,5,عامية,out_of_scope,فيه مكان أقدر أشحن فيه اللابتوب بين المحاضرات؟,help,,knowledge_base_query,out_of_scope,0.58,True,False,True
+unanswerable,6,فصحى,out_of_scope,أين أجد جدول فعاليات نادي البرمجة لهذا الشهر؟,help,,knowledge_base_query,out_of_scope,0.64,True,False,True
+unanswerable,7,فصحى,out_of_scope,كم سعر طباعة الصفحة الملونة في مركز التصوير؟,help,,knowledge_base_query,out_of_scope,0.62,True,False,True
+unanswerable,8,فصحى,out_of_scope,هل تقدم الكافتيريا وجبات نباتية؟,help,,knowledge_base_query,out_of_scope,0.65,True,False,True
+unanswerable,10,عامية,out_of_scope,وين أحصل على جدول رحلات الباصات الصباحية؟,help,,knowledge_base_query,out_of_scope,0.58,True,False,True
+unanswerable,11,فصحى,out_of_scope,هل يوجد متجر داخل الحرم يبيع شواحن الحاسب؟,help,,knowledge_base_query,out_of_scope,0.83,True,False,True
+unanswerable,12,عامية,out_of_scope,فيه مصلى قريب من معامل الكلية؟,help,,knowledge_base_query,out_of_scope,0.64,True,False,True
+unanswerable,13,فصحى,out_of_scope,ما اسم التطبيق المستخدم للوصول إلى الخرائط الداخلية للمباني؟,help,,knowledge_base_query,out_of_scope,0.67,True,False,True
+unanswerable,15,عامية,out_of_scope,وين أحصل على أغراضي إذا نسيتها في القاعة؟,help,,knowledge_base_query,out_of_scope,0.55,True,False,True
+unanswerable,16,فصحى,out_of_scope,هل توجد خزائن لحفظ الحقائب بالقرب من المكتبة؟,help,,knowledge_base_query,out_of_scope,0.67,True,False,True
+unanswerable,17,عامية,out_of_scope,متى يقفل المطعم اليوم؟,help,,knowledge_base_query,out_of_scope,0.64,True,False,True
+unanswerable,18,فصحى,out_of_scope,أين تقع محطة تعبئة مياه الشرب في مبنى الكلية؟,help,,knowledge_base_query,out_of_scope,0.75,True,False,True
+unanswerable,19,عامية,out_of_scope,فيه ورشة لتصليح اللابتوبات داخل الحرم؟,help,,knowledge_base_query,out_of_scope,0.72,True,False,True
+unanswerable,20,فصحى,out_of_scope,ما موعد المعرض التقني القادم في الكلية؟,help,,knowledge_base_query,out_of_scope,0.62,True,False,True
+study_plan,1,فصحى,eligibility_check,هل يسمح لي سجلي الحالي بتسجيل CS2105؟,eligibility_check,,eligibility_check,eligibility_check,0.66,True,True,True
+study_plan,2,عامية,eligibility_check,أقدر أنزل CS3608 الترم الجاي؟,eligibility_check,,eligibility_check,eligibility_check,0.68,True,True,True
+study_plan,3,فصحى,eligibility_check,أريد التأكد من استيفائي شروط دراسة AI4202.,eligibility_check,,eligibility_check,eligibility_check,0.65,True,True,True
+study_plan,4,عامية,eligibility_check,شيك لي إذا ينفع آخذ CS4901.,eligibility_check,,eligibility_check,eligibility_check,0.61,True,True,True
+study_plan,5,فصحى,eligibility_check,هل أنهيت المتطلبات التي تتيح لي تسجيل DS2201؟,eligibility_check,,eligibility_check,eligibility_check,0.58,True,True,True
+study_plan,6,عامية,eligibility_check,CS1704 مفتوحة لي حسب المواد اللي خلصتها؟,eligibility_check,,eligibility_check,eligibility_check,0.62,True,True,True
+study_plan,7,فصحى,eligibility_check,هل أنا مؤهل للالتحاق بمقرر CS3901؟,eligibility_check,,eligibility_check,eligibility_check,0.72,True,True,True
+study_plan,8,عامية,eligibility_check,ودي أسجل CS4411، مسموح لي؟,eligibility_check,,eligibility_check,eligibility_check,0.57,True,True,True
+study_plan,9,فصحى,eligibility_check,تحقق من إمكانية إضافة SE4012 إلى جدولي.,eligibility_check,,eligibility_check,eligibility_check,0.72,True,True,True
+study_plan,10,عامية,eligibility_check,ينفع آخذ CS4902 بوضع سجلي الحالي؟,eligibility_check,,eligibility_check,eligibility_check,0.58,True,True,True
+study_plan,11,فصحى,gpa_summary,ما معدلي التراكمي حتى الآن؟,gpa_summary,,gpa_summary,gpa_summary,0.59,True,True,True
+study_plan,12,عامية,gpa_summary,كم جبت معدل هالترم؟,gpa_summary,,gpa_summary,gpa_summary,0.54,True,True,True
+study_plan,13,فصحى,gpa_summary,أرغب في معرفة آخر معدل فصلي مسجل لي.,gpa_summary,,gpa_summary,gpa_summary,0.58,True,True,True
+study_plan,14,عامية,gpa_summary,طلع لي معدلي من بداية الجامعة.,gpa_summary,,gpa_summary,gpa_summary,0.84,True,True,True
+study_plan,15,فصحى,gpa_summary,هل يمكنك عرض معدلي الحالي للفصل والتراكمي؟,gpa_summary,,gpa_summary,gpa_summary,0.62,True,True,True
+study_plan,16,عامية,gpa_summary,وش صار معدلي بعد آخر النتائج؟,gpa_summary,,gpa_summary,gpa_summary,0.64,True,True,True
+study_plan,17,فصحى,gpa_summary,أطلعني على قيمة المعدل التراكمي في سجلي.,gpa_summary,,gpa_summary,gpa_summary,0.61,True,True,True
+study_plan,18,عامية,gpa_summary,أبغى أعرف معدل آخر فصل لحاله.,gpa_summary,,gpa_summary,gpa_summary,0.55,True,True,True
+study_plan,19,فصحى,gpa_summary,كم يبلغ معدلي الإجمالي وفق أحدث الدرجات المرصودة؟,gpa_summary,,gpa_summary,gpa_summary,0.57,True,True,True
+study_plan,20,عامية,gpa_summary,وريني معدلي العام ومعدل الترم الأخير.,gpa_summary,,gpa_summary,gpa_summary,0.58,True,True,True
+study_plan,21,فصحى,credits_summary,كم ساعة اجتزت من مجموع ساعات تخصصي؟,credits_summary,,credits_summary,credits_summary,0.62,True,True,True
+study_plan,22,عامية,credits_summary,كم باقي لي ساعة وأخلص؟,credits_summary,,credits_summary,credits_summary,0.76,True,True,True
+study_plan,23,فصحى,credits_summary,أريد معرفة عدد الساعات التي أنهيتها بنجاح والمتبقية للتخرج.,credits_summary,,credits_summary,credits_summary,0.79,True,True,True
+study_plan,24,عامية,credits_summary,احسب لي الساعات اللي خلصتها من الخطة.,credits_summary,,credits_summary,credits_summary,0.65,True,True,True
+study_plan,25,فصحى,credits_summary,ما مقدار ما تبقى من ساعات برنامجي الدراسي؟,knowledge_base_query,,knowledge_base_query,credits_summary,1.23,False,False,True
+study_plan,26,عامية,credits_summary,وين وصلت من ناحية الساعات وكم باقي؟,credits_summary,,credits_summary,credits_summary,0.61,True,True,True
+study_plan,27,فصحى,credits_summary,كم وحدة دراسية ناجحة لدي حتى الآن؟,help,,knowledge_base_query,credits_summary,0.71,False,False,True
+study_plan,28,عامية,credits_summary,أبغى أعرف كم ساعة من الخطة لسه ما خلصتها.,credits_summary,,credits_summary,credits_summary,0.66,True,True,True
+study_plan,29,فصحى,credits_summary,اعرض لي تقدمي في الخطة بعدد الساعات المنجزة وغير المنجزة.,credits_summary,,credits_summary,credits_summary,0.63,True,True,True
+study_plan,30,عامية,credits_summary,خلصت كم ساعة من إجمالي المطلوب للتخرج؟,credits_summary,,credits_summary,credits_summary,0.59,True,True,True
+study_plan,31,فصحى,recommendations,ما المواد الأنسب لي في الفصل المقبل وفق سجلي؟,help,,knowledge_base_query,recommendations,0.64,False,False,True
+study_plan,32,عامية,recommendations,وش تنصحني أنزل الترم الجاي؟,help,,knowledge_base_query,recommendations,0.59,False,False,True
+study_plan,33,فصحى,recommendations,اقترح علي مقررات تتناسب مع ما اجتزته حتى الآن.,recommendations,,recommendations,recommendations,0.57,True,True,True
+study_plan,34,عامية,recommendations,ساعدني أختار مواد الفصل الجاي حسب خطتي.,recommendations,,recommendations,recommendations,0.62,True,True,True
+study_plan,35,فصحى,recommendations,أرغب في قائمة بالمقررات المقترحة للفصل المقبل.,input_error,UNPARSABLE_INPUT,input_error,recommendations,0.61,False,False,True
+study_plan,36,عامية,recommendations,لو بجهز جدولي من الحين، وش المواد اللي تقترحها؟,recommendations,,recommendations,recommendations,0.58,True,True,True
+study_plan,37,فصحى,recommendations,ما المقررات التي تنصحني بدراستها لاستكمال خطتي في الفصل القادم؟,recommendations,,recommendations,recommendations,0.65,True,True,True
+study_plan,38,عامية,recommendations,رتب لي اقتراح للمواد اللي آخذها الترم المقبل.,recommendations,,recommendations,recommendations,0.61,True,True,True
+study_plan,39,فصحى,recommendations,بناء على تقدمي الدراسي، ماذا تنصحني أن أسجل في الفصل التالي؟,knowledge_base_query,,knowledge_base_query,recommendations,0.66,False,False,True
+study_plan,40,عامية,recommendations,محتار وش أنزل بعد هالترم، اقترح لي مواد مناسبة.,recommendations,,recommendations,recommendations,0.6,True,True,True
+study_plan,41,فصحى,snapshot,أعطني نظرة عامة على وضعي الدراسي الحالي.,knowledge_base_query,,knowledge_base_query,snapshot,0.58,False,False,True
+study_plan,42,عامية,snapshot,وريني أنا بأي مستوى ووش وضعي بالجامعة.,help,,knowledge_base_query,snapshot,0.69,False,False,True
+study_plan,43,فصحى,snapshot,أريد ملخصاً لسجلي يوضح حالتي ومستواي وما أنجزته.,snapshot,,snapshot,snapshot,0.95,True,True,True
+study_plan,44,عامية,snapshot,كيف وضعي الأكاديمي بشكل عام إلى الآن؟,snapshot,,snapshot,snapshot,0.66,True,True,True
+study_plan,45,فصحى,snapshot,اعرض بيانات تقدمي الأكاديمي والمقررات التي أتممتها.,snapshot,,snapshot,snapshot,0.65,True,True,True
+study_plan,46,عامية,snapshot,لخص لي وضعي من يوم دخلت التخصص.,input_error,UNPARSABLE_INPUT,input_error,snapshot,0.59,False,False,True
+study_plan,47,فصحى,snapshot,ما حالتي الدراسية الحالية وما المستوى الذي وصلت إليه؟,knowledge_base_query,,knowledge_base_query,snapshot,0.53,False,False,True
+study_plan,48,عامية,snapshot,أبغى صورة كاملة عن وضعي والمواد اللي خلصتها.,input_error,UNPARSABLE_INPUT,input_error,snapshot,0.56,False,False,True
+study_plan,49,فصحى,snapshot,هل يمكنك تلخيص مسيرتي الدراسية وفق السجل الحالي؟,knowledge_base_query,,knowledge_base_query,snapshot,0.89,False,False,True
+study_plan,50,عامية,snapshot,شيك على سجلي وعطني ملخص عن مستواي وحالتي وإنجازي.,snapshot,,snapshot,snapshot,0.59,True,True,True
+study_plan,51,فصحى,gpa_simulate,ما معدلي المتوقع إذا حصلت على A في CS2105 وB+ في MTH1441؟,gpa_simulate,,gpa_simulate,gpa_simulate,0.61,True,True,True
+study_plan,52,عامية,gpa_simulate,لو جبت A+ في DS2201 وB في CS2107 كم يصير معدلي؟,gpa_simulate,,gpa_simulate,gpa_simulate,0.66,True,True,True
+study_plan,53,فصحى,gpa_simulate,احسب معدلي التراكمي المتوقع بافتراض حصولي على C+ في CS3608 وA في CEN3011.,gpa_simulate,,gpa_simulate,gpa_simulate,0.74,True,True,True
+study_plan,54,عامية,gpa_simulate,تخيل جبت B+ في CS3810 وA في CS3809، وش بيطلع معدلي؟,gpa_simulate,,gpa_simulate,gpa_simulate,0.69,True,True,True
+study_plan,55,فصحى,gpa_simulate,كيف سيتغير معدلي إذا كانت نتيجتي في AI4202 هي A+ وفي CS4108 هي B؟,eligibility_check,,eligibility_check,gpa_simulate,0.63,False,False,True
+study_plan,56,عامية,gpa_simulate,إذا درجاتي صارت A في CS4901 وC في CS4411 كم تتوقع معدلي؟,gpa_simulate,,gpa_simulate,gpa_simulate,0.72,True,True,True
+study_plan,57,فصحى,gpa_simulate,أريد محاكاة معدلي عند الحصول على B في CS4714 وA+ في CS4815.,gpa_simulate,,gpa_simulate,gpa_simulate,0.65,True,True,True
+study_plan,58,عامية,gpa_simulate,احسب لي المعدل لو أخذت D في SE4012 وA في SE4013.,gpa_simulate,,gpa_simulate,gpa_simulate,0.64,True,True,True
+study_plan,59,فصحى,gpa_simulate,ما المعدل المتوقع في حال حصولي على F في AI4303 وB+ في AI3302؟,gpa_simulate,,gpa_simulate,gpa_simulate,0.6,True,True,True
+study_plan,60,عامية,gpa_simulate,لو طلعت من CS4902 بـ A+ ومن CS4216 بـ A ومن BUS1099 بـ B، كم بيصير معدلي؟,input_error,UNREADABLE_MIXED_LANGUAGE_INPUT,input_error,gpa_simulate,0.67,False,False,True

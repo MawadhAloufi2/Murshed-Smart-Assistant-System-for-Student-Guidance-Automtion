@@ -5,6 +5,7 @@ from repositories.programs_repo import ProgramsRepo
 from repositories.courses_repo import CoursesRepo
 from utils.attempts_latest import get_student_attempts_latest_per_course
 from utils.normalize import norm_int, norm_passed, norm_id
+from utils.gpa_calc import gpa_from_attempts, academic_status
 
 
 def build_student_snapshot(student_id: int | str) -> dict:
@@ -55,11 +56,26 @@ def build_student_snapshot(student_id: int | str) -> dict:
         courses.append(normalized)
 
     # 6) Term GPA + Cumulative GPA
+    cum = gpa_from_attempts(attempts)
+    cumulative_gpa = None
+    if cum["gpa_4"] is not None:
+        cumulative_gpa = {
+            "cumulative_gpa_4": cum["gpa_4"],
+            "cumulative_gpa_100": cum["gpa_100"],
+            "quality_points": cum["quality_points"],
+            "attempted_credits": cum["attempted_credits"],
+        }
+
     term_gpa = None
     if current_sem:
-        term_gpa = StudentsRepo.get_term_gpa(student_id, current_sem)
+        term_attempts = [a for a in attempts if str(a.get("semester", "")).strip() == str(current_sem).strip()]
+        t = gpa_from_attempts(term_attempts)
+        if t["gpa_4"] is not None:
+            term_gpa = {"term_gpa_4": t["gpa_4"], "term_gpa_100": t["gpa_100"], "attempted_credits": t["attempted_credits"]}
 
-    cumulative_gpa = StudentsRepo.get_cumulative_gpa(student_id)
+    status = academic_status(cum["gpa_4"])
+    student = dict(student)
+    student["status_computed"] = status
 
     # 7) Build snapshot
     snapshot = {

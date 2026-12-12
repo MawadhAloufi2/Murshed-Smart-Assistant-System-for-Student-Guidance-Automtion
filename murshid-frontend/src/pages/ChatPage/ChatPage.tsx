@@ -21,7 +21,7 @@ import {
   getConversationMessages,
   getConversations,
 } from "../../services/conversationService";
-import type { ChatMessage, Conversation } from "../../types";
+import type { AgentOption, ChatMessage, Conversation } from "../../types";
 import "./ChatPage.css";
 
 export default function ChatPage() {
@@ -89,12 +89,21 @@ export default function ChatPage() {
     if (!text || loading || !studentId) return;
 
     setInput("");
+    await sendToAssistant(text, text);
+  }
+
+  async function handleOptionClick(option: AgentOption, sourceText: string) {
+    if (loading || !studentId || !sourceText) return;
+    await sendToAssistant(option.label, sourceText, option.agentChoice);
+  }
+
+  async function sendToAssistant(displayText: string, messageText: string, agentChoice?: string) {
     setLoading(true);
 
     const userMessage: ChatMessage = {
       id: crypto.randomUUID(),
       role: "user",
-      text,
+      text: displayText,
       createdAt: new Date(),
     };
 
@@ -104,7 +113,7 @@ export default function ChatPage() {
 
     try {
       if (!conversationId) {
-        conversationId = await createConversation(studentId, buildConversationTitle(text));
+        conversationId = await createConversation(studentId, buildConversationTitle(messageText));
         setActiveConversationId(conversationId);
       }
 
@@ -112,13 +121,14 @@ export default function ChatPage() {
         studentId,
         conversationId,
         role: "user",
-        text,
+        text: displayText,
       });
 
       const result = await sendChatMessage({
         studentId,
         language,
-        message: text,
+        message: messageText,
+        agentChoice,
       });
 
       const assistantMessage: ChatMessage = {
@@ -128,6 +138,8 @@ export default function ChatPage() {
         createdAt: new Date(),
         agent: result.agent,
         intent: result.intent,
+        options: result.options,
+        sourceText: messageText,
       };
 
       setMessages((prev) => [...prev, assistantMessage]);
@@ -262,7 +274,7 @@ export default function ChatPage() {
               <p>{t(language, "emptyChatText")}</p>
             </div>
           ) : (
-            messages.map((message) => (
+            messages.map((message, index) => (
               <div key={message.id} className={`message-row ${message.role}`}>
                 <div className="message-avatar">
                   {message.role === "assistant" ? <Bot size={19} /> : <UserRound size={19} />}
@@ -276,6 +288,23 @@ export default function ChatPage() {
                       {message.intent && <span>{message.intent}</span>}
                     </div>
                   )}
+                  {message.role === "assistant" &&
+                    message.options &&
+                    message.options.length > 0 &&
+                    index === messages.length - 1 && (
+                      <div className="message-options">
+                        {message.options.map((option) => (
+                          <button
+                            key={option.agentChoice}
+                            type="button"
+                            disabled={loading}
+                            onClick={() => handleOptionClick(option, message.sourceText || "")}
+                          >
+                            {option.label}
+                          </button>
+                        ))}
+                      </div>
+                    )}
                 </div>
               </div>
             ))
